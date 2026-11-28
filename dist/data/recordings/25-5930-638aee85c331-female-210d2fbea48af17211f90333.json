@@ -1,0 +1,6068 @@
+{
+  "version": "22e7b6875f8692a0",
+  "duration": 4517.125,
+  "voice": "af_sky",
+  "audioSha256": "4daf1f495ce2ed697decd9bf7d855ce92629a537768202da976db0956794c1dc",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.35,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 4,
+          "end": 23
+        }
+      ],
+      "text": "QUESTION PRESENTED"
+    },
+    {
+      "start": 2.35,
+      "end": 8.325,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 24,
+          "end": 116
+        }
+      ],
+      "text": "Whether a claim regarding application of time credits under the First Step Act of 2018, Pub."
+    },
+    {
+      "start": 8.325,
+      "end": 21.625,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 117,
+          "end": 278
+        }
+      ],
+      "text": "L. No. 115 -391, 4, seeking accelerated transfer to a halfway house or home confinement, can be brought in a habeas petition under 28 U.S.C. 2241."
+    },
+    {
+      "start": 21.625,
+      "end": 23.275,
+      "paragraph": 3,
+      "ranges": [
+        {
+          "page": 2,
+          "start": 0,
+          "end": 4
+        }
+      ],
+      "text": "(II)"
+    },
+    {
+      "start": 23.275,
+      "end": 25.425,
+      "paragraph": 7,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 251,
+          "end": 265
+        }
+      ],
+      "text": "OPINIONS BELOW"
+    },
+    {
+      "start": 25.425,
+      "end": 28.8,
+      "paragraph": 8,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 266,
+          "end": 346
+        }
+      ],
+      "text": "The opinion of the court of appeals is reported at."
+    },
+    {
+      "start": 28.8,
+      "end": 33.2,
+      "paragraph": 8,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 348,
+          "end": 449
+        }
+      ],
+      "text": "The memorandum opinion and order of the district court is available at."
+    },
+    {
+      "start": 33.2,
+      "end": 37.75,
+      "paragraph": 8,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 451,
+          "end": 550
+        }
+      ],
+      "text": "The report and recommendation of the magistrate judge is available at."
+    },
+    {
+      "start": 37.75,
+      "end": 39.575,
+      "paragraph": 9,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 551,
+          "end": 563
+        }
+      ],
+      "text": "JURISDICTION"
+    },
+    {
+      "start": 39.575,
+      "end": 44.425,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 564,
+          "end": 631
+        }
+      ],
+      "text": "The judgment of the court of appeals was entered on April 3, 2025."
+    },
+    {
+      "start": 44.425,
+      "end": 48.7,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 633,
+          "end": 697
+        }
+      ],
+      "text": "A petition for rehearing was denied on June 23, 2025."
+    },
+    {
+      "start": 48.7,
+      "end": 56.05,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 699,
+          "end": 796
+        }
+      ],
+      "text": "The petition for a writ of certiorari was filed on August 20, 2025, and granted on June 1, 2026."
+    },
+    {
+      "start": 56.05,
+      "end": 63.63,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 798,
+          "end": 856
+        }
+      ],
+      "text": "The jurisdiction of this Court rests on 28 U.S.C. 1254(1)."
+    },
+    {
+      "start": 63.63,
+      "end": 66.655,
+      "paragraph": 11,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 3,
+          "end": 32
+        }
+      ],
+      "text": "STATUTORY PROVISIONS INVOLVED"
+    },
+    {
+      "start": 66.655,
+      "end": 70.705,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 33,
+          "end": 95
+        }
+      ],
+      "text": "Pertinent statutory provisions are reproduced in the appendix."
+    },
+    {
+      "start": 70.705,
+      "end": 73.805,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 97,
+          "end": 117
+        }
+      ],
+      "text": "App., infra, 1a-35a."
+    },
+    {
+      "start": 73.805,
+      "end": 75.68,
+      "paragraph": 13,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 118,
+          "end": 130
+        }
+      ],
+      "text": "INTRODUCTION"
+    },
+    {
+      "start": 75.68,
+      "end": 88.705,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 131,
+          "end": 345
+        }
+      ],
+      "text": "The Federal Bureau of Prisons (BOP) has long allowed some federal prisoners to serve the final stages of their prison terms in halfway houses or home confinement in order to ease their transition back into society."
+    },
+    {
+      "start": 88.705,
+      "end": 102.76,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 346,
+          "end": 567
+        }
+      ],
+      "text": "When formalizing BOP’s authority to move a prisoner from prison to those transitional locations before his term of imprisonment expires, Congress referred to halfway houses and home confinement as “prerelease custody.”"
+    },
+    {
+      "start": 102.76,
+      "end": 107.64,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 591,
+          "end": 644
+        }
+      ],
+      "text": "As relevant here, the First Step Act of 2018, Pub."
+    },
+    {
+      "start": 107.64,
+      "end": 119.165,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 645,
+          "end": 860
+        }
+      ],
+      "text": "L. No. 115-391,, enabled certain prisoners who participate in recidivism -reduction programming to earn “time credits ” that may then be applied to accelerate their placement in prerelease custody."
+    },
+    {
+      "start": 119.165,
+      "end": 124.565,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 863,
+          "end": 893
+        }
+      ],
+      "text": "18 U.S.C. 3624(g)( 1) and (2)."
+    },
+    {
+      "start": 124.565,
+      "end": 146.42,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 894,
+          "end": 1211
+        }
+      ],
+      "text": "Petitioner, a federal prisoner serving a 20-year term of imprisonment, filed a petition for a writ of habeas corpus under 28 U.S.C. 2241, contending that BOP had wrongfully withheld First Step Act time credits from him and seeking, as a remedy, that his transfer from prison to prerelease custody be accelerated."
+    },
+    {
+      "start": 146.42,
+      "end": 151.52,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1213,
+          "end": 1301
+        }
+      ],
+      "text": "The district court dismissed that claim for failure to exhaust administrative remedies."
+    },
+    {
+      "start": 151.52,
+      "end": 166.0,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1303,
+          "end": 1560
+        }
+      ],
+      "text": "But the court of appeals affirmed on the alternative ground that petitioner’s claim is not cognizable in habeas at all and instead should have been brought under Bivens v. Six Unknown Named Agents of the Federal Bureau of Narcotics."
+    },
+    {
+      "start": 166.0,
+      "end": 173.175,
+      "paragraph": 16,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1561,
+          "end": 1677
+        }
+      ],
+      "text": "That reasoning is incorrect, and not just because the potential availability of a remedy under Bivens is farfetched."
+    },
+    {
+      "start": 173.175,
+      "end": 210.76,
+      "paragraph": 16,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1679,
+          "end": 1785
+        },
+        {
+          "page": 14,
+          "start": 3,
+          "end": 561
+        }
+      ],
+      "text": "This Court’s precedents establish that habeas, not a civil-rights suit, is the correct vehicle for a prisoner to challenge unlawfully prolonged confinement in prison and to seek “speedier release into the community” —even though such a prisoner would, like someone on parole or bail, remain in legal custody and still be subject to significant constraints on his liberty. 487-488 (1973) (holding that habeas was available for state prisoners ’ claims for restoration of good-time credits, which would allow them to be transferred from prison to parole at earlier dates)."
+    },
+    {
+      "start": 210.76,
+      "end": 216.21,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 562,
+          "end": 650
+        }
+      ],
+      "text": "The district court’s dismissal of petitioner’s habeas petition was nevertheless correct."
+    },
+    {
+      "start": 216.21,
+      "end": 234.265,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 652,
+          "end": 912
+        }
+      ],
+      "text": "Even setting aside the exhaustion issue decided by the district court, petitioner’s claim is barred by 18 U.S.C. 3621(b), which the First Step Act amended to provide that BOP’s “ designation of a place of imprisonment * * * is not reviewable by any court."
+    },
+    {
+      "start": 234.265,
+      "end": 244.995,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 913,
+          "end": 1092
+        }
+      ],
+      "text": "” This Court’s usual practice, however, would be to vacate the court of appeals’ judgment and remand for consideration of those issues in the first instance by the courts below."
+    },
+    {
+      "start": 244.995,
+      "end": 269.1,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 1094,
+          "end": 1444
+        }
+      ],
+      "text": "Alternatively, the Court may wish to dismiss the writ of certiorari as improvidently granted because Section 3621(b) ’s review bar deprives the question presented of practical significance and because petitioner’s own habeas petition may soon be moot if BOP’s own calculations of petitioner’s time credits result in his transfer to a halfway house."
+    },
+    {
+      "start": 269.1,
+      "end": 270.65,
+      "paragraph": 18,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 1445,
+          "end": 1454
+        }
+      ],
+      "text": "STATEMENT"
+    },
+    {
+      "start": 270.65,
+      "end": 336.665,
+      "paragraph": 19,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 1455,
+          "end": 1838
+        },
+        {
+          "page": 15,
+          "start": 3,
+          "end": 419
+        }
+      ],
+      "text": "Following a jury trial in the United States District Court for the District of New Jersey, petitioner was convicted on one count of conspiring to violate the Racketeer Influenced and Corrupt Organizations Act, in violation of 18 U.S.C. 1962(d); one count of conspiring to commit securities fraud, in violation of 18 U.S.C. 371; one count of conspiring to commit wire fraud, in violation of 18 U.S.C. 1349; 16 counts of wire fraud, in violation of 18 U.S.C. 1343; one count of conspiring to commit money laundering, in violation of 18 U.S.C. 1956(h); one count of conspiring to obstruct justice, in violation of 18 U.S.C. 1512(k); and one count of conspiring to sell or transfer a firearm to a prohibited person, in violation of 18 U.S.C. 371 and 18 U.S.C. 922(d)(1) (2006). 11-cr-740 Judgment 1."
+    },
+    {
+      "start": 336.665,
+      "end": 345.74,
+      "paragraph": 19,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 421,
+          "end": 547
+        }
+      ],
+      "text": "He was sentenced to 240 months of imprisonment, to be followed by three years of supervised release. 11-cr-740 Judgment 3-4."
+    },
+    {
+      "start": 345.74,
+      "end": 352.145,
+      "paragraph": 19,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 549,
+          "end": 668
+        }
+      ],
+      "text": "The court of appeals affirmed,, and this Court denied a petition for a writ of certiorari."
+    },
+    {
+      "start": 352.145,
+      "end": 362.295,
+      "paragraph": 20,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 669,
+          "end": 789
+        }
+      ],
+      "text": "In 2022, petitioner filed a petition for a writ of habeas corpus under 28 U.S.C. 2241 in the Eastern District of Texas."
+    },
+    {
+      "start": 362.295,
+      "end": 364.645,
+      "paragraph": 20,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 803,
+          "end": 845
+        }
+      ],
+      "text": "The district court dismissed the petition."
+    },
+    {
+      "start": 364.645,
+      "end": 366.945,
+      "paragraph": 20,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 860,
+          "end": 890
+        }
+      ],
+      "text": "The court of appeals affirmed."
+    },
+    {
+      "start": 366.945,
+      "end": 369.87,
+      "paragraph": 21,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 908,
+          "end": 936
+        }
+      ],
+      "text": "Custody Of Federal Prisoners"
+    },
+    {
+      "start": 369.87,
+      "end": 383.545,
+      "paragraph": 22,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 937,
+          "end": 1171
+        }
+      ],
+      "text": "1. A person who is convicted of a federal crime and sentenced to a term of imprisonment is “ committed to the custody ” of the Bureau of Prisons, a component of the Department of Justice, “until the expiration of the term imposed.”"
+    },
+    {
+      "start": 383.545,
+      "end": 409.705,
+      "paragraph": 22,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 1194,
+          "end": 1637
+        }
+      ],
+      "text": "During that term, BOP “designate [s] the place of the prisoner’s imprisonment” after considering various factors, including “the resources of the facility contemplated,” “the nature and circumstances of the offense,” “the history and characteristics of the prisoner,” any non-binding “ recommend[ation]” by the sentencing court of “a type ” of facility as appropriate, and what facilities are closest to the prisoner’s primary residence."
+    },
+    {
+      "start": 409.705,
+      "end": 415.26,
+      "paragraph": 22,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 1639,
+          "end": 1673
+        }
+      ],
+      "text": "18 U.S.C. 3621 (b) and (b)(1)-(4)."
+    },
+    {
+      "start": 415.26,
+      "end": 421.685,
+      "paragraph": 22,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 1675,
+          "end": 1772
+        }
+      ],
+      "text": "BOP operates the federal prisons, which are generally classified by security level —minimum, low,"
+    },
+    {
+      "start": 421.685,
+      "end": 423.285,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 3,
+          "end": 19
+        }
+      ],
+      "text": "medium, or high."
+    },
+    {
+      "start": 423.285,
+      "end": 426.185,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 21,
+          "end": 88
+        }
+      ],
+      "text": "See (7th Cir. 2023)."
+    },
+    {
+      "start": 426.185,
+      "end": 432.085,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 89,
+          "end": 183
+        }
+      ],
+      "text": "Many federal prisoners, however, do not serve their entire terms of imprisonment in prisons."
+    },
+    {
+      "start": 432.085,
+      "end": 447.64,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 186,
+          "end": 398
+        }
+      ],
+      "text": "For one thing, prisoners can earn good-time credits by “display[ing] exemplary compliance with institutional disciplinary regulations,” 18 U.S.C. 3624(b)(1), and those credits entitle them to earlier release."
+    },
+    {
+      "start": 447.64,
+      "end": 451.74,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 400,
+          "end": 422
+        }
+      ],
+      "text": "See 18 U.S.C. 3624(a)."
+    },
+    {
+      "start": 451.74,
+      "end": 463.645,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 425,
+          "end": 626
+        }
+      ],
+      "text": "In addition, some prisoners are permitted to spend the final stages of their terms in prerelease custody —which includes transitional non -prison environments like halfway houses and home confinement."
+    },
+    {
+      "start": 463.645,
+      "end": 468.045,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 628,
+          "end": 650
+        }
+      ],
+      "text": "See 18 U.S.C. 3624(c)."
+    },
+    {
+      "start": 468.045,
+      "end": 474.07,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 651,
+          "end": 743
+        }
+      ],
+      "text": "BOP has been placing federal prisoners in halfway houses and home confinement for decades."
+    },
+    {
+      "start": 474.07,
+      "end": 487.5,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 745,
+          "end": 939
+        }
+      ],
+      "text": "In the early 1960s, Attorney General Kennedy and the BOP Director decided to open experimental halfway houses (or “prerelease guidance center [s]”) for juvenile offenders in four major cities."
+    },
+    {
+      "start": 487.5,
+      "end": 491.875,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 941,
+          "end": 1007
+        }
+      ],
+      "text": "See Robert F. Kennedy, Halfway Houses Pay Off, 10 Crime & Delinq."
+    },
+    {
+      "start": 491.875,
+      "end": 494.25,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 1008,
+          "end": 1021
+        }
+      ],
+      "text": "1, 1 (1964)."
+    },
+    {
+      "start": 494.25,
+      "end": 510.88,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 1023,
+          "end": 1293
+        }
+      ],
+      "text": "As they do today, the halfway houses had “an informal atmosphere” and gave residents “much wider latitude than prevails in institutions,” but also imposed various restrictions, including curfews, prohibitions on drugs and alcohol, and requirements to sign in and out."
+    },
+    {
+      "start": 510.88,
+      "end": 541.04,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 1295,
+          "end": 1704
+        }
+      ],
+      "text": "Albert J. Riess, Jr. et al., Treating Youth Offenders in the Community: An Account of a New Approach in Correctional Treatment Launched by the United States Bureau of Prisons in the Fall of 1961, at 13-14 (John J. Galvin ed. 1966); see Gov’t Accountability Off ice, Bureau of Prisons: Actions Needed to Better Achieve Financial and Other Benefits of Moving Individuals to Halfway Houses on Time 7 (2026)."
+    },
+    {
+      "start": 541.04,
+      "end": 552.19,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 1705,
+          "end": 1807
+        },
+        {
+          "page": 17,
+          "start": 3,
+          "end": 97
+        }
+      ],
+      "text": "In the years that followed, BOP expanded its reliance on halfway houses, which became more formally known by terms like “residential reentry center” (RRC) and “community corrections facility.”"
+    },
+    {
+      "start": 552.19,
+      "end": 558.995,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 99,
+          "end": 167
+        }
+      ],
+      "text": "See 28 C.F.R. 570.20(a) (listing forms of “community confinement”)."
+    },
+    {
+      "start": 558.995,
+      "end": 565.82,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 168,
+          "end": 282
+        }
+      ],
+      "text": "In 1986, the first federal home-confinement program was introduced as a cheaper alternative to halfway houses."
+    },
+    {
+      "start": 565.82,
+      "end": 573.395,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 284,
+          "end": 376
+        }
+      ],
+      "text": "See Darren Gowen, Overview of the Federal Home Confinement Program 1988-1996, 64 Fed. Prob."
+    },
+    {
+      "start": 573.395,
+      "end": 577.225,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 377,
+          "end": 392
+        }
+      ],
+      "text": "11, 11 (2000)."
+    },
+    {
+      "start": 577.225,
+      "end": 584.425,
+      "paragraph": 27,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 393,
+          "end": 509
+        }
+      ],
+      "text": "Congress formalized BOP’s authority to place prisoners in prerelease custody in the Second Chance Act of 2007, Pub."
+    },
+    {
+      "start": 584.425,
+      "end": 589.5,
+      "paragraph": 27,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 510,
+          "end": 563
+        }
+      ],
+      "text": "L. No. 110-199, § 251 (a), (2008)."
+    },
+    {
+      "start": 589.5,
+      "end": 606.43,
+      "paragraph": 27,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 565,
+          "end": 792
+        }
+      ],
+      "text": "The prerelease-custody provision, 18 U.S.C. 3624(c), provides that BOP shall, to the extent practicable, ensure that a prisoner serving a term of imprisonment spends a portion of the final months of that term (not to exceed"
+    },
+    {
+      "start": 606.43,
+      "end": 627.985,
+      "paragraph": 28,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 793,
+          "end": 1118
+        }
+      ],
+      "text": "12 months) under conditions that will afford that prisoner a reasonable opportunity to adjust to and prepare for the reentry of that prisoner into the community. see 18 U.S.C. 3624(c)(1) and (2) (providing that “prerelease custody” may include “a community correctional facility” or “home confinement”)."
+    },
+    {
+      "start": 627.985,
+      "end": 636.36,
+      "paragraph": 28,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1119,
+          "end": 1259
+        }
+      ],
+      "text": "A prisoner can be placed in home confinement for only “the shorter of 10 percent of the term of imprisonment of that prisoner or 6 months.”"
+    },
+    {
+      "start": 636.36,
+      "end": 656.44,
+      "paragraph": 29,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1283,
+          "end": 1556
+        }
+      ],
+      "text": "Section 3624(c) further provides that “[n]othing in this subsection shall be construed to limit or restrict the authority of the Director of the Bureau of Prisons under section 3621” to designate prisoners’ places of imprisonment. see 18 U.S.C. 3621."
+    },
+    {
+      "start": 656.44,
+      "end": 699.8,
+      "paragraph": 29,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1559,
+          "end": 1726
+        },
+        {
+          "page": 18,
+          "start": 3,
+          "end": 497
+        }
+      ],
+      "text": "The Second Chance Act also amended Section 3621 to specify that a sentencing court cannot require that a prison term be served in a halfway house. see 18 U.S.C. 3621(b) (“ Any order, recommendation, or request by a sentencing court that a convicted person serve a term of imprisonment in a community corrections facility shall have no binding effect on the authority of the Bureau under this section to determine or change the place of imprisonment of that person. ”); see also 18 U.S.C. 3582 (a) ( providing that the sentencing court may “ make a recommendation concerning the type of prison facility appropriate for the defendant ”)."
+    },
+    {
+      "start": 699.8,
+      "end": 711.425,
+      "paragraph": 30,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 498,
+          "end": 696
+        }
+      ],
+      "text": "2. Even after a term of imprisonment ends (whether upon release from a prison, a halfway house, or home confinement ), many federal criminal sentences then provide for a term of supervised release."
+    },
+    {
+      "start": 711.425,
+      "end": 714.45,
+      "paragraph": 30,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 698,
+          "end": 717
+        }
+      ],
+      "text": "See 18 U.S.C. 3583."
+    },
+    {
+      "start": 714.45,
+      "end": 732.635,
+      "paragraph": 30,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 719,
+          "end": 1044
+        }
+      ],
+      "text": "“ Supervised release is a form of postconfinement monitoring that permits a defendant a kind of conditional liberty by allowing him to serve part of his sentence outside of prison, subject to conditions on his behavior.” (citations and internal quotation marks omitted)."
+    },
+    {
+      "start": 732.635,
+      "end": 748.335,
+      "paragraph": 30,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 1045,
+          "end": 1379
+        }
+      ],
+      "text": "Congress created supervised release in 1984 to replace most forms of federal parole, which was a similar and longstanding form of post-imprisonment supervision. see also (1923) (describing the 1910 federal parole statute)."
+    },
+    {
+      "start": 748.335,
+      "end": 782.57,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 1380,
+          "end": 1886
+        },
+        {
+          "page": 19,
+          "start": 3,
+          "end": 58
+        }
+      ],
+      "text": "Standard conditions of supervised release include that the releasee “ not knowingly leave the federal judicial district where he or she is authorized to reside without first getting permission from the court or the probation officer ”; “live at a place approved by the probation officer ” and “notify the probation officer at least 10 days before [a] change” of residence; “allow the probation officer to visit * * * at any time ”; “work full time (at least 30 hours per week) at a lawful type of employment” unless excused by probation; and several others."
+    },
+    {
+      "start": 782.57,
+      "end": 787.72,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 59,
+          "end": 103
+        }
+      ],
+      "text": "Sentencing Guidelines § 5D1.3(b)(2) (2025)."
+    },
+    {
+      "start": 787.72,
+      "end": 799.25,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 105,
+          "end": 279
+        }
+      ],
+      "text": "Violation of a condition exposes the releasee to the potential revocation of supervised release and return to prison to serve “all or part of the term of supervised release.”"
+    },
+    {
+      "start": 799.25,
+      "end": 801.45,
+      "paragraph": 32,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 306,
+          "end": 324
+        }
+      ],
+      "text": "The First Step Act"
+    },
+    {
+      "start": 801.45,
+      "end": 812.9,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 325,
+          "end": 634
+        }
+      ],
+      "text": "In 2018, Congress passed and the President signed the First Step Act,, a “landmark piece of legislation” affecting the federal criminal -justice system. see (Gorsuch, J., dissenting)."
+    },
+    {
+      "start": 812.9,
+      "end": 834.71,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 637,
+          "end": 953
+        }
+      ],
+      "text": "Title I of the Act, titled “Recidivism Reduction,” (capitalization altered), directed the Attorney General to develop a “risk and needs assessment system” to assess federal prisoners’ recidivism risk and provide them with “ evidence -based recidivism reduction programming,” 18 U.S.C. 3632(a)(3)."
+    },
+    {
+      "start": 834.71,
+      "end": 843.585,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 956,
+          "end": 1125
+        }
+      ],
+      "text": "That programming can include such activities as “ classes on morals or ethics,” “cognitive behavioral treatment,” and “ faith-based classes or services,” among others."
+    },
+    {
+      "start": 843.585,
+      "end": 849.61,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 1127,
+          "end": 1168
+        }
+      ],
+      "text": "18 U.S.C. 3635(3)(C)(iii), (v), and (ix)."
+    },
+    {
+      "start": 849.61,
+      "end": 865.065,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 1170,
+          "end": 1410
+        }
+      ],
+      "text": "The Act provides prisoners with multiple incentives for successful participation, including extra phone and visitation privileges, potential transfer to a prison closer to home, and most relevant here, the opportunity to earn “time credits."
+    },
+    {
+      "start": 865.065,
+      "end": 870.545,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 1411,
+          "end": 1440
+        }
+      ],
+      "text": "” 18 U.S.C. 3632( d)(1)-(4)."
+    },
+    {
+      "start": 870.545,
+      "end": 892.925,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 1441,
+          "end": 1783
+        }
+      ],
+      "text": "In general, an eligible prisoner “ earn[s] 10 days of time credits for every 30 days of successful participation in evidence-based recidivism reduction programming or productive activities.” see 18 U.S.C. 3632(d)(4)(D) (listing offenses of conviction that render prisoners ineligible for such time credits)."
+    },
+    {
+      "start": 892.925,
+      "end": 907.105,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 1785,
+          "end": 1847
+        },
+        {
+          "page": 20,
+          "start": 3,
+          "end": 127
+        }
+      ],
+      "text": "Those time credits “shall be applied toward time in prerelease custody or supervised release,” to which BOP “shall transfer eligible prisoners, as determined under [18 U.S.C.] 3624(g).”"
+    },
+    {
+      "start": 907.105,
+      "end": 914.53,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 156,
+          "end": 295
+        }
+      ],
+      "text": "Prerelease custody based on First Step Act time credits is not subject to the time limits on such custody imposed by the Second Chance Act."
+    },
+    {
+      "start": 914.53,
+      "end": 919.58,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 297,
+          "end": 331
+        }
+      ],
+      "text": "See 18 U.S.C. 3624(c) and (g)(10)."
+    },
+    {
+      "start": 919.58,
+      "end": 926.26,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 332,
+          "end": 431
+        }
+      ],
+      "text": "But a prisoner can be moved to supervised release based on such credits only up to 12 months early."
+    },
+    {
+      "start": 926.26,
+      "end": 931.01,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 433,
+          "end": 458
+        }
+      ],
+      "text": "See 18 U.S.C. 3624(g)(3)."
+    },
+    {
+      "start": 931.01,
+      "end": 953.115,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 459,
+          "end": 803
+        }
+      ],
+      "text": "Section 3624(g) applies to a prisoner who “has earned time credits under the risk and needs assessment system * * * in an amount that is equal to the remainder of the prisoner’s imposed term of imprisonment ” and who satisfies several other requirements, including having been determined by BOP to pose a sufficiently low risk of recidivism."
+    },
+    {
+      "start": 953.115,
+      "end": 960.915,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 806,
+          "end": 858
+        }
+      ],
+      "text": "18 U.S.C. 3624(g) (1)(A); see 18 U.S.C. 3624 (g)(1)."
+    },
+    {
+      "start": 960.915,
+      "end": 983.575,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 860,
+          "end": 1220
+        }
+      ],
+      "text": "When transferred to home confinement, a prisoner must generally “ be subject to 24-hour electronic monitoring ” and “ remain in the prisoner’s residence ” except to engage, with BOP ’s approval, in activities such as going to work or religious services, performing community service, receiving medical treatment, and attending important family gatherings."
+    },
+    {
+      "start": 983.575,
+      "end": 989.35,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 1222,
+          "end": 1261
+        }
+      ],
+      "text": "18 U.S.C. 3624(g)(2)(A)(i)(I) and (II)."
+    },
+    {
+      "start": 989.35,
+      "end": 996.85,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 1264,
+          "end": 1410
+        }
+      ],
+      "text": "A prisoner who is transferred to a halfway house is “subject to such conditions as the Director of the Bureau of Prisons determines appropriate.”"
+    },
+    {
+      "start": 996.85,
+      "end": 1015.46,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 1439,
+          "end": 1713
+        }
+      ],
+      "text": "For prisoners transferred to home confinement or halfway houses, BOP must, “ to the extent practicable, provide that increasingly less restrictive conditions shall be imposed on prisoners who demonstrate continued compliance with the conditions of such prerelease custody.”"
+    },
+    {
+      "start": 1015.46,
+      "end": 1037.24,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 4,
+          "end": 320
+        }
+      ],
+      "text": "Title VI of the First Step Act also amended in two ways Section 3621(b), the provision that gives BOP authority to designate the place of imprisonment and precludes a sentencing court from giving “binding effect” to any request or order that a term of imprisonment be served “ in a community corrections facility.”"
+    },
+    {
+      "start": 1037.24,
+      "end": 1055.095,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 342,
+          "end": 630
+        }
+      ],
+      "text": "First, the Act specified that BOP should, subject to considerations like “bed availability” and “the prisoner’s security designation,” “place the prisoner in a facility as close as practicable to the prisoner ’s primary residence.” see First Step Act § 601 (1)."
+    },
+    {
+      "start": 1055.095,
+      "end": 1075.75,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 632,
+          "end": 923
+        }
+      ],
+      "text": "Second, the Act inserted a sentence at the end of the subsection, providing that, “[n] otwithstanding any other provision of law, a designation of a place of imprisonment under this subsection is not reviewable by any court.” see First Step Act § 601(2), 132 Stat. 5237."
+    },
+    {
+      "start": 1075.75,
+      "end": 1078.525,
+      "paragraph": 37,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 927,
+          "end": 950
+        }
+      ],
+      "text": "The Present Controversy"
+    },
+    {
+      "start": 1078.525,
+      "end": 1092.825,
+      "paragraph": 38,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 951,
+          "end": 1170
+        }
+      ],
+      "text": "1. Petitioner is a federal prisoner serving a 20-year sentence for his role in a criminal scheme to take over FirstPlus Financial Group, Inc., a Texas -based mortgage-loan company, and to drain FirstPlus of its assets."
+    },
+    {
+      "start": 1092.825,
+      "end": 1105.925,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 1198,
+          "end": 1411
+        }
+      ],
+      "text": "In 2007, petitioner, who was an attorney, conspired with members of La Cosa Nostra to take over FirstPlus because it was “receiving periodic, multi-million-dollar ‘waterfall’ payments from its bankruptcy trust.”"
+    },
+    {
+      "start": 1105.925,
+      "end": 1129.885,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 1447,
+          "end": 1799
+        }
+      ],
+      "text": "Petitioner and one of his co -conspirators sent letters to FirstPlus’s CEO and other members of its board of directors threatening to report the company to federal agencies for “financial misconduct including bribery, money laundering, and Sarbanes-Oxley [Act] violations,” as well as to tell the CEO’s wife that the CEO “had raped an assistant and"
+    },
+    {
+      "start": 1129.885,
+      "end": 1134.985,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 4,
+          "end": 77
+        }
+      ],
+      "text": "used the company ’s moneys to pay off the victim when she got pregnant.”"
+    },
+    {
+      "start": 1134.985,
+      "end": 1145.66,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 91,
+          "end": 266
+        }
+      ],
+      "text": "After the CEO met with petitioner and petitioner’s co-conspirator, the CEO persuaded the board to step down and a new board was assembled, with petitioner’s brother as CEO."
+    },
+    {
+      "start": 1145.66,
+      "end": 1158.14,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 286,
+          "end": 495
+        }
+      ],
+      "text": "Petitioner became the company’s “special counsel,” which enabled him to facilitate arrangements whereby money flowed out of First-Plus to his co-conspirators in the guise of payments for consulting services."
+    },
+    {
+      "start": 1158.14,
+      "end": 1171.495,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 530,
+          "end": 703
+        }
+      ],
+      "text": "Petitioner and his confederates “bled FirstPlus dry,” draining the company of more than $14 million and leaving it with “less than $2,000” in its accounts., 165."
+    },
+    {
+      "start": 1171.495,
+      "end": 1181.42,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 704,
+          "end": 853
+        }
+      ],
+      "text": "Petitioner also conspired to transfer a firearm to two co-conspirators who were convicted felons. see also 18 U.S.C. 922( d)(1)."
+    },
+    {
+      "start": 1181.42,
+      "end": 1193.845,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 854,
+          "end": 1013
+        }
+      ],
+      "text": "In 2011, a federal grand jury in the District of New Jersey returned a 25-count indictment against petitioner and 12 other defendants. 11 -cr-740 Indictment."
+    },
+    {
+      "start": 1193.845,
+      "end": 1217.53,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 1015,
+          "end": 1356
+        }
+      ],
+      "text": "Petitioner was charged with conspiring to violate RICO; conspiring to make false statements in connection with a loan application; conspiring to commit securities fraud, wire fraud, money laundering, and bank fraud; wire fraud; conspiring to obstruct justice; and conspiring to transfer a firearm to a prohibited person., 82-87."
+    },
+    {
+      "start": 1217.53,
+      "end": 1228.305,
+      "paragraph": 43,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 1357,
+          "end": 1518
+        }
+      ],
+      "text": "A jury found petitioner guilty on all counts except conspiring to commit bank fraud and to make false statements. 11-cr-740 Judgment 1."
+    },
+    {
+      "start": 1228.305,
+      "end": 1239.435,
+      "paragraph": 43,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 1520,
+          "end": 1668
+        }
+      ],
+      "text": "The district court sentenced petitioner to 20 years of imprisonment, to be followed by three years of supervised release. 11-cr-740 Judgment 3-4."
+    },
+    {
+      "start": 1239.435,
+      "end": 1244.985,
+      "paragraph": 43,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 1670,
+          "end": 1790
+        }
+      ],
+      "text": "The court of appeals affirmed,, and this Court denied a petition for a writ of certiorari."
+    },
+    {
+      "start": 1244.985,
+      "end": 1257.935,
+      "paragraph": 44,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 4,
+          "end": 172
+        }
+      ],
+      "text": "2. In 2022, petitioner filed a pro se petition for a writ of habeas corpus under 28 U.S.C. 2241 in the Eastern District of Texas, the district where he is imprisoned."
+    },
+    {
+      "start": 1257.935,
+      "end": 1274.065,
+      "paragraph": 44,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 185,
+          "end": 419
+        }
+      ],
+      "text": "The petition alleged in relevant part that BOP had unlawfully failed to “consider” transferring petitioner to prerelease custody based on his First Step Act time credits and the “[18 U.S.C.] § 3621(b) factors.” see D. Ct."
+    },
+    {
+      "start": 1274.065,
+      "end": 1292.37,
+      "paragraph": 44,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 420,
+          "end": 674
+        }
+      ],
+      "text": "Doc. 1 -1, at 41 (Feb. 7, 2022) ( petitioner’s supporting memorandum, stating that he “seeks earned time credits toward RRC and home confinement under the First Step Act (for which [petitioner] has earned between 42 and 48 months [of ] time credits )”)."
+    },
+    {
+      "start": 1292.37,
+      "end": 1296.845,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 675,
+          "end": 746
+        }
+      ],
+      "text": "A magistrate judge recommended that the habeas petition be dismissed."
+    },
+    {
+      "start": 1296.845,
+      "end": 1306.745,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 761,
+          "end": 937
+        }
+      ],
+      "text": "The magistrate judge found that petitioner had failed to exhaust administrative remedies on his First Step Act claim. (finding “no records” establishing exhaustion)."
+    },
+    {
+      "start": 1306.745,
+      "end": 1317.7,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 939,
+          "end": 1093
+        }
+      ],
+      "text": "She further concluded that petitioner’s other claim, involving provisions of the Coronavirus Aid, Relief, and Economic Security Act (CARES Act), Pub."
+    },
+    {
+      "start": 1317.7,
+      "end": 1325.35,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1094,
+          "end": 1202
+        }
+      ],
+      "text": "L. No. 116-136, (2020), that had expanded access to home confinement, failed on the merits."
+    },
+    {
+      "start": 1325.35,
+      "end": 1331.575,
+      "paragraph": 46,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1216,
+          "end": 1315
+        }
+      ],
+      "text": "The district court adopted the magistrate judge’s recommendation and dismissed the habeas petition."
+    },
+    {
+      "start": 1331.575,
+      "end": 1355.835,
+      "paragraph": 46,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1330,
+          "end": 1721
+        }
+      ],
+      "text": "It agreed that petitioner had failed to exhaust his First Step Act claim, stating that petitioner “was clearly challenging the BOP’s refusal to grant him his requested relief of home confinement,” yet “[n]one of [his administrative] grievances mention the entitlement to FSA earned time credits as authority for why [p]etitioner should now be placed in home confinement or a halfway house.”"
+    },
+    {
+      "start": 1355.835,
+      "end": 1360.735,
+      "paragraph": 46,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1734,
+          "end": 1811
+        }
+      ],
+      "text": "The court likewise agreed that petitioner’s CARES Act claim was meritless."
+    },
+    {
+      "start": 1360.735,
+      "end": 1364.185,
+      "paragraph": 47,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 4,
+          "end": 56
+        }
+      ],
+      "text": "3. The court of appeals affirmed on other grounds."
+    },
+    {
+      "start": 1364.185,
+      "end": 1388.665,
+      "paragraph": 47,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 70,
+          "end": 556
+        }
+      ],
+      "text": "It noted its previous holding that “ a habeas petition ‘is the proper vehicle to seek release from custody,’ while a civil rights suit under Bivens v. Six Unknown Named Agents of Fed. Bureau of Narcotics,, is the ‘proper vehicle to attack unconstitutional conditions of confinement and prison procedures.’ ” (quoting Melot v. Bergami, ); but see ( noting a contrary nonprecedential Fifth Circuit decision)."
+    },
+    {
+      "start": 1388.665,
+      "end": 1396.745,
+      "paragraph": 47,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 558,
+          "end": 687
+        }
+      ],
+      "text": "The court then stated that “ the nature of [petitioner’s] requested relief is transfer to a halfway house or home confinement.”"
+    },
+    {
+      "start": 1396.745,
+      "end": 1408.85,
+      "paragraph": 47,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 699,
+          "end": 883
+        }
+      ],
+      "text": "Because “neither form of relief would entitle him to accelerated release, ” the court reasoned, “the relief he seeks is properly brought in a civil rights suit ” rather than in habeas."
+    },
+    {
+      "start": 1408.85,
+      "end": 1420.45,
+      "paragraph": 48,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 891,
+          "end": 1065
+        }
+      ],
+      "text": "The court of appeals thus did not address “whether [petitioner] sufficiently exhausted his administrative remedies because, even if he did, § 2241 is not the proper vehicle.”"
+    },
+    {
+      "start": 1420.45,
+      "end": 1427.08,
+      "paragraph": 48,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 1077,
+          "end": 1156
+        }
+      ],
+      "text": "The court also noted that petitioner had waived his CARES Act claim on appeal."
+    },
+    {
+      "start": 1427.08,
+      "end": 1450.36,
+      "paragraph": 49,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 1171,
+          "end": 1589
+        }
+      ],
+      "text": "4. When petitioner sought this Court’s review, the government acknowledged that there is “language in this Court’s opinion in Jones v. Hendrix,,” that is “inconsistent” with the conclusion that a prisoner cannot use a habeas petition to “challenge BOP’s execution of time credits under the First Step Act” “solely because application of those credits would not accelerate his release from custody.”"
+    },
+    {
+      "start": 1450.36,
+      "end": 1452.585,
+      "paragraph": 49,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 1591,
+          "end": 1605
+        }
+      ],
+      "text": "Br. in Opp. 8."
+    },
+    {
+      "start": 1452.585,
+      "end": 1463.665,
+      "paragraph": 49,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 1606,
+          "end": 1770
+        }
+      ],
+      "text": "But the government opposed certiorari, in part because petitioner had “failed to exhaust administrati ve remedies” for his claim about First Step Act time credits."
+    },
+    {
+      "start": 1463.665,
+      "end": 1476.065,
+      "paragraph": 50,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 4,
+          "end": 195
+        }
+      ],
+      "text": "This Court granted review on its own statement of the first question presented in the petition for a writ of certiorari, and later appointed an amicus curiae to support the judgment below."
+    },
+    {
+      "start": 1476.065,
+      "end": 1501.995,
+      "paragraph": 51,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 196,
+          "end": 537
+        }
+      ],
+      "text": "5. BOP has informed this Office that, under BOP’s most recent “FSA Time Credit Assessment” for petitioner —completed on July 25, 2026 —petitioner has earned 1275 days of First Step Act time credits, which means that he is projected, contingent on his good behavior, to become eligible for transfer to a halfway house on January 22, 2027."
+    },
+    {
+      "start": 1501.995,
+      "end": 1510.82,
+      "paragraph": 51,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 540,
+          "end": 660
+        }
+      ],
+      "text": "The same projected eligibility date was provided to petitioner at his most recent inmate “program review ” in June 2026."
+    },
+    {
+      "start": 1510.82,
+      "end": 1513.37,
+      "paragraph": 52,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 661,
+          "end": 680
+        }
+      ],
+      "text": "SUMMARY OF ARGUMENT"
+    },
+    {
+      "start": 1513.37,
+      "end": 1525.645,
+      "paragraph": 53,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 681,
+          "end": 862
+        }
+      ],
+      "text": "A prisoner’s claim alleging the unlawful withholding of First Step Act time credits and seeking accelerated transfer to a halfway house or home confinement is cognizable in habeas."
+    },
+    {
+      "start": 1525.645,
+      "end": 1540.425,
+      "paragraph": 54,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 863,
+          "end": 1113
+        }
+      ],
+      "text": "A. Although the scope of habeas corpus was narrower at the Founding, it has evolved to serve as the remedy for a prisoner who alleges “that he is being unlawfully subjected to physical restraint ” and seeks “to obtain release from such confinement.”"
+    },
+    {
+      "start": 1540.425,
+      "end": 1555.98,
+      "paragraph": 54,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1180,
+          "end": 1419
+        }
+      ],
+      "text": "In a line of precedent starting with Preiser, this Court has elucidated which types of prisoner claims must be brought in habeas and which may be brought in civil-rights actions, such as (for state prisoners) suits under 42 U.S.C. 1983."
+    },
+    {
+      "start": 1555.98,
+      "end": 1574.685,
+      "paragraph": 54,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1421,
+          "end": 1705
+        }
+      ],
+      "text": "A claim challenging conditions of confinement, for example, may be brought under Section 1983, but a claim alleging unlawfully prolonged imprisonment and seeking immediate or accelerated release from prison —such as release to parole, as in Preiser itself—must be brought in habeas."
+    },
+    {
+      "start": 1574.685,
+      "end": 1582.31,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 4,
+          "end": 135
+        }
+      ],
+      "text": "B. At least as framed by the court of appeals and the question presented here, petitioner’s claim falls into the latter category."
+    },
+    {
+      "start": 1582.31,
+      "end": 1596.94,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 137,
+          "end": 362
+        }
+      ],
+      "text": "Petitioner alleges that BOP has unlawfully withheld First Step Act time credits that he has earned, and he seeks as relief a speedier transfer out of prison and into prerelease custody in a halfway house or home confinement."
+    },
+    {
+      "start": 1596.94,
+      "end": 1606.895,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 365,
+          "end": 507
+        }
+      ],
+      "text": "Prerelease custody in the home or a community-based facility differs from prison in fundamental ways, as Congress has repeatedly recognized."
+    },
+    {
+      "start": 1606.895,
+      "end": 1616.72,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 509,
+          "end": 673
+        }
+      ],
+      "text": "It is immaterial for habeas purposes that prisoners in prerelease custody remain in legal custody and remain subject to significant restrictions on their liberty."
+    },
+    {
+      "start": 1616.72,
+      "end": 1626.075,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 675,
+          "end": 816
+        }
+      ],
+      "text": "The same is typically true of individuals on parole, yet it is well settled that habeas is available to obtain release from prison to parole."
+    },
+    {
+      "start": 1626.075,
+      "end": 1638.155,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 818,
+          "end": 1031
+        }
+      ],
+      "text": "“[T]he chief use of habeas corpus has been to seek the release of persons held in actual, physical custody in prison or jail,” Jones v. Cunningham,, and petitioner’s claim fits that bill."
+    },
+    {
+      "start": 1638.155,
+      "end": 1643.805,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1034,
+          "end": 1138
+        }
+      ],
+      "text": "Nor would there be any other evident home in federal law for such claims brought by federal prisoners."
+    },
+    {
+      "start": 1643.805,
+      "end": 1659.435,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1140,
+          "end": 1409
+        }
+      ],
+      "text": "The court of appeals was plainly wrong to suggest that an implied right of action under Bivens v. Six Unknown Named Agents of the Federal Bureau of Narcotics,, would be an appropriate means for seeking a transfer from prison to prerelease custody."
+    },
+    {
+      "start": 1659.435,
+      "end": 1666.26,
+      "paragraph": 56,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1410,
+          "end": 1522
+        }
+      ],
+      "text": "C. The government nevertheless maintains that p etitioner’s claim will ultimately fail for at least two reasons."
+    },
+    {
+      "start": 1666.26,
+      "end": 1673.185,
+      "paragraph": 56,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1523,
+          "end": 1640
+        }
+      ],
+      "text": "As the district court found, petitioner failed to exhaust BOP’s administrative remedies for his First Step Act claim."
+    },
+    {
+      "start": 1673.185,
+      "end": 1687.44,
+      "paragraph": 56,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1642,
+          "end": 1820
+        }
+      ],
+      "text": "Of greater systemic importance, the First Step Act itself amended 18 U.S.C. 3621(b) to foreclose judicial review of BOP’s “ designation” of a prisoner’s “place of imprisonment.”"
+    },
+    {
+      "start": 1687.44,
+      "end": 1702.495,
+      "paragraph": 56,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1822,
+          "end": 1915
+        },
+        {
+          "page": 27,
+          "start": 4,
+          "end": 117
+        }
+      ],
+      "text": "The statutory text and context make clear that Section 3621(b)’s judicial-review bar encompasses challenges to BOP’s placement of a prisoner in a prison as opposed to a halfway house or home confinement."
+    },
+    {
+      "start": 1702.495,
+      "end": 1714.27,
+      "paragraph": 57,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 118,
+          "end": 320
+        }
+      ],
+      "text": "D. Although this Court could affirm the judgment below on an alternative ground, its usual practice would be to vacate and remand for the court of appeals to consider those issues in the first instance."
+    },
+    {
+      "start": 1714.27,
+      "end": 1726.325,
+      "paragraph": 57,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 322,
+          "end": 476
+        }
+      ],
+      "text": "That course is particularly warranted here because the Section 3621(b) issue is important and has not been widely ventilated among the courts of appeals."
+    },
+    {
+      "start": 1726.325,
+      "end": 1741.98,
+      "paragraph": 57,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 478,
+          "end": 734
+        }
+      ],
+      "text": "Yet because that issue would render the question presented here academic, and petitioner will likely be transferred to a halfway house within months in any event, the Court may alternatively wish to dismiss the writ of certiorari as improvidently granted."
+    },
+    {
+      "start": 1741.98,
+      "end": 1743.68,
+      "paragraph": 58,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 735,
+          "end": 743
+        }
+      ],
+      "text": "ARGUMENT"
+    },
+    {
+      "start": 1743.68,
+      "end": 1752.73,
+      "paragraph": 59,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 744,
+          "end": 865
+        }
+      ],
+      "text": "A CLAIM SEEKING TRANSFER FROM PRISON TO A HALFWAY HOUSE OR HOME CONFINEMENT BASED ON TIME CREDITS IS COGNIZABLE IN HABEAS"
+    },
+    {
+      "start": 1752.73,
+      "end": 1761.73,
+      "paragraph": 60,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 869,
+          "end": 988
+        }
+      ],
+      "text": "Section 2241 Is The Appropriate Vehicle For A Federal Prisoner Seeking Release From Unlawfully Prolonged Imprisonment"
+    },
+    {
+      "start": 1761.73,
+      "end": 1772.68,
+      "paragraph": 61,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 989,
+          "end": 1213
+        }
+      ],
+      "text": "“Our legal system is committed to guaranteeing that prisoner claims of illegal conduct by their custodians are fairly handled according to law.” (brackets and citation omitted)."
+    },
+    {
+      "start": 1772.68,
+      "end": 1780.06,
+      "paragraph": 61,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 1214,
+          "end": 1316
+        }
+      ],
+      "text": "For decades, prisoner litigation has “account[ed] for an outsized share of filings ” in federal court."
+    },
+    {
+      "start": 1780.06,
+      "end": 1781.51,
+      "paragraph": 61,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 1356,
+          "end": 1363
+        }
+      ],
+      "text": "(2006)."
+    },
+    {
+      "start": 1781.51,
+      "end": 1794.94,
+      "paragraph": 61,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 1366,
+          "end": 1591
+        }
+      ],
+      "text": "In response, Congress has channeled prisoner s’ claims into different procedural avenues, and this Court has often had occasion to distinguish the domain of federal habeas from that of others, especially civil-rights suits."
+    },
+    {
+      "start": 1794.94,
+      "end": 1799.74,
+      "paragraph": 61,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 1593,
+          "end": 1668
+        }
+      ],
+      "text": "In doing so, it has repeatedly recognized that habeas is appropriate for a"
+    },
+    {
+      "start": 1799.74,
+      "end": 1805.54,
+      "paragraph": 62,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 4,
+          "end": 84
+        }
+      ],
+      "text": "claim seeking release from allegedly unlawfully prolonged confinement in prison."
+    },
+    {
+      "start": 1805.54,
+      "end": 1807.64,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 85,
+          "end": 103
+        }
+      ],
+      "text": "1. Federal habeas."
+    },
+    {
+      "start": 1807.64,
+      "end": 1816.215,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 106,
+          "end": 233
+        }
+      ],
+      "text": "“The term habeas corpus is a generic term,” Ex parte Bollman, 4 Cranch 75, 84 (1807), which means “that you have the body.”"
+    },
+    {
+      "start": 1816.215,
+      "end": 1827.395,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 235,
+          "end": 415
+        }
+      ],
+      "text": "“Over the centuries, a number of writs of habeas corpus evolved at common law,” the “most notable” among them being “habeas corpus ad subjiciendum, often called the ‘Great Writ.’"
+    },
+    {
+      "start": 1827.395,
+      "end": 1828.87,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 416,
+          "end": 484
+        }
+      ],
+      "text": "” Brown v. Davenport."
+    },
+    {
+      "start": 1828.87,
+      "end": 1838.675,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 486,
+          "end": 685
+        }
+      ],
+      "text": "The purpose of th at writ was to “ inquire into illegal detention with a view to an order releasing the petitioner.” (brackets and citation omitted)."
+    },
+    {
+      "start": 1838.675,
+      "end": 1844.575,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 688,
+          "end": 803
+        }
+      ],
+      "text": "If granted, the writ issued to the petitioner’s custodian and ordered the petitioner’s release from confinement."
+    },
+    {
+      "start": 1844.575,
+      "end": 1847.05,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 848,
+          "end": 874
+        }
+      ],
+      "text": "(Gorsuch, J., concurring)."
+    },
+    {
+      "start": 1847.05,
+      "end": 1851.35,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 875,
+          "end": 947
+        }
+      ],
+      "text": "At the Founding, the role of habeas was much narrower than it is today."
+    },
+    {
+      "start": 1851.35,
+      "end": 1860.675,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 949,
+          "end": 1109
+        }
+      ],
+      "text": "The imposition of a “sentence after conviction ‘by a court of competent jurisdiction ’ was ‘in itself sufficient cause ’ for a prisoner ’s continued detention."
+    },
+    {
+      "start": 1860.675,
+      "end": 1868.755,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 1110,
+          "end": 1261
+        }
+      ],
+      "text": "” Jones v. Hendrix, (quoting Davenport; other citations, emphasis, and internal quotation marks omitted)."
+    },
+    {
+      "start": 1868.755,
+      "end": 1875.98,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 1263,
+          "end": 1416
+        }
+      ],
+      "text": "Among the writ’s purposes was to secure a pretrial detainee’s “admission to bail.” see Bollman, 4 Cranch at 100."
+    },
+    {
+      "start": 1875.98,
+      "end": 1886.435,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 1418,
+          "end": 1560
+        }
+      ],
+      "text": "The Judiciary Act of 1789, ch. 20,, authorized the federal courts to grant writs of habeas corpus for federal “prisoners in gaol.”"
+    },
+    {
+      "start": 1886.435,
+      "end": 1904.315,
+      "paragraph": 65,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 1580,
+          "end": 1799
+        },
+        {
+          "page": 29,
+          "start": 4,
+          "end": 39
+        }
+      ],
+      "text": "“In 1867, Congress expanded the federal courts’ habeas powers to cover ‘all cases where any person,’ ” including a state prisoner, “ ‘may be restrained of his or her liberty in violation of the constitution, or of any treaty or law of the United States."
+    },
+    {
+      "start": 1904.315,
+      "end": 1909.665,
+      "paragraph": 65,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 40,
+          "end": 124
+        }
+      ],
+      "text": "’ ” Jones, (quoting Act of Feb. 5, 1867, ch. 28, )."
+    },
+    {
+      "start": 1909.665,
+      "end": 1924.295,
+      "paragraph": 65,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 125,
+          "end": 370
+        }
+      ],
+      "text": "“[O]ver the years, the writ of habeas corpus evolved as a remedy available to effect discharge from any confinement contrary to the Constitution or fundamental law, even though imposed pursuant to conviction by a court of competent jurisdiction."
+    },
+    {
+      "start": 1924.295,
+      "end": 1925.72,
+      "paragraph": 65,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 371,
+          "end": 399
+        }
+      ],
+      "text": "” Preiser;"
+    },
+    {
+      "start": 1925.72,
+      "end": 1931.42,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 420,
+          "end": 501
+        }
+      ],
+      "text": "Congress inaugurated the modern statutory framework for federal habeas in 1948."
+    },
+    {
+      "start": 1931.42,
+      "end": 1941.87,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 504,
+          "end": 569
+        }
+      ],
+      "text": "Act of June 25, 1948, ch. 646, §§ 2241 -2255, -968."
+    },
+    {
+      "start": 1941.87,
+      "end": 1958.55,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 571,
+          "end": 815
+        }
+      ],
+      "text": "It “ largely recodified the federal courts’ pre -existing habeas authority” in 28 U.S.C. 2241 and 2243, “which, respectively, confer the power to grant the writ and direct the issuing court to ‘dispose of the matter as law and justice require.’"
+    },
+    {
+      "start": 1958.55,
+      "end": 1963.475,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 816,
+          "end": 900
+        }
+      ],
+      "text": "” Jones; see §§ 2241, 2243."
+    },
+    {
+      "start": 1963.475,
+      "end": 1976.755,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 902,
+          "end": 1089
+        }
+      ],
+      "text": "Congress also enacted 28 U.S.C. 2255 “as a separate remedial vehicle specifically designed for federal prisoners’ collateral attacks ” on the validity of their convictions and sentences."
+    },
+    {
+      "start": 1976.755,
+      "end": 1992.71,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 1117,
+          "end": 1348
+        }
+      ],
+      "text": "Unlike a Section 2241 petition, which is typically filed in the district where the prisoner is confined, a Section 2255 motion to “vacate, set aside or correct the sentence” must be filed in “the court which imposed the sentence.”"
+    },
+    {
+      "start": 1992.71,
+      "end": 2004.115,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 1370,
+          "end": 1544
+        }
+      ],
+      "text": "But Section 2241 remained the procedural mechanism for a federal prisoner to “ challenge [] ‘the legality of his detention’ without attacking the validity of his sentence.”"
+    },
+    {
+      "start": 2004.115,
+      "end": 2021.32,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 1572,
+          "end": 1829
+        }
+      ],
+      "text": "Thus, for instance, a prisoner would use Section 2241 “to argue that he is being detained in a place or manner not authorized by the sentence ” or “that he has unlawfully been denied parole or good-time credits. ”; see Brian R. Means, Federal Habeas"
+    },
+    {
+      "start": 2021.32,
+      "end": 2030.395,
+      "paragraph": 67,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 4,
+          "end": 81
+        }
+      ],
+      "text": "Manual: A Guide to Federal Habeas Corpus Litigation § 1:29, at 49-51 (2026)."
+    },
+    {
+      "start": 2030.395,
+      "end": 2041.27,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 82,
+          "end": 240
+        }
+      ],
+      "text": "By the 1950s, this Court had broadly expanded prisoners’ access to habeas relief, which imposed mounting costs on state and federal criminal-justice systems."
+    },
+    {
+      "start": 2041.27,
+      "end": 2058.125,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 276,
+          "end": 612
+        }
+      ],
+      "text": "In the following decades, the Court accordingly sought to “develop doctrines” —e.g., procedural -default rules and limitations on the retroactive effect of judicial precedent —“ ‘aimed at returning the Great Writ closer to its historic office. ’ ”; see (Gorsuch, J., concurring)."
+    },
+    {
+      "start": 2058.125,
+      "end": 2063.805,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 615,
+          "end": 678
+        }
+      ],
+      "text": "The Antiterrorism and Effective Death Penalty Act of 1996, Pub."
+    },
+    {
+      "start": 2063.805,
+      "end": 2082.085,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 679,
+          "end": 992
+        }
+      ],
+      "text": "L. No. 104-132,, further limited the availability of habeas relief for state and federal prisoners.; e.g., 28 U.S.C. 2244 (restricting second or successive petitions and imposing a one-year limitations period for state prisoners)."
+    },
+    {
+      "start": 2082.085,
+      "end": 2084.91,
+      "paragraph": 69,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 993,
+          "end": 1016
+        }
+      ],
+      "text": "2. Section 1983 claims."
+    },
+    {
+      "start": 2084.91,
+      "end": 2107.565,
+      "paragraph": 69,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 1018,
+          "end": 1388
+        }
+      ],
+      "text": "Beginning in the 1960s, an increasing number of state prisoners’ suits in federal court arose under 42 U.S.C. 1983. e.g., Cooper v. Pate, (holding that a prisoner ’s complaint that “ he was denied permission to purchase certain religious publications and denied other privileges enjoyed by other prisoners ” stated a Section 1983 claim)."
+    },
+    {
+      "start": 2107.565,
+      "end": 2127.145,
+      "paragraph": 69,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 1390,
+          "end": 1668
+        }
+      ],
+      "text": "That provision, Section 1 of “ a statute variously known as the Ku Klux Act of 1871, the Civil Rights Act of 1871, and the Enforcement Act of 1871,” Baxter v. Bracey, (Thomas, J., dissenting from denial of certiorari), now provides in pertinent part:"
+    },
+    {
+      "start": 2127.145,
+      "end": 2134.52,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 1670,
+          "end": 1772
+        }
+      ],
+      "text": "Every person who, under color of any statute, ordinance, regulation, custom, or usage, of any State or"
+    },
+    {
+      "start": 2134.52,
+      "end": 2141.795,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 4,
+          "end": 105
+        }
+      ],
+      "text": "Territory or the District of Columbia, subjects, or causes to be subjected, any citizen of the United"
+    },
+    {
+      "start": 2141.795,
+      "end": 2158.225,
+      "paragraph": 72,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 106,
+          "end": 393
+        }
+      ],
+      "text": "States or other person within the jurisdiction thereof to the deprivation of any rights, privileges, or immunities secured by the Constitution and laws, shall be liable to the party injured in an action at law, suit in equity, or other proper proceeding for redress [.]."
+    },
+    {
+      "start": 2158.225,
+      "end": 2169.225,
+      "paragraph": 73,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 394,
+          "end": 539
+        }
+      ],
+      "text": "“Ordinarily, plaintiffs pursuing civil rights claims under 42 U.S.C. § 1983 need not exhaust administrative remedies before filing suit in court."
+    },
+    {
+      "start": 2169.225,
+      "end": 2170.6,
+      "paragraph": 73,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 540,
+          "end": 586
+        }
+      ],
+      "text": "” Porter v. Nussle."
+    },
+    {
+      "start": 2170.6,
+      "end": 2202.16,
+      "paragraph": 73,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 589,
+          "end": 1020
+        }
+      ],
+      "text": "But a “flood of nonmeritorious claims” filed by prisoners under Section 1983, Perttu,, prompted the enactment of the Prison Litigation Reform Act of 1995 (PLRA), 42 U.S.C. 1997e, which, among other things, requires prisoners to exhaust administrative remedies before filing suit s “with respect to prison conditions under section 1983 * * * or any other Federal law,” 42 U.S.C. 1997e(a)."
+    },
+    {
+      "start": 2202.16,
+      "end": 2209.435,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 1055,
+          "end": 1166
+        }
+      ],
+      "text": "Federal prisoners cannot invoke Section 1983 because their custodians do not “act[] under color of state law.”"
+    },
+    {
+      "start": 2209.435,
+      "end": 2211.835,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 1214,
+          "end": 1239
+        }
+      ],
+      "text": "(Scalia, J., concurring)."
+    },
+    {
+      "start": 2211.835,
+      "end": 2235.265,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 1241,
+          "end": 1628
+        }
+      ],
+      "text": "Besides habeas, therefore, federal prisoners may attempt to sue prison officials for damages under the Federal Tort Claims Act (FTCA), 28 U.S.C. 1346(b), 2671 -2680; or under Bivens v. Six Unknown Named Agents of the Federal Bureau of Narcotics; see (1980 ); but see pp. 32-33, infra."
+    },
+    {
+      "start": 2235.265,
+      "end": 2256.245,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 1630,
+          "end": 1818
+        },
+        {
+          "page": 32,
+          "start": 4,
+          "end": 181
+        }
+      ],
+      "text": "Or they may seek mandamus relief, 28 U.S.C. 1361, or injunctive relief directly under the Constitution for violations of constitutional rights, see Correctional Servs. Corp. v. Malesko,, or under the Administrative Procedure Act (APA), 5 U.S.C. 551 et seq., 701 et seq.; 3."
+    },
+    {
+      "start": 2256.245,
+      "end": 2260.175,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 182,
+          "end": 229
+        }
+      ],
+      "text": "Distinguishing habeas and civil-rights claims."
+    },
+    {
+      "start": 2260.175,
+      "end": 2268.225,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 232,
+          "end": 382
+        }
+      ],
+      "text": "In a series of decisions, this Court has clarified which prisoner claims can (and must) be brought in habeas petitions rather than civil-rights suits."
+    },
+    {
+      "start": 2268.225,
+      "end": 2284.755,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 384,
+          "end": 626
+        }
+      ],
+      "text": "In general, “[c] hallenges to the validity of any confinement or to particulars affecting its duration are the province of habeas corpus,” and “requests for relief turning on circumstances of confinement may be presented in a § 1983 action.”"
+    },
+    {
+      "start": 2284.755,
+      "end": 2294.635,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 689,
+          "end": 921
+        }
+      ],
+      "text": "A line of cases led by Heck v. Humphrey,, for example, holds that “claims that [a]re really assaults on a prior conviction ” must be brought in habeas. a."
+    },
+    {
+      "start": 2294.635,
+      "end": 2298.16,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 922,
+          "end": 974
+        }
+      ],
+      "text": "Most re levant here is Preiser v. Rodriguez, supra."
+    },
+    {
+      "start": 2298.16,
+      "end": 2326.87,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 976,
+          "end": 1437
+        }
+      ],
+      "text": "In Preiser, “state prisoners who were deprived of good-conduct-time credits by the New York State Department of Correctional Services as a result of disciplinary proceedings” filed suits under Section 1983 “[a]lleg -ing that the Department had acted unconstitutionally in depriving them of the credits ” and seeking “ injunctive relief to compel restoration of the credits, which in each case would result in their immediate release from confinement in prison."
+    },
+    {
+      "start": 2326.87,
+      "end": 2338.95,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 1464,
+          "end": 1640
+        }
+      ],
+      "text": "This Court held that, notwithstanding the “literal applicability” of Section 1983’s “terms, ” a habeas action was the “sole federal remedy” for such a claim., 500."
+    },
+    {
+      "start": 2338.95,
+      "end": 2355.43,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 1643,
+          "end": 1870
+        },
+        {
+          "page": 33,
+          "start": 4,
+          "end": 51
+        }
+      ],
+      "text": "After canvassing the writ ’s historical development in the United States, the Court described habeas as “the specific instrument” for a prisoner who complains “ that he is being unlawfully subjected to physical restraint ” and seeks “to obtain release from such confinement."
+    },
+    {
+      "start": 2355.43,
+      "end": 2392.82,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 68,
+          "end": 704
+        }
+      ],
+      "text": "It concluded that t he prisoners’ claims fit that description because “[t]hey alleged that the deprivation of their good-conduct-time credits was causing or would cause them to be in illegal physical confinement ”—i.e., unlawful “detention * * * in prison”—“and they sought restoration of those good-time credits, which * * * meant their immediate release from physical custody. ”; cf. ibid. (noting that habeas was the proper vehicle “[e]ven if the restoration of the [prisoners’] credits would not have resulted in their immediate release, but only in shortening the length of their actual confinement in prison ”)."
+    },
+    {
+      "start": 2392.82,
+      "end": 2417.225,
+      "paragraph": 75,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 705,
+          "end": 1055
+        }
+      ],
+      "text": "The Court explained that allowing such claims to proceed under Section 1983 would enable prisoners to circumvent the habeas statutes ’ streamlined procedures and requirement that prisoners exhaust administrative remedies. see 28 U.S.C. 2243, 2254(b); cf. p. 20, supra (discussing the subsequent enactment of the PLRA)."
+    },
+    {
+      "start": 2417.225,
+      "end": 2454.06,
+      "paragraph": 75,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1058,
+          "end": 1751
+        }
+      ],
+      "text": "It repeatedly distinguished prisoners’ challenges to “the fact or duration of [the] physical confinement itself ” from challenges to “the conditions of their confinement” and suits for damages that “attack[] something other than the fact or length of * * * confinement ” and “seek[] something other than immediate or more speedy release.” see (reserving the question whether habeas in addition to Section 1983 is “available to challenge such prison conditions”); but see (noting that the Court “has never followed the speculation in Preiser” that conditions-of-confinement claims might be cognizable in habeas)."
+    },
+    {
+      "start": 2454.06,
+      "end": 2474.97,
+      "paragraph": 75,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1753,
+          "end": 1854
+        },
+        {
+          "page": 34,
+          "start": 4,
+          "end": 254
+        }
+      ],
+      "text": "The Preiser Court’s bottom -line holding, however, was that “when a state prisoner is challenging the very fact or duration of his physical imprisonment, and the relief he seeks is a determination that he is entitled to immediate release or a speedier release from that imprisonment, ” habeas is the appropriate avenue for relief. b."
+    },
+    {
+      "start": 2474.97,
+      "end": 2480.97,
+      "paragraph": 75,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 255,
+          "end": 335
+        }
+      ],
+      "text": "Preiser ’s basic distinction between habeas and Section 1983 claims has endured."
+    },
+    {
+      "start": 2480.97,
+      "end": 2494.3,
+      "paragraph": 75,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 337,
+          "end": 541
+        }
+      ],
+      "text": "The Court applied Preiser in holding that a prisoner’s claim seeking the restoration of good-time credits had to be brought in habeas, but his related claim for damages could proceed under Section 1983."
+    },
+    {
+      "start": 2494.3,
+      "end": 2506.225,
+      "paragraph": 76,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 594,
+          "end": 784
+        }
+      ],
+      "text": "In Wilkinson v. Dotson,, Ohio prisoners invoked Section 1983 to chal lenge the constitutionality of the State’s parole procedures, seeking new parole hearings as relief."
+    },
+    {
+      "start": 2506.225,
+      "end": 2512.23,
+      "paragraph": 76,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 801,
+          "end": 874
+        }
+      ],
+      "text": "This Court held that Section 1983 was the right vehicle for those claims."
+    },
+    {
+      "start": 2512.23,
+      "end": 2538.935,
+      "paragraph": 76,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 876,
+          "end": 1361
+        }
+      ],
+      "text": "The Court explained that although “a § 1983 action will not lie when a state prisoner challenges ‘the fact or duration of his confinement, ’ and seeks either ‘immediate release from prison, ’ or the ‘shortening ’ of his term of confinement,” that principle did not apply because the prisoners demanded only new parole procedures; neither sought “ an injunction ordering his immediate or speedier release into the community. ”, 82 (quoting Preiser, )."
+    },
+    {
+      "start": 2538.935,
+      "end": 2554.015,
+      "paragraph": 76,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 1363,
+          "end": 1595
+        }
+      ],
+      "text": "“Success for Dotson,” for example, would “not mean immediate release from confinement or a shorter stay in prison; it mean[t] at most new eligibility review, which at most w[ould] speed consideration of a new parole application.”"
+    },
+    {
+      "start": 2554.015,
+      "end": 2570.995,
+      "paragraph": 77,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 1608,
+          "end": 1776
+        },
+        {
+          "page": 35,
+          "start": 4,
+          "end": 92
+        }
+      ],
+      "text": "In a concurring opinion, Justice Scalia explained that “[i]t is one thing to say that permissible habeas relief, as our cases interpret the statute, includes ordering a ‘quantum change in the level of custody, ’ such as release from incarceration to parole."
+    },
+    {
+      "start": 2570.995,
+      "end": 2574.695,
+      "paragraph": 77,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 93,
+          "end": 195
+        }
+      ],
+      "text": "” Dotson, (quoting Graham v. Broglin, (Posner, J.))."
+    },
+    {
+      "start": 2574.695,
+      "end": 2589.45,
+      "paragraph": 77,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 197,
+          "end": 438
+        }
+      ],
+      "text": "It would be “quite another ” thing, however, “to say that the habeas statute authorizes federal courts to order relief that neither terminates custody, accelerates the future date of release from custody, nor reduces the level of custody.”"
+    },
+    {
+      "start": 2589.45,
+      "end": 2603.575,
+      "paragraph": 78,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 446,
+          "end": 694
+        }
+      ],
+      "text": "In Skinner v. Switzer,, the Court echoed Justice Scalia’s description of habeas’s province in the course of holding that a prisoner’s suit “seeking DNA testing of crime-scene evidence ” was properly brought under Section 1983."
+    },
+    {
+      "start": 2603.575,
+      "end": 2625.135,
+      "paragraph": 78,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 724,
+          "end": 1078
+        }
+      ],
+      "text": "It noted the dearth of cases “ in which the Court has recognized habeas as the sole remedy, or even an available one, where the relief sought would ‘neither terminate custody, accelerate the future date of release from custody, nor reduce the level of custody.’ ” (quoting Dotson, (Scalia, J., concurring)) (brackets omitted)."
+    },
+    {
+      "start": 2625.135,
+      "end": 2637.59,
+      "paragraph": 78,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 1081,
+          "end": 1279
+        }
+      ],
+      "text": "Most recently, in Jones, as noted above, the Court observed that Section 2241 would be available when a federal prisoner contends “that he has unlawfully been denied parole or good-time credits.”"
+    },
+    {
+      "start": 2637.59,
+      "end": 2646.215,
+      "paragraph": 79,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 1301,
+          "end": 1422
+        }
+      ],
+      "text": "A Claim Alleging The Unlawful Withholding Of Release From Prison To A Halfway House Or Home Confinement Sounds In Habeas"
+    },
+    {
+      "start": 2646.215,
+      "end": 2657.94,
+      "paragraph": 80,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 1423,
+          "end": 1588
+        }
+      ],
+      "text": "Under the foregoing principles and precedents, petitioner’s First Step Act claim for earlier transfer out of prison would be cognizable in habeas under Section 2241."
+    },
+    {
+      "start": 2657.94,
+      "end": 2663.465,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 7,
+          "end": 82
+        }
+      ],
+      "text": "Petitioner asserts a statutory entitlement to be transferred out of prison"
+    },
+    {
+      "start": 2663.465,
+      "end": 2692.695,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 83,
+          "end": 512
+        }
+      ],
+      "text": "Petitioner’s Section 2241 petition raises several claims, some of which may not be cognizable in habeas —such as his claim that “BOP does not consider inmates in good faith for transfer to home confinement or [a] halfway house using the § 3621(b) factors.” cf. ( finding that a claim seeking “consideration of a new parole application” is cognizable under Section 1983 rather than habeas )."
+    },
+    {
+      "start": 2692.695,
+      "end": 2704.85,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 514,
+          "end": 714
+        }
+      ],
+      "text": "But petitioner’s pro se habeas petition also appears to allege that BOP unlawfully failed to apply earned First Step Act time credits toward petitioner’s transfer from prison to prerelease custody."
+    },
+    {
+      "start": 2704.85,
+      "end": 2705.95,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 730,
+          "end": 736
+        }
+      ],
+      "text": "D. Ct."
+    },
+    {
+      "start": 2705.95,
+      "end": 2708.05,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 737,
+          "end": 755
+        }
+      ],
+      "text": "Doc. 1-1, at 41."
+    },
+    {
+      "start": 2708.05,
+      "end": 2730.335,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 757,
+          "end": 1150
+        }
+      ],
+      "text": "Both the court of appeals’ opinion and this Court’s statement of the question presented reflect the premise that “ the nature of [petitioner’s] requested relief is transfer to a halfway house or home confinement.” see p. I, supra; see also (focusing on “the allegations made” and “the relief sought” to assess whether a claim must be brought via habeas)."
+    },
+    {
+      "start": 2730.335,
+      "end": 2746.04,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1151,
+          "end": 1401
+        }
+      ],
+      "text": "Such a claim properly sounds in habeas because it challenges the “duration of [the prisoner’s] physical imprisonment, and the relief he seeks is a determination that he is entitled to immediate release or a speedier release from that imprisonment.”"
+    },
+    {
+      "start": 2746.04,
+      "end": 2752.615,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1430,
+          "end": 1542
+        }
+      ],
+      "text": "It is therefore materially analogous to a claim seeking release on parole or, as discussed further below, bail."
+    },
+    {
+      "start": 2752.615,
+      "end": 2768.145,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1544,
+          "end": 1783
+        }
+      ],
+      "text": "As Justice Scalia summarized, under this Court’s cases interpreting Section 2241, “habeas relief ” is permissible for a prisoner seeking “a quantum change in the level of custody ” as substantial as “ release from incarceration to parole."
+    },
+    {
+      "start": 2768.145,
+      "end": 2773.72,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1784,
+          "end": 1818
+        },
+        {
+          "page": 37,
+          "start": 4,
+          "end": 70
+        }
+      ],
+      "text": "” Dotson, (Scalia, J., concurring ) (citation and internal quotation marks omitted)."
+    },
+    {
+      "start": 2773.72,
+      "end": 2786.575,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 72,
+          "end": 286
+        }
+      ],
+      "text": "But confirming that analogy does not require the Court to decide, as petitioner has suggested, that every claim seeking a ny “reduction in the level of custody” (Cert. ) would be cognizable in habeas."
+    },
+    {
+      "start": 2786.575,
+      "end": 2801.13,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 287,
+          "end": 571
+        }
+      ],
+      "text": "Compare Graham, (stating that a claim seeking transfer from solitary confinement to the prison’s general population would lie in habeas), with Sylvester v. Hanks, (Easterbrook, J.) ( expressing “some doubt” about that proposition)."
+    },
+    {
+      "start": 2801.13,
+      "end": 2813.985,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 574,
+          "end": 760
+        }
+      ],
+      "text": "For present purposes, it suffices to say that a prisoner’s claim seeking an accelerated transfer out of prison (i.e., a transfer “into the community” ) is cognizable under Section 2241."
+    },
+    {
+      "start": 2813.985,
+      "end": 2816.96,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 787,
+          "end": 828
+        }
+      ],
+      "text": "Petitioner’s claim fits that description."
+    },
+    {
+      "start": 2816.96,
+      "end": 2829.535,
+      "paragraph": 84,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 829,
+          "end": 1025
+        }
+      ],
+      "text": "Even so, that does not mean that petitioner’s claim or other similar claims would necessarily succeed on the merits (even setting aside the procedural problems discussed below, pp. 35-40, infra)."
+    },
+    {
+      "start": 2829.535,
+      "end": 2869.475,
+      "paragraph": 84,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1027,
+          "end": 1564
+        }
+      ],
+      "text": "Here, for example, assuming that petitioner has earned a sufficient number of First Step Act time credits (which “shall be applied toward time in prerelease custody or supervised release,” 18 U.S.C. 3632( d)(4)(C)), he will have no entitlement to transfer to prerelease custody unless he satisfies other requirements, such as having “ shown through * * * periodic risk reassessments a demonstrated recidivism risk reduction or ha [ving] maintained a minimum or low recidivism risk,” 18 U.S.C. 3624(g)(1)(B); see 18 U.S.C. 3624 (g)(1)."
+    },
+    {
+      "start": 2869.475,
+      "end": 2879.825,
+      "paragraph": 84,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1566,
+          "end": 1746
+        }
+      ],
+      "text": "But if a prisoner has satisfied all the requirements for transfer out of prison and alleges that BOP has unlawfully withheld the transfer, habeas would be the appropriate remedy."
+    },
+    {
+      "start": 2879.825,
+      "end": 2889.175,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 7,
+          "end": 146
+        }
+      ],
+      "text": "Although transfer to prerelease custody entails the government’s continued legal custody, that does not disqualify it as a habeas remedy"
+    },
+    {
+      "start": 2889.175,
+      "end": 2900.525,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 147,
+          "end": 343
+        }
+      ],
+      "text": "One counterargument is that federal prisoners who are transferred to prerelease custody —in contrast to those who are released outright or to supervised release—remain in the legal custody of BOP."
+    },
+    {
+      "start": 2900.525,
+      "end": 2902.25,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 346,
+          "end": 406
+        }
+      ],
+      "text": "See Fortner v. Eischen."
+    },
+    {
+      "start": 2902.25,
+      "end": 2924.835,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 408,
+          "end": 691
+        }
+      ],
+      "text": "A “person who has been sentenced to a term of imprisonment * * * [is] committed to the custody of the Bureau of Prisons until the expiration of the term imposed,” 18 U.S.C. 3621(a), and someone in prerelease custody is still serving his term of imprisonment, 18 U.S.C. 3624(c)(1)."
+    },
+    {
+      "start": 2924.835,
+      "end": 2936.985,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 693,
+          "end": 1006
+        }
+      ],
+      "text": "See (“ prisoners are deemed to be in ‘official detention ’ when BOP authorizes them to serve the last part of their sentences ” in halfway houses); ( a person in home confinement “remains in BOP ’s legal custody”)."
+    },
+    {
+      "start": 2936.985,
+      "end": 2950.09,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 1009,
+          "end": 1204
+        }
+      ],
+      "text": "If habeas is supposed to be a mechanism for terminating custody, it might be considered a mismatch for a claim that, even if successful, leave s the petitioner in the government’s legal custody."
+    },
+    {
+      "start": 2950.09,
+      "end": 2954.065,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 1205,
+          "end": 1268
+        }
+      ],
+      "text": "But that argument cannot be reconciled with this Court’s cases."
+    },
+    {
+      "start": 2954.065,
+      "end": 2966.67,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 1270,
+          "end": 1478
+        }
+      ],
+      "text": "It is well settled, as explained above, that habeas extends to claims alleging the unlawful denial of parole, see Jones,, and parolees have long been understood to remain in legal custody."
+    },
+    {
+      "start": 2966.67,
+      "end": 2976.97,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 1481,
+          "end": 1487
+        },
+        {
+          "page": 39,
+          "start": 4,
+          "end": 216
+        }
+      ],
+      "text": "Thus, if the prisoners in Preiser had “sought and obtained fully effective relief through federal habeas proceedings,”, they still would have remained in the legal custody of the State while on parole."
+    },
+    {
+      "start": 2976.97,
+      "end": 2988.3,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 303,
+          "end": 386
+        }
+      ],
+      "text": "People v. Santos, 298 N.Y.S.2d 526, 527 (N.Y. App. Div. 1969); see also N.Y. Exec."
+    },
+    {
+      "start": 2988.3,
+      "end": 2992.875,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 387,
+          "end": 422
+        }
+      ],
+      "text": "Law § 259 -i.2(b) (McKinney 2022)."
+    },
+    {
+      "start": 2992.875,
+      "end": 3009.08,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 424,
+          "end": 780
+        }
+      ],
+      "text": "Hence Preiser’s repeated emphasis that habeas is available to seek release from “physical confinement ” and “actual confinement” in “prison.” see (“physical restraint”); (“physical imprisonment”); e.g., Dotson, (“release into the community”; “a shorter stay in prison”)."
+    },
+    {
+      "start": 3009.08,
+      "end": 3014.63,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 782,
+          "end": 872
+        }
+      ],
+      "text": "A prisoner need not be seeking the total termination of custody in order to invoke habeas."
+    },
+    {
+      "start": 3014.63,
+      "end": 3062.57,
+      "paragraph": 88,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 1495,
+          "end": 1889
+        },
+        {
+          "page": 39,
+          "start": 1381,
+          "end": 2036
+        }
+      ],
+      "text": "Footnote 1: e.g., Samson v. California, (“an inmate-turned-parolee remains in the legal custody of the California Department of Corrections through the remainder of his term”); (“The Virginia statute provides that a paroled prisoner shall be released ‘into the custody of the Parole Board.’ ”); (“While on [federal] parole the convict is bound to remain in the legal custody and under the control of the warden until the expiration of the term.”); (“Even after the convict is at large by virtue of the parole granted, he is still deemed [by Michigan law] to be serving out the sentence imposed upon him, and he remains technically in the legal custody and under the control of the governor.”); (Illinois parolees are “considered in the legal custody of the warden of the penitentiary from which they were paroled”).",
+      "footnote": "1"
+    },
+    {
+      "start": 3062.57,
+      "end": 3064.52,
+      "paragraph": 88,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 2035,
+          "end": 2036
+        }
+      ],
+      "text": "End footnote 1.",
+      "transition": true,
+      "footnote": "1"
+    },
+    {
+      "start": 3064.52,
+      "end": 3070.545,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 873,
+          "end": 965
+        }
+      ],
+      "text": "That conclusion is consistent with the fundamental nature and historical roots of habeas."
+    },
+    {
+      "start": 3070.545,
+      "end": 3086.25,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 967,
+          "end": 1259
+        }
+      ],
+      "text": "“In England, as in the United States, the chief use of habeas corpus has been to seek the release of persons held in actual, physical custody in prison or jail,” Jones v. Cunningham,, not necessarily the termination of legal custody altogether."
+    },
+    {
+      "start": 3086.25,
+      "end": 3096.48,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 1261,
+          "end": 1380
+        },
+        {
+          "page": 40,
+          "start": 4,
+          "end": 139
+        }
+      ],
+      "text": "For instance, one of the principal uses of the writ in England was “to secure the admission to bail.” see (Thomas, J., concurring); (Sotomayor, J., dissenting)."
+    },
+    {
+      "start": 3096.48,
+      "end": 3104.205,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 141,
+          "end": 285
+        }
+      ],
+      "text": "But “he that [was] bailed,” like a parolee in modern times, remained “in supposition of law still in custody” —the custody of his sureties."
+    },
+    {
+      "start": 3104.205,
+      "end": 3123.46,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 287,
+          "end": 568
+        }
+      ],
+      "text": "2 Matthew Hale, The History of the Pleas of the Crown 124 (1736); see (Ginsburg, J., concurring); see also 18 U.S.C. 3142(c)(1)(B)(i) ( bail conditions may require the releasee to “ remain in the custody of a designated person”)."
+    },
+    {
+      "start": 3123.46,
+      "end": 3140.265,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 570,
+          "end": 863
+        }
+      ],
+      "text": "BOP’s legal custody over someone in prerelease custody is important for various purposes. e.g., United States v. Sack, (holding that abscondment from a halfway house violates the federal escape statute, 18 U.S.C. 751), cert. denied."
+    },
+    {
+      "start": 3140.265,
+      "end": 3143.565,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 865,
+          "end": 915
+        }
+      ],
+      "text": "But the availability of habeas is not one of them."
+    },
+    {
+      "start": 3143.565,
+      "end": 3152.64,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 916,
+          "end": 1074
+        }
+      ],
+      "text": "For similar reasons, it does not matter that “[t]he relevant statute calls those in prerelease custody ‘prisoners’ who are serving ‘a term of imprisonment.’"
+    },
+    {
+      "start": 3152.64,
+      "end": 3157.265,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1075,
+          "end": 1132
+        }
+      ],
+      "text": "” Fortner, (quoting 18 U.S.C. 3624(c))."
+    },
+    {
+      "start": 3157.265,
+      "end": 3167.545,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1134,
+          "end": 1309
+        }
+      ],
+      "text": "The statutes also make clear that prerelease custody in “a community correctional facility,” a “residential reentry center,” or “home confinement” does not happen in prison."
+    },
+    {
+      "start": 3167.545,
+      "end": 3175.22,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1312,
+          "end": 1364
+        }
+      ],
+      "text": "18 U.S.C. 3624(c)(1) and (2), 3624(g)(2)(A) and (B)."
+    },
+    {
+      "start": 3175.22,
+      "end": 3179.55,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1366,
+          "end": 1423
+        }
+      ],
+      "text": "Congress distinguishes prisons from community facilities."
+    },
+    {
+      "start": 3179.55,
+      "end": 3204.28,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1425,
+          "end": 1753
+        }
+      ],
+      "text": "See 18 U.S.C. 3621(g)(2) and (4) (referring to “a prison or community-based facility operated by” BOP and requiring annual reports providing details about “each prison and community-based facility”); 18 U.S.C. 3624(c)(5) (requiring annual reports about BOP’s “utilization of community corrections facilities”)."
+    },
+    {
+      "start": 3204.28,
+      "end": 3208.93,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1755,
+          "end": 1838
+        }
+      ],
+      "text": "And Congress distinguishes time spent in such settings from time spent in prison."
+    },
+    {
+      "start": 3208.93,
+      "end": 3225.235,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1840,
+          "end": 1858
+        },
+        {
+          "page": 41,
+          "start": 4,
+          "end": 237
+        }
+      ],
+      "text": "For instance, when someone in prerelease custody violates a condition of prerelease custody, BOP is authorized to “revoke the prisoner’s prerelease custody and require the prisoner to serve the remainder of the term of imprisonment * * * in prison.”"
+    },
+    {
+      "start": 3225.235,
+      "end": 3230.835,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 265,
+          "end": 340
+        }
+      ],
+      "text": "Continuing limitations on liberty are also consistent with habeas relief"
+    },
+    {
+      "start": 3230.835,
+      "end": 3238.21,
+      "paragraph": 92,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 341,
+          "end": 452
+        }
+      ],
+      "text": "It is also immaterial that prerelease custody entails significant practical limitations on prisoners’ freedom."
+    },
+    {
+      "start": 3238.21,
+      "end": 3259.215,
+      "paragraph": 92,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 453,
+          "end": 800
+        }
+      ],
+      "text": "As detailed above, prisoners who are transferred to prerelease custody based on First Step Act time credits remain subject to various constraints: those in home confinement are subject to electronic monitoring and can leave their residences only for approved reasons; and halfway houses impose curfews and treat certain items as contraband."
+    },
+    {
+      "start": 3259.215,
+      "end": 3266.895,
+      "paragraph": 92,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 802,
+          "end": 845
+        }
+      ],
+      "text": "See 18 U.S.C. 3624(g)(2); pp. 5, 9, supra."
+    },
+    {
+      "start": 3266.895,
+      "end": 3270.145,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 846,
+          "end": 884
+        }
+      ],
+      "text": "Again, parole is materially analogous."
+    },
+    {
+      "start": 3270.145,
+      "end": 3299.505,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 886,
+          "end": 1415
+        }
+      ],
+      "text": "Parolees have always been subject to “ conditions [that] restrict their activities substantially beyond the ordinary restrictions imposed by law on an individual citizen.” e.g., ibid. (“Typically, * * * they must seek permission from their parole officers before engaging in specified activities, such as changing employment or living quarters, marrying, acquiring or operating a motor vehicle, traveling outside the community, and incurring substantial indebtedness.”)."
+    },
+    {
+      "start": 3299.505,
+      "end": 3316.31,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1417,
+          "end": 1741
+        }
+      ],
+      "text": "In Jones v. Cunningham, supra, this Court held that parole itself was sufficiently restrictive to render a parolee “in custody” for purposes of seeking habeas. (quoting 28 U.S.C. 2241); The Court has applied the same reasoning in the bail context."
+    },
+    {
+      "start": 3316.31,
+      "end": 3321.535,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1808,
+          "end": 1853
+        },
+        {
+          "page": 42,
+          "start": 4,
+          "end": 47
+        }
+      ],
+      "text": "Federal supervised release similarly imposes serious restrictions on releasees’ liberty."
+    },
+    {
+      "start": 3321.535,
+      "end": 3324.135,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 50,
+          "end": 69
+        }
+      ],
+      "text": "See pp. 7-8, supra."
+    },
+    {
+      "start": 3324.135,
+      "end": 3343.39,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 71,
+          "end": 496
+        }
+      ],
+      "text": "Indeed, some parolees and supervised releasees are required to live in the same environments as federal prisoners in prerelease custody. e.g., United States v. Anderson, (“ placement in a halfway house should be viewed as a legitimate additional condition ” of supervised release); (parolee placed in home confinement)."
+    },
+    {
+      "start": 3343.39,
+      "end": 3351.62,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 499,
+          "end": 621
+        }
+      ],
+      "text": "But such restrictions do not prevent habeas from being used to obtain release from prison to parole or supervised release."
+    },
+    {
+      "start": 3351.62,
+      "end": 3369.85,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 623,
+          "end": 926
+        }
+      ],
+      "text": "That is because “[t]he liberty of a parolee ” or releasee “enables him to do a wide range of things open to persons who have never been convicted of any crime,” such as being “ gainfully employed and * * * free to be with family and friends and to form the other enduring attachments of normal life."
+    },
+    {
+      "start": 3369.85,
+      "end": 3371.25,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 927,
+          "end": 958
+        }
+      ],
+      "text": "” Morrissey."
+    },
+    {
+      "start": 3371.25,
+      "end": 3373.725,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 959,
+          "end": 990
+        }
+      ],
+      "text": "So too with prerelease custody."
+    },
+    {
+      "start": 3373.725,
+      "end": 3382.1,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 992,
+          "end": 1160
+        }
+      ],
+      "text": "It serves purposes that are similar to parole and supervised release: namely, helping a prisoner “adjust to and prepare for” his “reentry * * * into the community.”"
+    },
+    {
+      "start": 3382.1,
+      "end": 3394.055,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1162,
+          "end": 1362
+        }
+      ],
+      "text": "18 U.S.C. 3524(c)(1 ); e.g., Mont v. United States, (“ Congress provided for supervised release to facilitate a ‘transition to community life [.]’ ”)."
+    },
+    {
+      "start": 3394.055,
+      "end": 3413.91,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1365,
+          "end": 1829
+        }
+      ],
+      "text": "Accordingly, l ike parole and supervised release, prerelease custody in a halfway house or home confinement is generally “very different” from confinement in prison. see (noting the Sentencing Commission’s view that “ confinement in a community treatment center [i]s qualitatively different from a sentence of imprisonment ”)."
+    },
+    {
+      "start": 3413.91,
+      "end": 3424.04,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1831,
+          "end": 1900
+        },
+        {
+          "page": 43,
+          "start": 4,
+          "end": 89
+        }
+      ],
+      "text": "Most notably, a prisoner in a halfway house or home confinement may come and go for various approved reasons without needing to return to a prison cell."
+    },
+    {
+      "start": 3424.04,
+      "end": 3444.095,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 122,
+          "end": 480
+        }
+      ],
+      "text": "From the perspective of a “confined prisoner,” a transfer to prerelease custody —“even with its legal constraints —is a long step toward regaining lost freedom.” (discussing parole); cf. -153 (1997) (likening a state “preparole ” program to parole for due-process purposes)."
+    },
+    {
+      "start": 3444.095,
+      "end": 3452.095,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 481,
+          "end": 617
+        }
+      ],
+      "text": "There are, of course, important differences between prerelease custody on the one hand and parole and supervised release on the other."
+    },
+    {
+      "start": 3452.095,
+      "end": 3461.45,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 619,
+          "end": 758
+        }
+      ],
+      "text": "Prerelease custody requires the prisoner to reside at a specific location, for instance, and there is no judicial review of its revocation."
+    },
+    {
+      "start": 3461.45,
+      "end": 3473.05,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 760,
+          "end": 873
+        }
+      ],
+      "text": "See 18 U.S.C. 3621(b); cf. 18 U.S.C. 3583 (e)(3) (authorizing the sentencing court to revoke supervised release)."
+    },
+    {
+      "start": 3473.05,
+      "end": 3483.405,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 875,
+          "end": 1044
+        }
+      ],
+      "text": "But such distinctions are relatively minor in comparison to the difference between physical imprisonment and prerelease custody in a halfway house or home confinement."
+    },
+    {
+      "start": 3483.405,
+      "end": 3487.755,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1046,
+          "end": 1115
+        }
+      ],
+      "text": "Under this Court’s cases, that is the distinction that matters here."
+    },
+    {
+      "start": 3487.755,
+      "end": 3492.38,
+      "paragraph": 96,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1119,
+          "end": 1179
+        }
+      ],
+      "text": "Alternative procedural avenues would not be more appropriate"
+    },
+    {
+      "start": 3492.38,
+      "end": 3499.58,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1180,
+          "end": 1311
+        }
+      ],
+      "text": "There appears to be no other avenue than habeas for a claim like petitioner’s, to the extent that any avenue would be available."
+    },
+    {
+      "start": 3499.58,
+      "end": 3508.655,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1313,
+          "end": 1405
+        }
+      ],
+      "text": "But see pp. 36-40, infra (discussing the effect of a 2018 amendment to 18 U.S.C. 3621(b ))."
+    },
+    {
+      "start": 3508.655,
+      "end": 3518.76,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1406,
+          "end": 1622
+        }
+      ],
+      "text": "The court of appeals held that “a civil rights suit under Bivens” would be “the ‘proper vehicle’ ” for petitioner’s claim instead of habeas. (quoting Melot v. Bergami, )."
+    },
+    {
+      "start": 3518.76,
+      "end": 3520.135,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1625,
+          "end": 1638
+        },
+        {
+          "page": 44,
+          "start": 4,
+          "end": 12
+        }
+      ],
+      "text": "That is far -fetched."
+    },
+    {
+      "start": 3520.135,
+      "end": 3534.565,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 15,
+          "end": 259
+        }
+      ],
+      "text": "Bivens “broke new ground by holding that a person claiming to be the victim of an unlawful arrest and search could bring a Fourth Amendment claim for damages against the responsible agents even though no federal statute authorized such a claim."
+    },
+    {
+      "start": 3534.565,
+      "end": 3536.24,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 260,
+          "end": 305
+        }
+      ],
+      "text": "” Hernández v. Mesa."
+    },
+    {
+      "start": 3536.24,
+      "end": 3556.35,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 307,
+          "end": 623
+        }
+      ],
+      "text": "This Court has recognized only two other constitutional claims covered by the Bivens implied right of action for damages: “a former congressional staffer ’s Fifth Amendment claim of dismissal based on sex, and * * * a federal prisoner ’s Eighth Amendment claim for failure to provide adequate medical treatment."
+    },
+    {
+      "start": 3556.35,
+      "end": 3560.8,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 624,
+          "end": 730
+        }
+      ],
+      "text": "” Ibid. (referring to Davis v. Passman,, and Carlson v. Green, )."
+    },
+    {
+      "start": 3560.8,
+      "end": 3575.73,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 733,
+          "end": 1000
+        }
+      ],
+      "text": "More recently, the Court has emphasized that the creation of a Bivens action is “a disfavored judicial activity” and an “extraordinary act that places great stress on the separation of powers.”, 497 (2022)."
+    },
+    {
+      "start": 3575.73,
+      "end": 3589.73,
+      "paragraph": 98,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1643,
+          "end": 1778
+        },
+        {
+          "page": 44,
+          "start": 1478,
+          "end": 1545
+        }
+      ],
+      "text": "Footnote 2: Melot itself was quoting an earlier decision describing a Section 1983 action as “the proper vehicle ” for a state prisoner “to attack unconstitutional conditions of confinement and prison procedures.”",
+      "footnote": "2"
+    },
+    {
+      "start": 3589.73,
+      "end": 3602.235,
+      "paragraph": 98,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1601,
+          "end": 1796
+        }
+      ],
+      "text": "But the Melot court, without any additional explanation, simply equated a “civil rights suit pursuant to [Section 1983] for a state prisoner ” with a suit “under Bivens for a federal prisoner.”",
+      "footnote": "2"
+    },
+    {
+      "start": 3602.235,
+      "end": 3604.185,
+      "paragraph": 98,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1832,
+          "end": 1833
+        }
+      ],
+      "text": "End footnote 2.",
+      "transition": true,
+      "footnote": "2"
+    },
+    {
+      "start": 3604.185,
+      "end": 3615.86,
+      "paragraph": 99,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1001,
+          "end": 1199
+        }
+      ],
+      "text": "There is no meaningful possibility that this Court would countenance an extension of Bivens to petitioner’s First Step Act claim, which is not even a constitutional claim and does not seek damages."
+    },
+    {
+      "start": 3615.86,
+      "end": 3627.44,
+      "paragraph": 99,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1201,
+          "end": 1367
+        }
+      ],
+      "text": "The court of appeals’ invocation of Bivens as an alternative only tends to confirm that habeas would be the appropriate vehicle for petitioner’s First Step Act claim."
+    },
+    {
+      "start": 3627.44,
+      "end": 3633.64,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1368,
+          "end": 1467
+        }
+      ],
+      "text": "Nor are t he other typical avenues for federal prisoner litigation likely to be open to that claim."
+    },
+    {
+      "start": 3633.64,
+      "end": 3636.415,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1469,
+          "end": 1477
+        },
+        {
+          "page": 45,
+          "start": 4,
+          "end": 17
+        }
+      ],
+      "text": "See pp. 20-21, supra."
+    },
+    {
+      "start": 3636.415,
+      "end": 3640.865,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 19,
+          "end": 84
+        }
+      ],
+      "text": "As a federal prisoner, petitioner cannot sue under Section 1983."
+    },
+    {
+      "start": 3640.865,
+      "end": 3642.715,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 109,
+          "end": 135
+        }
+      ],
+      "text": "(Scalia, J., concurring)."
+    },
+    {
+      "start": 3642.715,
+      "end": 3648.645,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 137,
+          "end": 213
+        }
+      ],
+      "text": "Even if his claim sounded in tort, the FTCA provides only a damages remedy."
+    },
+    {
+      "start": 3648.645,
+      "end": 3653.27,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 215,
+          "end": 240
+        }
+      ],
+      "text": "See 28 U.S.C. 1346(b)(1)."
+    },
+    {
+      "start": 3653.27,
+      "end": 3663.175,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 243,
+          "end": 404
+        }
+      ],
+      "text": "Mandamus is a “drastic and extraordinary ” remedy that is available only when, among other things, the petitioner has a “clear and indisputable” right to relief."
+    },
+    {
+      "start": 3663.175,
+      "end": 3664.475,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 466,
+          "end": 494
+        }
+      ],
+      "text": "(2004 )."
+    },
+    {
+      "start": 3664.475,
+      "end": 3671.4,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 497,
+          "end": 615
+        }
+      ],
+      "text": "Petitioner’s claim is not a constitutional claim, so he cannot seek equitable relief directly under the Constitution."
+    },
+    {
+      "start": 3671.4,
+      "end": 3682.855,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 617,
+          "end": 746
+        }
+      ],
+      "text": "And the APA does not apply to BOP’s placement (or nonplacement) of prisoners in prerelease custody under 18 U.S.C. 3621 and 3624."
+    },
+    {
+      "start": 3682.855,
+      "end": 3699.98,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 748,
+          "end": 955
+        }
+      ],
+      "text": "See 18 U.S.C. 3625 (“ The provisions of sections 554 and 555 and 701 through 706 of title 5, United States Code, do not apply to the making of any determination, decision, or order under this subchapter. ”)."
+    },
+    {
+      "start": 3699.98,
+      "end": 3717.185,
+      "paragraph": 101,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 956,
+          "end": 1207
+        }
+      ],
+      "text": "Of course, state prisoners may invoke Section 1983 to bring analogous claims against the administrators of state prison s, and some have done so to press claim s demanding transfer to halfway houses (which many state criminal-justice systems use)."
+    },
+    {
+      "start": 3717.185,
+      "end": 3750.79,
+      "paragraph": 101,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 1209,
+          "end": 1722
+        }
+      ],
+      "text": "See Roxanne Daniel & Wendy Sawyer, Prison Pol ’y Initiative, What You Should Know About Halfway Houses (Sept. 3, 2020), https:// perma.cc/U86W-EBBY; e.g., Ingram v. SCI Smithfield, No. 25-1541, (state prisoner filed suit under Section 1983 and “ filed a motion for a preliminary injunction stating that he * * * sought a transfer to a halfway house ”); McInnis v. Strand, No. 08-cv-54,, at *4 (D.N.D. May 27, 2008) (similar)."
+    },
+    {
+      "start": 3750.79,
+      "end": 3764.27,
+      "paragraph": 101,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 1725,
+          "end": 1887
+        },
+        {
+          "page": 46,
+          "start": 4,
+          "end": 43
+        }
+      ],
+      "text": "But such suits raise the same concerns voiced by Preiser and its progeny about allowing state prisoners to circumvent the distinct procedures and limitations imposed by federal law for habeas claims."
+    },
+    {
+      "start": 3764.27,
+      "end": 3777.4,
+      "paragraph": 101,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 46,
+          "end": 251
+        }
+      ],
+      "text": "Although the PLRA imposed an exhaustion requirement and other limitations on prisoners’ Section 1983 claims, habeas is subject to certain different and stricter substantive and procedural requirements."
+    },
+    {
+      "start": 3777.4,
+      "end": 3781.975,
+      "paragraph": 101,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 253,
+          "end": 365
+        }
+      ],
+      "text": "See (9th Cir. 2016) (en banc), cert. denied."
+    },
+    {
+      "start": 3781.975,
+      "end": 3786.925,
+      "paragraph": 101,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 368,
+          "end": 437
+        }
+      ],
+      "text": "The best procedural fit for petitioner’s claim would be Section 2241."
+    },
+    {
+      "start": 3786.925,
+      "end": 3792.0,
+      "paragraph": 102,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 441,
+          "end": 511
+        }
+      ],
+      "text": "Petitioner’s Habeas Petition Should Nevertheless Fail On Other Grounds"
+    },
+    {
+      "start": 3792.0,
+      "end": 3805.35,
+      "paragraph": 103,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 512,
+          "end": 726
+        }
+      ],
+      "text": "Although petitioner’s claim that he is entitled under the First Step Act to be transferred to a halfway house or home confinement is cognizable in habeas, it should not ultimately succeed for at least two reasons."
+    },
+    {
+      "start": 3805.35,
+      "end": 3810.325,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 730,
+          "end": 792
+        }
+      ],
+      "text": "Petitioner failed to exhaust available administrative remedies"
+    },
+    {
+      "start": 3810.325,
+      "end": 3818.25,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 793,
+          "end": 928
+        }
+      ],
+      "text": "First, as the government noted at the petition stage, petitioner failed to exhaust administrative remedies on his First Step Act claim."
+    },
+    {
+      "start": 3818.25,
+      "end": 3820.925,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 931,
+          "end": 951
+        }
+      ],
+      "text": "See Br. in Opp. 8-9."
+    },
+    {
+      "start": 3820.925,
+      "end": 3835.505,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 953,
+          "end": 1284
+        }
+      ],
+      "text": "Both federal and state prisoners alike generally must exhaust available administrative remedies before seeking habeas relief under Section 2241. e.g., Carmona v. United States Bureau of Prisons;, cert. denied."
+    },
+    {
+      "start": 3835.505,
+      "end": 3845.885,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 1286,
+          "end": 1447
+        }
+      ],
+      "text": "BOP maintains an “Administrative Remedy Program,” which “allow[s] an inmate to seek formal review of an issue relating to any aspect of his/her own confinement."
+    },
+    {
+      "start": 3845.885,
+      "end": 3853.535,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 1448,
+          "end": 1497
+        }
+      ],
+      "text": "” 28 C.F.R. 542.10; see 28 C.F.R. 542.10-542.19."
+    },
+    {
+      "start": 3853.535,
+      "end": 3865.965,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 1499,
+          "end": 1698
+        }
+      ],
+      "text": "As both the magistrate judge and the district court concluded, petitioner invoke d those administrative procedures with respect to some of his claims but not with respect to his First Step Act claim."
+    },
+    {
+      "start": 3865.965,
+      "end": 3874.015,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 1720,
+          "end": 1734
+        },
+        {
+          "page": 47,
+          "start": 4,
+          "end": 112
+        }
+      ],
+      "text": "That claim was therefore properly dismissed for lack of exhaustion, irrespective of its cognizability under Section 2241."
+    },
+    {
+      "start": 3874.015,
+      "end": 3882.92,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 113,
+          "end": 248
+        }
+      ],
+      "text": "2. Congress has separately barred judicial review of BOP’s decisions about where a prisoner is placed during his term of imprisonment"
+    },
+    {
+      "start": 3882.92,
+      "end": 3903.55,
+      "paragraph": 106,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 249,
+          "end": 552
+        }
+      ],
+      "text": "Second, and of more general importance, petitioner’s claim that he must be transferred from prison to prerelease custody is unreviewable under the First Step Act’s amendment to 18 U.S.C. 3621(b), which bars judicial review of BOP’s “ designation of a place of imprisonment under this subsection.” a."
+    },
+    {
+      "start": 3903.55,
+      "end": 3918.73,
+      "paragraph": 106,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 553,
+          "end": 752
+        }
+      ],
+      "text": "Section 3621(b) has long vested BOP with broad discretion, subject to various statutory considerations, to designate the facility in which each federal prisoner will serve his term of imprisonment."
+    },
+    {
+      "start": 3918.73,
+      "end": 3925.955,
+      "paragraph": 106,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 831,
+          "end": 944
+        }
+      ],
+      "text": "“It is well settled that the decision where to house inmates is at the core of prison administrators’ expertise.”"
+    },
+    {
+      "start": 3925.955,
+      "end": 3936.23,
+      "paragraph": 107,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1549,
+          "end": 1674
+        }
+      ],
+      "text": "Footnote 3: Although the government raised Section 3621(b)’s review bar in its district court response to the habeas petition, see D. Ct.",
+      "footnote": "3"
+    },
+    {
+      "start": 3936.23,
+      "end": 3946.66,
+      "paragraph": 107,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1675,
+          "end": 1779
+        }
+      ],
+      "text": "Doc. 8, at 8-9 (May 17, 2022), its letter brief in the court of appeals did not mention Section 3621(b).",
+      "footnote": "3"
+    },
+    {
+      "start": 3946.66,
+      "end": 3950.06,
+      "paragraph": 107,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1781,
+          "end": 1845
+        }
+      ],
+      "text": "Nor did its opposition to the petition for a writ of certiorari.",
+      "footnote": "3"
+    },
+    {
+      "start": 3950.06,
+      "end": 3952.01,
+      "paragraph": 107,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1844,
+          "end": 1845
+        }
+      ],
+      "text": "End footnote 3.",
+      "transition": true,
+      "footnote": "3"
+    },
+    {
+      "start": 3952.01,
+      "end": 3964.71,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 986,
+          "end": 1200
+        }
+      ],
+      "text": "Subject to constitutional constraints, Congress has “plenary control over the jurisdiction of the federal courts.” -64 (1944); see U.S. Const. Art. III, § 1."
+    },
+    {
+      "start": 3964.71,
+      "end": 3975.49,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1203,
+          "end": 1408
+        }
+      ],
+      "text": "Congress regularly provides that certain claims may not be brought under certain judicial-review statutes or are not subject to judicial review at all. e.g., Mullin v. Doe."
+    },
+    {
+      "start": 3975.49,
+      "end": 3983.365,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1410,
+          "end": 1520
+        }
+      ],
+      "text": "As noted above, under 18 U.S.C. 3625, the APA does not apply to BOP’s designation of a place of imprisonment."
+    },
+    {
+      "start": 3983.365,
+      "end": 3989.07,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1522,
+          "end": 1545
+        },
+        {
+          "page": 48,
+          "start": 4,
+          "end": 59
+        }
+      ],
+      "text": "In the First Step Act, Congress addressed other avenues for judicial review."
+    },
+    {
+      "start": 3989.07,
+      "end": 4011.35,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 60,
+          "end": 345
+        }
+      ],
+      "text": "It amended Section 3621(b) to provide, in that subsection’s final sentence: “Notwithstanding any other provision of law, a designation of a place of imprisonment under this subsection is not reviewable by any court.” see First Step Act § 601(2), 132 Stat. 5237. b."
+    },
+    {
+      "start": 4011.35,
+      "end": 4016.625,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 346,
+          "end": 409
+        }
+      ],
+      "text": "Section 3621(b)’s review bar encompasses petitioner’s claim."
+    },
+    {
+      "start": 4016.625,
+      "end": 4030.13,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 411,
+          "end": 602
+        }
+      ],
+      "text": "Section 3621(b) governs BOP’s decision not just about which particular facility is most appropriate for a particular prisoner during his term of imprisonment, but also what type of facility."
+    },
+    {
+      "start": 4030.13,
+      "end": 4049.685,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 604,
+          "end": 921
+        }
+      ],
+      "text": "Indeed, the provision’s penultimate sentence (which predated the First Step Act’s review bar ) addresses placements in halfway houses, providing that BOP is not bound by a sentencing court’s “order, recommendation, or request that a convicted person serve a term of imprisonment in a community corrections facility.”"
+    },
+    {
+      "start": 4049.685,
+      "end": 4062.465,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 942,
+          "end": 1145
+        }
+      ],
+      "text": "Subsection (b) also repeatedly refers to BOP’s authority to place a prisoner in an appropriate “ penal or correctional facility,” which includes not just prison s but community correctional facilities."
+    },
+    {
+      "start": 4062.465,
+      "end": 4071.24,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1147,
+          "end": 1203
+        }
+      ],
+      "text": "18 U.S.C. 3621(b) and (b)(4)(B); see 18 U.S.C. 3621(c)."
+    },
+    {
+      "start": 4071.24,
+      "end": 4092.595,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1206,
+          "end": 1475
+        }
+      ],
+      "text": "Petitioner’s own habeas petition acknowledges that Section 3621(b) would govern his potential transfer to prerelease custody. e.g., (faulting BOP for failing “to properly consider 18 U.S.C. § 3621(b) factors for transfer to RRC prior to end of sentence”)."
+    },
+    {
+      "start": 4092.595,
+      "end": 4102.695,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1476,
+          "end": 1585
+        }
+      ],
+      "text": "Section 3624 reinforces the conclusion that Section 3621(b)’s review bar applies to claims like petitioner’s."
+    },
+    {
+      "start": 4102.695,
+      "end": 4124.425,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1586,
+          "end": 1811
+        },
+        {
+          "page": 49,
+          "start": 4,
+          "end": 97
+        }
+      ],
+      "text": "When Congress amended Section 3624 (c) in the Second Chance Act to specify BOP’s authority to transfer prisoners to prerelease custody, see p. 6, supra, it provided that “ [n]othing in this subsection shall be construed to limit or restrict the authority of the Director of the Bureau of Prisons under section 3621.”"
+    },
+    {
+      "start": 4124.425,
+      "end": 4156.035,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 121,
+          "end": 595
+        }
+      ],
+      "text": "And when the First Step Act added Section 3624(g), which governs the application of First Step Act time credits toward transfer to prerelease custody, it provided that “[t]he time limits” on prerelease custody “under subsections (b) and (c) [of Section 3624] shall not apply” in that context. e.g., 18 U.S.C. 3624 (c)(2) (limiting home confinement to “ the shorter of 10 percent of the term of imprisonment of th[e] prisoner or 6 months ”)."
+    },
+    {
+      "start": 4156.035,
+      "end": 4178.795,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 597,
+          "end": 938
+        }
+      ],
+      "text": "That specific reference to those time limits implies that the other conditions on prerelease custody in Subsection (c), including the express preservation of BOP’s authority under Section 3621 and that statute’s preclusion of judicial review, apply to the placement of a prisoner in prerelease custody based on First Step Act time credits."
+    },
+    {
+      "start": 4178.795,
+      "end": 4183.545,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 941,
+          "end": 1080
+        }
+      ],
+      "text": "See (applying the canon “ expressio unius est exclusio alterius ”)."
+    },
+    {
+      "start": 4183.545,
+      "end": 4196.07,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1082,
+          "end": 1234
+        }
+      ],
+      "text": "Here, the implication is strengthened because Congress added the last sentence of Section 3621(b) at the same time that it enacted Section 3624(g) (10)."
+    },
+    {
+      "start": 4196.07,
+      "end": 4215.425,
+      "paragraph": 110,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1235,
+          "end": 1489
+        }
+      ],
+      "text": "By providing that BOP’s “ designation of a place of imprisonment under this subsection is not reviewable by any court,” Section 3621(b) bars prisoners from invoking Section 2241 to challenge BOP’s failure or refusal to place them in prerelease custody."
+    },
+    {
+      "start": 4215.425,
+      "end": 4224.875,
+      "paragraph": 110,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1513,
+          "end": 1680
+        }
+      ],
+      "text": "And Congress has specified that such review is unavailable “[n]otwithstanding any other provision of law,”, which by its terms makes Section 2241 unavailable."
+    },
+    {
+      "start": 4224.875,
+      "end": 4235.93,
+      "paragraph": 110,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1682,
+          "end": 1852
+        }
+      ],
+      "text": "A notwithstanding (or non obstante ) clause “shows which of two or more provisions prevails in the event of a conflict,” and it “confirms rather than constrains breadth."
+    },
+    {
+      "start": 4235.93,
+      "end": 4239.305,
+      "paragraph": 110,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1853,
+          "end": 1893
+        }
+      ],
+      "text": "” NLRB v. SW Gen., Inc.,,"
+    },
+    {
+      "start": 4239.305,
+      "end": 4244.33,
+      "paragraph": 111,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 4,
+          "end": 88
+        }
+      ],
+      "text": "302 (2017); see (Thomas, J., concurring)."
+    },
+    {
+      "start": 4244.33,
+      "end": 4263.135,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 89,
+          "end": 328
+        }
+      ],
+      "text": "Notwithstanding the government’s reading of Section 2241 as including time -credit claims like petitioner’s, Section 3621(b)’s preclusion of habeas review for such claims does not violate the Suspension Clause, U.S. Const. Art. I, § 9, Cl."
+    },
+    {
+      "start": 4263.135,
+      "end": 4270.235,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 329,
+          "end": 444
+        }
+      ],
+      "text": "2. The Suspension Clause protects habeas corpus as it existed “ when the Constitution was drafted and ratified.”"
+    },
+    {
+      "start": 4270.235,
+      "end": 4292.92,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 491,
+          "end": 916
+        }
+      ],
+      "text": "Although petitioner’s claim is well grounded in habeas as the writ has “evolved” over the centuries, Preiser,, it would not have been cognizable in habeas at the Founding, when “a sentence after conviction ‘by a court of competent jurisdiction’ was ‘ “in itself sufficient cause ” ’ for a prisoner ’s continued detention,” Jones, (quoting Davenport, ) (emphasis omitted)."
+    },
+    {
+      "start": 4292.92,
+      "end": 4300.42,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 918,
+          "end": 1059
+        }
+      ],
+      "text": "A prisoner’s claim of entitlement to serve his sentence of imprisonment in a particular setting “would have been unrecognizable at that time."
+    },
+    {
+      "start": 4300.42,
+      "end": 4309.675,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1060,
+          "end": 1242
+        }
+      ],
+      "text": "” Thuraissigiam; cf. (granting habeas where the sentencing court lacked jurisdiction to sentence the defendant to imprisonment)."
+    },
+    {
+      "start": 4309.675,
+      "end": 4318.9,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1245,
+          "end": 1360
+        }
+      ],
+      "text": "Section 3621(b)’s preclusion of all judicial review of such claims therefore presents no Suspension Clause problem."
+    },
+    {
+      "start": 4318.9,
+      "end": 4329.1,
+      "paragraph": 113,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1361,
+          "end": 1535
+        }
+      ],
+      "text": "BOP is of course bound to treat prisoners in accordance with the First Step Act, and frustrated prisoners may invoke BOP’s procedures for administrative review of complaints."
+    },
+    {
+      "start": 4329.1,
+      "end": 4346.83,
+      "paragraph": 113,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1537,
+          "end": 1861
+        },
+        {
+          "page": 51,
+          "start": 4,
+          "end": 81
+        }
+      ],
+      "text": "But for the reasons set forth above, and as the Eighth Circuit recently concluded, district courts lack jurisdiction over suits challenging BOP’s failure to place prisoners in prerelease custody. e.g., Touzier v. United States Att’y Gen., No. 21-10761."
+    },
+    {
+      "start": 4346.83,
+      "end": 4359.935,
+      "paragraph": 113,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 83,
+          "end": 299
+        }
+      ],
+      "text": "At the same time that Congress expanded prisoners’ access to prerelease custody in the First Step Act, it precluded courts from intervening in disputes between BOP and prisoners over transfers to prerelease custody."
+    },
+    {
+      "start": 4359.935,
+      "end": 4373.54,
+      "paragraph": 113,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 301,
+          "end": 491
+        }
+      ],
+      "text": "“Legislation is, after all, the art of compromise, the limitations expressed in statutory terms often the price of passage, and no statute yet known pursues its stated purpose at all costs.”"
+    },
+    {
+      "start": 4373.54,
+      "end": 4379.515,
+      "paragraph": 113,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 567,
+          "end": 663
+        }
+      ],
+      "text": "The dismissal of petitioner’s habeas petition would therefore be correct on that ground as well."
+    },
+    {
+      "start": 4379.515,
+      "end": 4382.74,
+      "paragraph": 114,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 667,
+          "end": 703
+        }
+      ],
+      "text": "The Judgment Below Should Be Vacated"
+    },
+    {
+      "start": 4382.74,
+      "end": 4390.865,
+      "paragraph": 115,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 704,
+          "end": 853
+        }
+      ],
+      "text": "Because the court of appeals’ disposition of this case was correct on the other grounds just discussed, this Court could affirm the judgment below."
+    },
+    {
+      "start": 4390.865,
+      "end": 4399.445,
+      "paragraph": 115,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 855,
+          "end": 1053
+        }
+      ],
+      "text": "See (“we have discretion to affirm on any ground supported by the law and the record that will not expand the relief granted below”)."
+    },
+    {
+      "start": 4399.445,
+      "end": 4411.875,
+      "paragraph": 115,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1055,
+          "end": 1266
+        }
+      ],
+      "text": "But the government acknowledges that the Court’s “usual practice” in these circumstances would be to vacate the judgment and remand for consideration of those issues in the first instance by the courts below."
+    },
+    {
+      "start": 4411.875,
+      "end": 4414.675,
+      "paragraph": 115,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1325,
+          "end": 1380
+        }
+      ],
+      "text": "This Court is “ a court of review, not of first view.”"
+    },
+    {
+      "start": 4414.675,
+      "end": 4416.45,
+      "paragraph": 115,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1426,
+          "end": 1433
+        }
+      ],
+      "text": "(2005)."
+    },
+    {
+      "start": 4416.45,
+      "end": 4430.05,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1434,
+          "end": 1630
+        }
+      ],
+      "text": "Moreover, the question whether Section 3621(b)’s review bar applies to time-credit claims like petitioner’s will be one of broad importance, but it is not otherwise ripe for this Court’s review."
+    },
+    {
+      "start": 4430.05,
+      "end": 4439.105,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1632,
+          "end": 1777
+        }
+      ],
+      "text": "It has thus far been addressed in only one precedential court of appeals decision, which was decided after the grant of certiorari in this case."
+    },
+    {
+      "start": 4439.105,
+      "end": 4442.03,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1780,
+          "end": 1808
+        }
+      ],
+      "text": "See Osorio-Calderon, supra."
+    },
+    {
+      "start": 4442.03,
+      "end": 4447.955,
+      "paragraph": 117,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 4,
+          "end": 98
+        }
+      ],
+      "text": "Alternatively, the Court may wish to dismiss the writ of certiorari as improvidently granted."
+    },
+    {
+      "start": 4447.955,
+      "end": 4466.31,
+      "paragraph": 117,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 101,
+          "end": 356
+        }
+      ],
+      "text": "For the reasons set forth above, the question whether a claim like petitioner’s is cognizable under Section 2241 will be essentially academic for federal prisoners if Section 3621(b) precludes district courts from exercising jurisdiction over such claims."
+    },
+    {
+      "start": 4466.31,
+      "end": 4474.96,
+      "paragraph": 117,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 359,
+          "end": 464
+        }
+      ],
+      "text": "But cf. pp. 34-35, supra (noting that state prisoners may bring analogous claims under Section 2241 )."
+    },
+    {
+      "start": 4474.96,
+      "end": 4483.34,
+      "paragraph": 117,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 466,
+          "end": 597
+        }
+      ],
+      "text": "Since the Court would “in effect be rendering an advisory opinion” by answering the question presented, dismissal may be warranted."
+    },
+    {
+      "start": 4483.34,
+      "end": 4486.615,
+      "paragraph": 117,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 674,
+          "end": 735
+        }
+      ],
+      "text": "Furthermore, this case may become moot in a matter of months."
+    },
+    {
+      "start": 4486.615,
+      "end": 4511.175,
+      "paragraph": 117,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 737,
+          "end": 1097
+        }
+      ],
+      "text": "As noted above, p. 14, supra, BOP currently projects that, under its own calculations of petitioner’s First Step Act time credits (i.e., without regard for any credits that petitioner contends are being erroneously withheld), petitioner will likely be eligible for transfer to a halfway house —the relief he seeks in his habeas petition —in January 2027."
+    },
+    {
+      "start": 4511.175,
+      "end": 4513.1,
+      "paragraph": 118,
+      "ranges": [
+        {
+          "page": 53,
+          "start": 4,
+          "end": 14
+        }
+      ],
+      "text": "CONCLUSION"
+    },
+    {
+      "start": 4513.1,
+      "end": 4516.775,
+      "paragraph": 119,
+      "ranges": [
+        {
+          "page": 53,
+          "start": 15,
+          "end": 71
+        }
+      ],
+      "text": "The judgment of the court of appeals should be vacated."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 1,
+      "matchedWords": 2,
+      "expectedWords": 2,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 2,
+      "matchedWords": 45,
+      "expectedWords": 45,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 3,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 7,
+      "matchedWords": 2,
+      "expectedWords": 2,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 8,
+      "matchedWords": 33,
+      "expectedWords": 33,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 9,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 10,
+      "matchedWords": 57,
+      "expectedWords": 57,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 11,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 12,
+      "matchedWords": 15,
+      "expectedWords": 15,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 13,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 14,
+      "matchedWords": 116,
+      "expectedWords": 116,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 15,
+      "matchedWords": 107,
+      "expectedWords": 107,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 16,
+      "matchedWords": 110,
+      "expectedWords": 110,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 17,
+      "matchedWords": 146,
+      "expectedWords": 146,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 18,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 19,
+      "matchedWords": 196,
+      "expectedWords": 196,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 20,
+      "matchedWords": 36,
+      "expectedWords": 36,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 21,
+      "matchedWords": 4,
+      "expectedWords": 4,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 22,
+      "matchedWords": 130,
+      "expectedWords": 130,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 23,
+      "matchedWords": 8,
+      "expectedWords": 8,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 24,
+      "matchedWords": 90,
+      "expectedWords": 90,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 25,
+      "matchedWords": 168,
+      "expectedWords": 168,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 26,
+      "matchedWords": 78,
+      "expectedWords": 78,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 27,
+      "matchedWords": 66,
+      "expectedWords": 66,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 28,
+      "matchedWords": 75,
+      "expectedWords": 75,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 29,
+      "matchedWords": 151,
+      "expectedWords": 151,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 30,
+      "matchedWords": 112,
+      "expectedWords": 112,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 31,
+      "matchedWords": 127,
+      "expectedWords": 127,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 32,
+      "matchedWords": 4,
+      "expectedWords": 4,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 33,
+      "matchedWords": 147,
+      "expectedWords": 147,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 34,
+      "matchedWords": 141,
+      "expectedWords": 141,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 35,
+      "matchedWords": 197,
+      "expectedWords": 197,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 36,
+      "matchedWords": 140,
+      "expectedWords": 140,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 37,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 38,
+      "matchedWords": 38,
+      "expectedWords": 38,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 39,
+      "matchedWords": 90,
+      "expectedWords": 90,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 40,
+      "matchedWords": 14,
+      "expectedWords": 14,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 41,
+      "matchedWords": 114,
+      "expectedWords": 114,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 42,
+      "matchedWords": 79,
+      "expectedWords": 79,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 43,
+      "matchedWords": 65,
+      "expectedWords": 65,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 44,
+      "matchedWords": 117,
+      "expectedWords": 117,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 45,
+      "matchedWords": 71,
+      "expectedWords": 71,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 46,
+      "matchedWords": 90,
+      "expectedWords": 90,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 47,
+      "matchedWords": 121,
+      "expectedWords": 121,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 48,
+      "matchedWords": 40,
+      "expectedWords": 40,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 49,
+      "matchedWords": 93,
+      "expectedWords": 93,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 50,
+      "matchedWords": 32,
+      "expectedWords": 32,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 51,
+      "matchedWords": 79,
+      "expectedWords": 79,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 52,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 53,
+      "matchedWords": 29,
+      "expectedWords": 29,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 54,
+      "matchedWords": 129,
+      "expectedWords": 129,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 55,
+      "matchedWords": 225,
+      "expectedWords": 225,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 56,
+      "matchedWords": 104,
+      "expectedWords": 104,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 57,
+      "matchedWords": 100,
+      "expectedWords": 100,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 58,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 59,
+      "matchedWords": 21,
+      "expectedWords": 21,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 60,
+      "matchedWords": 16,
+      "expectedWords": 16,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 61,
+      "matchedWords": 90,
+      "expectedWords": 90,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 62,
+      "matchedWords": 10,
+      "expectedWords": 10,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 63,
+      "matchedWords": 106,
+      "expectedWords": 106,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 64,
+      "matchedWords": 94,
+      "expectedWords": 94,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 65,
+      "matchedWords": 93,
+      "expectedWords": 93,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 66,
+      "matchedWords": 206,
+      "expectedWords": 206,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 67,
+      "matchedWords": 17,
+      "expectedWords": 17,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 68,
+      "matchedWords": 114,
+      "expectedWords": 114,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 69,
+      "matchedWords": 104,
+      "expectedWords": 104,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 70,
+      "matchedWords": 17,
+      "expectedWords": 17,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 71,
+      "matchedWords": 17,
+      "expectedWords": 17,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 72,
+      "matchedWords": 44,
+      "expectedWords": 44,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 73,
+      "matchedWords": 93,
+      "expectedWords": 93,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 74,
+      "matchedWords": 462,
+      "expectedWords": 462,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 75,
+      "matchedWords": 240,
+      "expectedWords": 240,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 76,
+      "matchedWords": 145,
+      "expectedWords": 145,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 77,
+      "matchedWords": 86,
+      "expectedWords": 86,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 78,
+      "matchedWords": 121,
+      "expectedWords": 121,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 79,
+      "matchedWords": 20,
+      "expectedWords": 20,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 80,
+      "matchedWords": 26,
+      "expectedWords": 26,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 81,
+      "matchedWords": 11,
+      "expectedWords": 11,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 82,
+      "matchedWords": 164,
+      "expectedWords": 164,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 83,
+      "matchedWords": 207,
+      "expectedWords": 207,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 84,
+      "matchedWords": 153,
+      "expectedWords": 153,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 85,
+      "matchedWords": 21,
+      "expectedWords": 21,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 86,
+      "matchedWords": 157,
+      "expectedWords": 157,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 87,
+      "matchedWords": 155,
+      "expectedWords": 155,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 88,
+      "matchedWords": 139,
+      "expectedWords": 139,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 89,
+      "matchedWords": 196,
+      "expectedWords": 196,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 90,
+      "matchedWords": 182,
+      "expectedWords": 182,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 91,
+      "matchedWords": 10,
+      "expectedWords": 10,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 92,
+      "matchedWords": 77,
+      "expectedWords": 77,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 93,
+      "matchedWords": 247,
+      "expectedWords": 247,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 94,
+      "matchedWords": 170,
+      "expectedWords": 170,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 95,
+      "matchedWords": 102,
+      "expectedWords": 102,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 96,
+      "matchedWords": 8,
+      "expectedWords": 8,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 97,
+      "matchedWords": 211,
+      "expectedWords": 211,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 98,
+      "matchedWords": 65,
+      "expectedWords": 65,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 99,
+      "matchedWords": 61,
+      "expectedWords": 61,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 100,
+      "matchedWords": 167,
+      "expectedWords": 167,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 101,
+      "matchedWords": 199,
+      "expectedWords": 199,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 102,
+      "matchedWords": 10,
+      "expectedWords": 10,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 103,
+      "matchedWords": 37,
+      "expectedWords": 37,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 104,
+      "matchedWords": 7,
+      "expectedWords": 7,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 105,
+      "matchedWords": 173,
+      "expectedWords": 173,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 106,
+      "matchedWords": 101,
+      "expectedWords": 101,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 107,
+      "matchedWords": 61,
+      "expectedWords": 61,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 108,
+      "matchedWords": 314,
+      "expectedWords": 314,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 109,
+      "matchedWords": 240,
+      "expectedWords": 240,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 110,
+      "matchedWords": 98,
+      "expectedWords": 98,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 111,
+      "matchedWords": 6,
+      "expectedWords": 6,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 112,
+      "matchedWords": 170,
+      "expectedWords": 170,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 113,
+      "matchedWords": 151,
+      "expectedWords": 151,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 114,
+      "matchedWords": 6,
+      "expectedWords": 6,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 115,
+      "matchedWords": 94,
+      "expectedWords": 94,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 116,
+      "matchedWords": 64,
+      "expectedWords": 64,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 117,
+      "matchedWords": 161,
+      "expectedWords": 161,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 118,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 119,
+      "matchedWords": 10,
+      "expectedWords": 10,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "153992f72fb044e763ad812cee0acf81b6410c0fa9a1b2e01a61fa947a00ff1a"
+}

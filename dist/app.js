@@ -6,7 +6,7 @@ import {cueAt,cueForSource,matchingCue,bufferedSpans,isBuffering} from './record
 import {createContentPatch,applyContentPatch,validateContentPatch} from './content-patch.js';
 import {createEditorSession} from './editor-session.js';
 import {openReaderEditor} from './reader-editor.js';
-import {renderReaderContent,readerOutline} from './reader-content.js';
+import {renderReaderContent,readerOutline,numberedReading,numberedParagraph} from './reader-content.js';
 import {figureParagraphIndex,readerFigureHTML,installReaderFigureHandlers} from './reader-figures.js';
 
 import {openCaseEditor} from './case-editor.js';
@@ -717,8 +717,12 @@ function materialFor(ref) {
     lookup:'https://www.courtlistener.com/?q='+encodeURIComponent('"'+old+'"')};
 }
 
-function renderText(text,id,page,map,mapKey=id+':'+page,reviewed=[]){
- const counselBlocks=verifiedCounselBlocks(id,page).map(b=>({...b,start:lowerBound(map,b.start),end:lowerBound(map,b.end)}));let citations=citationRanges(text,id,page,map,reviewed).filter(c=>!counselBlocks.some(b=>c.start<b.end&&b.start<c.end));if(!ds(id)?.editorContent){const transformed=numberedReading(text,map,citations);text=transformed.text;map=transformed.map;citations=transformed.citations;displayMaps.set(mapKey,map)}const annotations=state.notes.filter(n=>noteMatches(n,id)).flatMap(n=>(n.anchors||[]).filter(a=>Number(a.page)===page).map(a=>({start:lowerBound(map,a.start),end:lowerBound(map,a.end),note:n})));
+function readingCitationRanges(text,id,page,map,reviewed=[]){
+ const counsel=verifiedCounselBlocks(id,page).map(b=>({...b,start:lowerBound(map,b.start),end:lowerBound(map,b.end)}));
+ return citationRanges(text,id,page,map,reviewed).filter(c=>!counsel.some(b=>c.start<b.end&&b.start<c.end));
+}
+function renderText(text,id,page,map,mapKey=id+':'+page,reviewed=[],reading=null){
+ let citations=reading?.citations||readingCitationRanges(text,id,page,map,reviewed);if(!ds(id)?.editorContent){const transformed=reading||numberedReading(text,map,citations);text=transformed.text;map=transformed.map;citations=transformed.citations;displayMaps.set(mapKey,map)}const annotations=state.notes.filter(n=>noteMatches(n,id)).flatMap(n=>(n.anchors||[]).filter(a=>Number(a.page)===page).map(a=>({start:lowerBound(map,a.start),end:lowerBound(map,a.end),note:n})));
  const headings=(structureFor(id,docCache.get(id)).headings||[]).filter(h=>h.page===page).map(h=>extendHeadingMarker(h,structureFor(id,docCache.get(id)))).map(h=>({...h,start:lowerBound(map,h.start),end:lowerBound(map,h.end)}));const footnoteMarkers=(structureFor(id,docCache.get(id)).footnoteMarkers||[]).filter(m=>m.page===page).map(m=>({...m,start:lowerBound(map,m.start),end:lowerBound(map,m.end)}));const counsel=verifiedCounselBlocks(id,page).map(b=>({...b,start:lowerBound(map,b.start),end:lowerBound(map,b.end)}));const cells=counselGridCells(id,page,map);const formats=docCache.get(id)?.pages[page]?.marks||[];const cuts=new Set([0,text.length]);for(const r of [...citations,...annotations,...headings,...footnoteMarkers,...formats,...counsel,...cells]){cuts.add(Math.max(0,Math.min(text.length,r.start)));cuts.add(Math.max(0,Math.min(text.length,r.end)))}const sorted=[...cuts].sort((a,b)=>a-b);let html='',activeHeading=null,activeCounsel=null,activeCell=null;
  for(let i=0;i<sorted.length-1;i++){const a=sorted[i],b=sorted[i+1];if(a===b)continue;const cell=cells.find(c=>c.start<=a&&c.end>=b);if(cell!==activeCell&&activeCell){html+='</span>';activeCell=null}const block=counsel.find(c=>c.start<=a&&c.end>=b);if(block!==activeCounsel){if(activeCounsel)html+='</span>';if(block)html+='<span class="counsel-block">';activeCounsel=block}if(cell!==activeCell){if(cell)html+=`<span class="counsel-cell counsel-${cell.side} counsel-row-${cell.row}">`;activeCell=cell}const h=headings.find(h=>h.start<=a&&h.end>=b);if(h!==activeHeading){if(activeHeading)html+='</span>';if(h)html+=`<span class="reader-section-heading ${h.level?'minor':''}" role="heading" aria-level="${h.level?3:2}">`;activeHeading=h}let chunk=esc(text.slice(a,b));for(const f of formats)if(f.start<=a&&f.end>=b)chunk=`<${f.tag}>${chunk}</${f.tag}>`;const marker=footnoteMarkers.find(m=>m.start<=a&&m.end>=b);if(marker)chunk=`<sup><button class="footnote-anchor" data-action="footnote-preview" data-value="${esc(id)}|${page}|${esc(marker.label)}" aria-label="Footnote ${esc(marker.label)}">${chunk}</button></sup>`;const cr=citations.find(r=>r.start<=a&&r.end>=b);if(cr)chunk=`<span class="citation" role="button" tabindex="0" data-ref-key="${esc(cr.ref.key)}">${chunk}</span>`;const an=annotations.filter(r=>r.start<=a&&r.end>=b).at(-1);if(an)chunk=`<mark class="annotation ${an.note.color||'yellow'} ${an.note.comment?'has-comment':''} ${state.focusedNote===an.note.id?'focused':''}" data-annotation="${an.note.id}">${chunk}</mark>`;html+=chunk}if(activeHeading)html+='</span>';if(activeCell)html+='</span>';if(activeCounsel)html+='</span>';return html;
 }
@@ -1116,9 +1120,9 @@ function preparedDocumentHTML(id,data){
   const map=Array.from({length:anchor.text.length},(_,index)=>anchor.start+index);displayMaps.set(key,map);
   return `<span class="source-page" data-page="${anchor.page}"><span class="page-text" data-text-doc="${esc(id)}" data-page="${anchor.page}" data-map-key="${esc(key)}">${renderText(anchor.text,id,anchor.page,map,key,[])}</span></span>`;
  };
- const paragraphs=body.paragraphs.map((paragraph,index)=>{const content=paragraph.segments.map((part,segment)=>{
+ const paragraphs=body.paragraphs.map((paragraph,index)=>{const segments=numberedParagraph(paragraph.segments.map(part=>({...part,citations:readingCitationRanges(part.text,id,part.page,part.map,part.citations)})));const content=segments.map((part,segment)=>{
   const key=id+':prepared:'+index+':'+segment;displayMaps.set(key,part.map);
-  return `<span class="source-page" data-page="${part.page}"><span class="page-text" data-text-doc="${esc(id)}" data-page="${part.page}" data-map-key="${key}">${renderText(part.text,id,part.page,part.map,key,part.citations)}</span></span>`;
+  return `<span class="source-page" data-page="${part.page}"><span class="page-text" data-text-doc="${esc(id)}" data-page="${part.page}" data-map-key="${key}">${renderText(part.text,id,part.page,part.map,key,[],part)}</span></span>`;
  }).join('');
  if(paragraph.kind==='heading')return `<h2 class="prepared-section-heading">${content}</h2>`;
  const text=`<p class="prepared-paragraph">${content}</p>`;
@@ -1846,23 +1850,6 @@ document.addEventListener('keydown',event=>{const ref=event.target.closest?.('.c
 // Case editing keeps published data and private previews separate from source imports.
 const referenceNumbers=new Map(),editedCaseDocuments=new Map();
 function referenceNumber(id,key){let numbers=referenceNumbers.get(id);if(!numbers){numbers=new Map();referenceNumbers.set(id,numbers)}if(!numbers.has(key))numbers.set(key,numbers.size+1);return numbers.get(key)}
-function numberedReading(text,map,citations){
- let value='',out=[],at=0,hits=[];map=map||Array.from({length:text.length},(_,i)=>i);
- for(const hit of citations.slice().sort((a,b)=>a.start-b.start)){
-  if(hit.start<at)continue;
-  if(hit.suppressReference||hit.continuation&&!hit.keepInline){value+=text.slice(at,hit.start);out.push(...map.slice(at,hit.start));at=hit.end;continue}
-  if(hit.keepInline){value+=text.slice(at,hit.start);out.push(...map.slice(at,hit.start));const start=value.length;value+=text.slice(hit.start,hit.end);out.push(...map.slice(hit.start,hit.end));hits.push({...hit,start,end:value.length});at=hit.end;continue}
-  const prefix=text.slice(0,hit.start);let end=hit.end;
-  // A stand-alone citation's punctuation must not add a second sentence stop,
-  // or a second comma around a locator inserted into the prose.
-  if(text[end]==='.'&&/[.!?][”’"')\]]*\s*$/.test(prefix)||text[end]===','&&/,\s*$/.test(prefix))end++;
-  value+=text.slice(at,hit.start);out.push(...map.slice(at,hit.start));
-  const start=value.length,label='['+hit.ref.number+']';value+=label;
-  out.push(...Array.from({length:label.length},(_,i)=>i===label.length-1?map[end-1]:map[hit.start]));
-  hits.push({...hit,start,end:value.length});at=end;
- }
- value+=text.slice(at);out.push(...map.slice(at));return {text:value,map:out,citations:hits};
-}
 function caseSnapshot(c){return {schema:1,caseId:c.id,name:c.name,description:c.decision?.holding||c.officialSummary||'',questions:structuredClone(caseDisplay[c.id]?.questions||[{label:'Questions presented',text:c.question||''}]),documents:caseDocuments(c).map(d=>({id:d.id,title:d.title,category:materialGroup(d),...(d.editorPdfUrl?{pdfUrl:d.editorPdfUrl}:{}),...(d.editorContent?{content:structuredClone(d.editorContent)}:{}),...(d.readerContent?{readerContent:structuredClone(d.readerContent)}:{})}))}}
 const importedCaseContent=new Map(),appliedContentPatches=new Map();let loadedContentBase=null;
 function fetchContent(path){const url=new URL(path,location.href);if(/^data\/(?:reader-assets|prepared-text)\/[a-f\d]{24}\.json(?:\.gz)?$/.test(path))return fetch(url.href,{cache:'force-cache'});if(loadedContentBase)url.searchParams.set('base',loadedContentBase);return fetch(url.href,{cache:'no-cache'});}

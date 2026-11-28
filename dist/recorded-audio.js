@@ -23,7 +23,14 @@ export function bufferedSpans(media,duration){
  for(let i=0;i<media.buffered.length;i++){const start=Math.max(0,media.buffered.start(i)),end=Math.min(duration,media.buffered.end(i));if(end>start)ranges.push({left:start/duration*100,width:(end-start)/duration*100})}
  return ranges;
 }
-export function matchingCue(cues,previous){return previous?cues.find(c=>c.paragraph===previous.paragraph&&c.text===previous.text):null}
+export function matchingCue(cues,previous){
+ if(!previous)return null;
+ const matches=cues.filter(c=>c.paragraph===previous.paragraph&&c.text===previous.text);
+ const sameSource=matches.find(c=>c.ranges?.length===previous.ranges?.length&&c.ranges?.every((range,i)=>{
+  const source=previous.ranges[i];return range.page===source.page&&range.start===source.start&&range.end===source.end;
+ }));
+ return sameSource||(matches.length===1?matches[0]:null);
+}
 
 export function isBuffering(media){
  if(media.paused||media.ended||media.readyState>=3)return false;

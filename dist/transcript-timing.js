@@ -5,9 +5,20 @@ const sentenceStarters = /^(?:I|We|You|He|She|It|They|This|That|These|Those|The|
 
 function joinsSentence(before, after) {
   const ending = before.replace(/["'”’»\)\]\}]+$/u, '');
+  if (/^End footnote\b/.test(after)) return false;
+  // A paragraph's outline label belongs to its following sentence.
+  if (/^(?:[a-zA-Z]|\d{1,2}|[IVXLCDM]+)\.$/.test(ending)) return true;
+  if (/\b(?:Id|Ibid)\.$/i.test(ending)) return true;
+  if ((before.match(/\(/g)||[]).length>(before.match(/\)/g)||[]).length) return true;
   if (/(?:^|\s)(?:Mr|Mrs|Ms|Mx|Dr|Prof|Hon|Rev|Gen|Gov|Sen|Rep|Capt|Col|Lt|Sgt|St)\.$/i.test(ending)) return true;
   if (/\b(?:e\.g|i\.e|a\.k\.a|cf|viz|v|vs)\.$/i.test(ending)) return true;
-  if (/\b(?:No|Nos|Art|Sec|Ch|Fig|Vol|pp?|Ct)\.$/i.test(ending) && /^(?:\d|§|[IVX]+\b)/.test(after)) return true;
+  if (/\bex\s+rel\.$/i.test(ending) && /^\p{Lu}/u.test(after)) return true;
+  if (/\b(?:Ala|Ariz|Ark|Cal|Colo|Conn|Del|Fla|Ga|Ill|Ind|Kan|Ky|La|Mass|Md|Me|Mich|Minn|Miss|Mo|Mont|Neb|Nev|Okla|Ore?|Pa|Tenn|Tex|Va|Vt|Wash|Wis|Wyo)\.$/.test(ending) && /^(?:Rev\.|Const\.|Code\b|Stat\.|Gen\.|Civ\.|Crim\.|Pen\.|[\d(])/.test(after)) return true;
+  if (/\bReg\.$/.test(ending) && /^Sess\./.test(after)) return true;
+  if (/\bSess\.$/.test(ending) && /^\(/.test(after)) return true;
+  if (/\bNo\.$/.test(ending) && /^(?:[A-Z]{1,5}[-–])?\d[\dA-Z,–-]*/.test(after)) return true;
+  if (/\b(?:Cert|Op|Cong|Rec|Rep|Att[’']y|Sec[’']y|Civ|Crim|Fed|Dkt|Mot|Pls|Am|Compl|Immigr|Med|Servs|Cnty|Fam|Resp[’']t|Pet[’']r)\.$/.test(ending) && !sentenceStarters.test(after)) return true;
+  if (/\b(?:No|Nos|Art|Sec|Ch|Fig|Vol|pp?|Ct|Cir|Br|App|Pet|Resp|Opp|Appl|Dkts?|Docs?|ROA|Loc|Stat|Const|c|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.$/i.test(ending) && /^(?:\d|§|[IVXLCDMivxlcdm]+\b|[Aa]rt\.|App\.)/.test(after)) return true;
   if (/\b(?:Inc|Ltd|Co|Corp|Jr|Sr|etc)\.$/i.test(ending) && /^[\p{Ll},;]/u.test(after)) return true;
   // Preserve names, initialisms, and legal citations without swallowing a clear
   // new sentence such as “in the U.S. We disagree.”
@@ -46,7 +57,9 @@ export function sentenceRanges(text) {
     while (range.end > range.start && /\s/u.test(text[range.end - 1])) range.end--;
     if (range.start === range.end) continue;
     const previous = sentences[sentences.length - 1];
-    if (previous && joinsSentence(text.slice(previous.start, previous.end), text.slice(range.start, range.end))) {
+    // A URL query or compact record locator can contain sentence punctuation.
+    // Keep a contiguous token together instead of splitting its timed span.
+    if (previous && (previous.end === range.start || joinsSentence(text.slice(previous.start, previous.end), text.slice(range.start, range.end)))) {
       previous.end = range.end;
     } else {
       sentences.push(range);
