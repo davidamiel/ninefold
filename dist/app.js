@@ -565,6 +565,11 @@ function citationRanges(text,id,page,map,reviewed=[]) {
   const detected=preparedTextCache.get(preparedDocument(id)?.textPath)?.reviewedCitations?[]:citationsIn(text,c?.id==='24-440'||/Federal Rules? of Civil Procedure|Fed\. R\. Civ\. P/i.test(text),c?.id==='24-440',(v,r,n)=>shortCaseIn(docCache.get(id),v,r,n),preparedTextCache.get(preparedDocument(id)?.textPath)?.sectionSources);
   return [...reviewed,...detected.filter(hit=>!reviewed.some(r=>hit.start<r.end&&hit.end>r.start))].sort((a,b)=>a.start-b.start).map(hit=>{
     if(hit.suppressReference)return hit;
+    // Reviewed short forms use the same unambiguous source lookup as raw text.
+    if(hit.type==='case'&&/\bat\b/.test(hit.canonical||'')){
+      const resolved=citationsIn(hit.fullLabel||hit.label,false,false,(v,r,n)=>shortCaseIn(docCache.get(id),v,r,n)).find(c=>c.type==='case'&&/\bat\b/.test(c.label)&&!/\bat\b/.test(c.canonical));
+      if(resolved)hit={...hit,canonical:resolved.canonical};
+    }
     const referencePage=hit.referencePage??page,referenceOffset=hit.referenceOffset??map?.[hit.start]??hit.start,label=hit.fullLabel||hit.label;
     const key=[hit.type,id,referencePage,referenceOffset,label].join('|');
     const ref=hit.continuation&&refsIndex.has(key)?refsIndex.get(key):{key,label,type:hit.type,canonical:hit.canonical,related:hit.related,fromDoc:id,caseName:hit.caseName,page:referencePage,offset:hit.referenceOffset??map?.[hit.start]??displayMaps.get(id+':'+page)?.[hit.start]??hit.start,
