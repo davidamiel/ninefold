@@ -36,7 +36,7 @@ export function readerOutline(content) {
 }
 
 // Normalize typography and citation joins while retaining source offsets.
-function cleanCitationJoins(text,map,citations,seams){
+function cleanCitationJoins(text,map,citations,seams,preceding=''){
  const keep=new Uint8Array(text.length).fill(1);
  const offsets=()=>{const out=[0];for(let i=0;i<keep.length;i++)out.push(out[i]+keep[i]);return out};
  let changed=true;
@@ -55,11 +55,11 @@ function cleanCitationJoins(text,map,citations,seams){
    else runs.push({...marker});
   }
   for(const run of runs){
-   const before=value.slice(0,run.start),stop=value.slice(run.end).match(/^[ \t]*\.(?![ \t]*[.\d])/);
+   const lead=value.slice(0,run.start),before=(lead.trim()?preceding:preceding.replace(/(?:\[\d+\][ \t,;]*)+$/,''))+lead,stop=value.slice(run.end).match(/^[ \t]*\.(?![ \t]*\.|\d)/);
    if(!stop)continue;
    if(/[.!?][”’"')\]]*\s*$/.test(before))remove(run.end,run.end+stop[0].length);
    else if(/,\s*$/.test(before)&&!/(?:e\.g|i\.e)\.,\s*$/i.test(before)){
-    const comma=before.lastIndexOf(',');remove(comma,comma+1);
+    const comma=lead.lastIndexOf(',');if(comma>=0)remove(comma,comma+1);
    }
   }
   for(const m of value.matchAll(/[ \t]{2,}/g))if(touches(m.index,m.index+m[0].length))remove(m.index+1,m.index+m[0].length);
@@ -91,31 +91,34 @@ function cleanCitationJoins(text,map,citations,seams){
   citations:citations.map(hit=>({...hit,start:prefix[hit.start],end:prefix[hit.end]})).filter(hit=>hit.end>hit.start)};
 }
 
-export function numberedReading(text,map,citations){
+export function numberedReading(text,map,citations,preceding=''){
+ // Only the preceding join can affect this page; bound reference-list lookback.
+ preceding=preceding.slice(-512);
  let value='',out=[],at=0,hits=[],seams=[];map=map||Array.from({length:text.length},(_,i)=>i);
+ const append=(start,end)=>{for(let i=start;i<end;i++)out.push(map[i])};
  const ordered=citations.slice().sort((a,b)=>a.start-b.start);
  for(const [index,hit]of ordered.entries()){
   if(hit.start<at)continue;
-  value+=text.slice(at,hit.start);out.push(...map.slice(at,hit.start));
+  value+=text.slice(at,hit.start);append(at,hit.start);
   if(hit.suppressReference||hit.continuation&&!hit.keepInline){seams.push(value.length);at=hit.end;continue}
   if(hit.keepInline){
    const next=ordered.slice(index+1).find(candidate=>!(candidate.keepInline&&candidate.ref?.key===hit.ref.key&&!text.slice(candidate.start,candidate.end).trim()));let end=hit.end;
    if(hit.type==='case'&&next?.continuation&&!next.keepInline&&hit.ref.key===next.ref?.key&&/^[\s,]*$/.test(text.slice(hit.end,next.start))){
     const tail=text.slice(hit.start,end).match(/[\s,]+$/);if(tail)end-=tail[0].length;
    }
-   const start=value.length;value+=text.slice(hit.start,end);out.push(...map.slice(hit.start,end));hits.push({...hit,start,end:value.length});
+   const start=value.length;value+=text.slice(hit.start,end);append(hit.start,end);hits.push({...hit,start,end:value.length});
    if(end!==hit.end)seams.push(value.length);
    at=hit.end;continue;
   }
-  const prefix=value;let end=hit.end;
+  const prefix=preceding+value;let end=hit.end;
   const stop=text.slice(end).match(/^[ \t]*([.,])/);
   if(stop&&(stop[1]==='.'&&/[.!?][”’"')\]]*\s*$/.test(prefix)||stop[1]===','&&/,\s*$/.test(prefix)))end+=stop[0].length;
   const start=value.length,label='['+hit.ref.number+']';value+=label;
   out.push(...Array.from({length:label.length},(_,i)=>i===label.length-1?map[hit.end-1]:map[hit.start]));
   hits.push({...hit,start,end:value.length});seams.push(start,value.length);at=end;
  }
- value+=text.slice(at);out.push(...map.slice(at));
- return seams.length||/[ \t]+[,;:.!?)\]]/.test(value)?cleanCitationJoins(value,out,hits,seams):{text:value,map:out,citations:hits};
+ value+=text.slice(at);append(at,map.length);
+ return seams.length||/[ \t]+[,;:.!?)\]]/.test(value)?cleanCitationJoins(value,out,hits,seams,preceding):{text:value,map:out,citations:hits};
 }
 
 // Clean one logical paragraph before splitting it back into original PDF pages.
