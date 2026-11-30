@@ -1,0 +1,57 @@
+{
+  "version": "6a5803d16af037dd",
+  "duration": 34.45,
+  "voice": "am_michael",
+  "audioSha256": "438ad179c276fae0b8bbf0aa0c58414d56e5eebb5b514b08ed7259dedbc7bca6",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 11.725,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 597,
+          "end": 785
+        }
+      ],
+      "text": "In my view, based on the briefing the Court has received at this interim stage, there is at least a fair prospect that the final rule falls within the Postal Service’s statutory authority."
+    },
+    {
+      "start": 11.725,
+      "end": 29.275,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 811,
+          "end": 1063
+        }
+      ],
+      "text": "But applying the rule in the 2026 elections would be arbitrary and capricious in violation of the Administrative Procedure Act because state and local election officials do not have sufficient time to reasonably implement the rule before the elections."
+    },
+    {
+      "start": 29.275,
+      "end": 34.1,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1113,
+          "end": 1181
+        }
+      ],
+      "text": "For that reason, I concur in the denial of the application for stay."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 86,
+      "expectedWords": 86,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "887bcab3ca68155a82f87a165baf8cba0050f11fa1989f0c2b36611c6fcb48c8"
+}

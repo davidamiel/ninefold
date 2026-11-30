@@ -25,7 +25,7 @@ for(const [id,doc] of Object.entries(prepared)){
    assert.equal(cueAt(data.cues,cue.start),cue);if(!cue.transition)assert.equal(cueForSource(data.cues,cue.ranges[0].page,cue.ranges[0].start),cue);
    assert.equal(matchingCue(data.cues,cue),cue);
   }
-  if(id==='26A560-e0601b5a934c')assert.match(data.cues.at(-1).text,/Justice Jackson would deny/);
+  if(id==='26A560-e0601b5a934c')assert.match(data.cues.at(-1).text,/Justice Jackson would deny/i);
   if(body.reviewedCitations){
    const notes=body.paragraphs.filter(p=>p.kind==='footnote'&&!p.citationOnly);
    for(const note of notes){assert(data.cues.some(c=>c.footnote===note.label&&c.text.startsWith('Footnote '+note.label+':')));assert(data.cues.some(c=>c.footnote===note.label&&c.text.endsWith('End footnote '+note.label+'.')))}

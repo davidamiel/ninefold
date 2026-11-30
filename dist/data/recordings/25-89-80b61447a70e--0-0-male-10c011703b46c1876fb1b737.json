@@ -1,0 +1,70 @@
+{
+  "version": "cecc799443f2d112",
+  "duration": 57.825,
+  "voice": "am_michael",
+  "audioSha256": "ac8547a9f953eb038eb8dc16a8f36549ad62edb7741cc8197bea6dfa68313be2",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 6.975,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 483,
+          "end": 590
+        }
+      ],
+      "text": "I concur in the denial of certiorari because petitioners do not challenge the ground for the ruling below."
+    },
+    {
+      "start": 6.975,
+      "end": 28.9,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 592,
+          "end": 933
+        }
+      ],
+      "text": "But I remain concerned that some federal courts are “tempted” to avoid confronting a “particularly contentious constitutional question”: whether a school district violates parents’ fundamental rights “when, without parental knowledge or consent, it encourages a student to transition to a new gender or assists in that process.”"
+    },
+    {
+      "start": 28.9,
+      "end": 47.55,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1186,
+          "end": 1477
+        }
+      ],
+      "text": "Petitioners tell us that nearly 6,000 public schools have policies—as respondent allegedly does—that purposefully interfere with parents’ access to critical information about their children’s gender-identity choices and school personnel’s involvement in and influence on those choices."
+    },
+    {
+      "start": 47.55,
+      "end": 57.475,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1497,
+          "end": 1660
+        }
+      ],
+      "text": "The troubling—and tragic—allegations in this case underscore the “great and growing national importance” of the question that these parent petitioners present."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 130,
+      "expectedWords": 130,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "4a61897f7eb92338a8eb24fb375e0ebb6f5ab4bd2806cfc14d446b38342c74ab"
+}

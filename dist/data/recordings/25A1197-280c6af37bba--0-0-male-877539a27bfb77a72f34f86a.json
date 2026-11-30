@@ -1,0 +1,96 @@
+{
+  "version": "9ae1d016dc19b28d",
+  "duration": 54.2,
+  "voice": "am_michael",
+  "audioSha256": "6510d314726a201abb1204c2ace03a62f03c3d98a1807a26ab71f26fa20a2a95",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 15.275,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 277,
+          "end": 516
+        }
+      ],
+      "text": "To permit the losing party time to file a petition for rehearing, the Clerk of Court ordinarily waits 32 days after the entry of the Court’s judgment to send the opinion and a certified copy of the judgment to the clerk of the lower court."
+    },
+    {
+      "start": 15.275,
+      "end": 24.4,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 537,
+          "end": 656
+        }
+      ],
+      "text": "This period is subject to adjustment; the default applies “unless the Court or a Justice shortens or extends the time.”"
+    },
+    {
+      "start": 24.4,
+      "end": 34.775,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 663,
+          "end": 839
+        }
+      ],
+      "text": "The Callais appellees have asked for the Clerk to issue the judgment forthwith so that “in the event of a judicial remedy,” the District Court may “oversee an orderly process.”"
+    },
+    {
+      "start": 34.775,
+      "end": 38.2,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 848,
+          "end": 901
+        }
+      ],
+      "text": "Appellant Louisiana does not oppose this application."
+    },
+    {
+      "start": 38.2,
+      "end": 45.525,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 902,
+          "end": 1027
+        }
+      ],
+      "text": "And while the Robinson appellants oppose it, they have not expressed any intent to ask this Court to reconsider its judgment."
+    },
+    {
+      "start": 45.525,
+      "end": 53.85,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1028,
+          "end": 1153
+        }
+      ],
+      "text": "Thus, the application to issue the judgment forthwith presented to Justice Alito and by him referred to the Court is granted."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 146,
+      "expectedWords": 146,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "d04e7440a79f02fc937fd44782d6cbc1a0fd566a59ee865bb69ee50b7f0b1f2c"
+}

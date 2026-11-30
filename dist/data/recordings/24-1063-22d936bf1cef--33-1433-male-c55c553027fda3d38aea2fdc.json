@@ -1,0 +1,127 @@
+{
+  "version": "2146ae65ba67c497",
+  "duration": 49.825,
+  "voice": "am_michael",
+  "audioSha256": "a2d431c0758feeb9276d56d1c5083203fcc2da4c1e2f5cf105134599b9840b52",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.85,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1514,
+          "end": 1549
+        }
+      ],
+      "text": "I join the Court's opinion in full."
+    },
+    {
+      "start": 2.85,
+      "end": 10.025,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1550,
+          "end": 1670
+        }
+      ],
+      "text": "The Court's opinion sets a “high bar” for the miscarriage-of-justice exception to render an appeal waiver unenforceable."
+    },
+    {
+      "start": 10.025,
+      "end": 21.575,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1685,
+          "end": 1689
+        },
+        {
+          "page": 34,
+          "start": 52,
+          "end": 224
+        }
+      ],
+      "text": "The Court describes the exception as applying in “extreme cases” to sentencing errors that are “egregious” and “obvious” and that “undermine public confidence in the judiciary.”"
+    },
+    {
+      "start": 21.575,
+      "end": 25.25,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 243,
+          "end": 297
+        }
+      ],
+      "text": "I appreciate Justice Gorsuch's thoughtful concurrence."
+    },
+    {
+      "start": 25.25,
+      "end": 30.925,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 298,
+          "end": 389
+        }
+      ],
+      "text": "But I respectfully disagree with his understanding of the miscarriage-of-justice exception."
+    },
+    {
+      "start": 30.925,
+      "end": 39.15,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 390,
+          "end": 520
+        }
+      ],
+      "text": "As I read it, his concurring opinion would set a lower bar for the miscarriage-of-justice exception than the Court's opinion does."
+    },
+    {
+      "start": 39.15,
+      "end": 45.2,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 521,
+          "end": 616
+        }
+      ],
+      "text": "In my view, therefore, the concurrence may not be entirely consistent with the Court's opinion."
+    },
+    {
+      "start": 45.2,
+      "end": 49.475,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 617,
+          "end": 679
+        }
+      ],
+      "text": "In any event, the Court's opinion of course speaks for itself."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 126,
+      "expectedWords": 126,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "3ec57ba069b2010e081a1ee7738b91d1142fff585f4b3d26351b82b7e622a276"
+}

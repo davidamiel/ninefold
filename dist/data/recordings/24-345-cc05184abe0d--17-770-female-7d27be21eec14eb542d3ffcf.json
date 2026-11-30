@@ -1,0 +1,83 @@
+{
+  "version": "2697078502e91091",
+  "duration": 45.25,
+  "voice": "af_sky",
+  "audioSha256": "361ac32cd2bd6adfdefbf4ab0533ea0b64c7cf1097f12a30a6cb974eecaf0fd2",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 8.7,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 797,
+          "end": 947
+        }
+      ],
+      "text": "My views about the proper use of legislative history in statutory interpretation fall someplace in between the majority's and the principal dissent's."
+    },
+    {
+      "start": 8.7,
+      "end": 19.0,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 948,
+          "end": 1111
+        }
+      ],
+      "text": "The one-sentence version is: Reliance on legislative history may be appropriate when statutory text in context remains, after careful review, stubbornly ambiguous."
+    },
+    {
+      "start": 19.0,
+      "end": 24.075,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1112,
+          "end": 1173
+        }
+      ],
+      "text": "I do not find Section 47, b to exhibit such a lack of clarity."
+    },
+    {
+      "start": 24.075,
+      "end": 36.35,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1174,
+          "end": 1366
+        }
+      ],
+      "text": "For the reasons Justice Jackson gives in Parts 1 and 2 of her dissenting opinion, the text, structure, and statutory history of Section 47, b support recognition of a private right of action."
+    },
+    {
+      "start": 36.35,
+      "end": 44.9,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1367,
+          "end": 1534
+        }
+      ],
+      "text": "I therefore gladly join those parts of Justice Jackson's dissent, while abstaining from the opinions' further debate about the meaning of the House and Senate Reports."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 123,
+      "expectedWords": 123,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "baad2c789e0ac2132e0947bc426f8f7fbd6e75eadc8ebf9760db2185eb993fe3"
+}

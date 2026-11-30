@@ -1,0 +1,199 @@
+{
+  "version": "e5346dfad141e9a1",
+  "duration": 116.25,
+  "voice": "am_michael",
+  "audioSha256": "fd273623d6b93ac742ee67612967ccb22e0a3c431c55cc0b12a38b3a8d3bca6c",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 9.575,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1245,
+          "end": 1379
+        }
+      ],
+      "text": "The Court correctly holds that neither Title nine nor the Equal Protection Clause prohibits States from offering sex-separated athletics."
+    },
+    {
+      "start": 9.575,
+      "end": 16.2,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1380,
+          "end": 1483
+        }
+      ],
+      "text": "A man does not have a legal right to compete against women just because he believes that he is a woman."
+    },
+    {
+      "start": 16.2,
+      "end": 18.8,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1484,
+          "end": 1519
+        }
+      ],
+      "text": "I join the Court's opinion in full."
+    },
+    {
+      "start": 18.8,
+      "end": 21.875,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1520,
+          "end": 1558
+        }
+      ],
+      "text": "I write separately to make two points."
+    },
+    {
+      "start": 21.875,
+      "end": 29.275,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1559,
+          "end": 1655
+        }
+      ],
+      "text": "First, transgender status is not a suspect class requiring heightened equal-protection scrutiny."
+    },
+    {
+      "start": 29.275,
+      "end": 40.825,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1740,
+          "end": 1907
+        }
+      ],
+      "text": "The class of people who claim transgender status could more accurately be described as people who are experiencing “gender dysphoria,” which is not a “discrete group.”"
+    },
+    {
+      "start": 40.825,
+      "end": 56.65,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 192,
+          "end": 442
+        }
+      ],
+      "text": "Because “gender dysphoria” is a mutable mental state that is the object of psychiatric treatment, it does not resemble the immutable characteristics on the basis of which our precedents have applied heightened scrutiny—race, sex, or national origin."
+    },
+    {
+      "start": 56.65,
+      "end": 69.5,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 443,
+          "end": 712
+        }
+      ],
+      "text": "Instead, gender dysphoria resembles other characteristics on the basis of which legislatures may classify with a merely rational basis. (mental illness); (immigration status)."
+    },
+    {
+      "start": 69.5,
+      "end": 79.7,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 713,
+          "end": 854
+        }
+      ],
+      "text": "Legislatures have many obvious rational bases to keep men who believe that they are women out of teams and private spaces reserved for women."
+    },
+    {
+      "start": 79.7,
+      "end": 87.275,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 855,
+          "end": 957
+        }
+      ],
+      "text": "Second, as the Court recognizes, this case concerns “biological men” and “boys who identify as girls.”"
+    },
+    {
+      "start": 87.275,
+      "end": 93.45,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 977,
+          "end": 1071
+        }
+      ],
+      "text": "Men and boys with gender dysphoria are not women or girls, even if they believe that they are."
+    },
+    {
+      "start": 93.45,
+      "end": 105.45,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1072,
+          "end": 1263
+        }
+      ],
+      "text": "Sex is an immutable “biological” characteristic, it is binary; and “man” and “woman,” “boy” and “girl,” are the terms that correspond to adults and children of each sex."
+    },
+    {
+      "start": 105.45,
+      "end": 115.9,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1359,
+          "end": 1514
+        }
+      ],
+      "text": "To use language to obscure reality—to show “indifference regarding the truth”—is to lie to the public and cease to treat our fellow citizens “as equals.”"
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 56,
+      "expectedWords": 56,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 1,
+      "matchedWords": 124,
+      "expectedWords": 124,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 2,
+      "matchedWords": 89,
+      "expectedWords": 89,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "afb471b577ecaebc8be9c88a5fa2f71cef6007a5d5d4f01b09293e6727ddf441"
+}

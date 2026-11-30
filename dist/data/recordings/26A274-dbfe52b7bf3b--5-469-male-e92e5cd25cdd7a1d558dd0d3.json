@@ -1,0 +1,44 @@
+{
+  "version": "507fc7dce5ea1b93",
+  "duration": 38.925,
+  "voice": "am_michael",
+  "audioSha256": "52adc52f0b48a91ef4edb1a0028257ad40e58bcf5d2c29239534f71b29841b91",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.275,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 498,
+          "end": 520
+        }
+      ],
+      "text": "I would deny the stay."
+    },
+    {
+      "start": 2.275,
+      "end": 38.575,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 521,
+          "end": 1284
+        }
+      ],
+      "text": "In my view, the applicants are not likely to succeed on the merits of their argument that the Fourth Circuit lacked statutory jurisdiction. (concluding there is statutory jurisdiction on constructive-denial grounds because “an agency may not reserve to itself the power to defeat judicial review through delay or inaction”); (explaining that the Court “routinely” treats threshold requirements claimants must complete before filing a lawsuit as “nonjurisdictional” and has “yet to hold that any statutory exhaustion requirement is jurisdictional” )."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 84,
+      "expectedWords": 84,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "e5b2b87d61809265a572c7a292b0cee2ffa90302df604ddf2e49b7e814a7a77b"
+}

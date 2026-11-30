@@ -1,0 +1,122 @@
+{
+  "version": "0e7d73cb08fb8ec0",
+  "duration": 59.275,
+  "voice": "am_michael",
+  "audioSha256": "62a4488cfae0f45a6958c677665e528297ca62e053d5f523c6c26cea6e6b13ba",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 6.45,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 635,
+          "end": 739
+        }
+      ],
+      "text": "Petitioner challenges the admission of a FaceTime recording that shows her offering to pay for murder."
+    },
+    {
+      "start": 6.45,
+      "end": 17.225,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 741,
+          "end": 899
+        }
+      ],
+      "text": "The Sixth Circuit held that Section twenty-five fifteen of Title eighteen did not require suppression of the recording because that provision has a freestanding clean-hands exception."
+    },
+    {
+      "start": 17.225,
+      "end": 23.1,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 900,
+          "end": 998
+        }
+      ],
+      "text": "The United States now concedes that the Sixth Circuit erred in applying a clean-hands exception."
+    },
+    {
+      "start": 23.1,
+      "end": 27.5,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1000,
+          "end": 1065
+        }
+      ],
+      "text": "Nonetheless, the Government argues that any error was harmless."
+    },
+    {
+      "start": 27.5,
+      "end": 29.125,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1067,
+          "end": 1075
+        }
+      ],
+      "text": "I agree."
+    },
+    {
+      "start": 29.125,
+      "end": 36.025,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1076,
+          "end": 1188
+        }
+      ],
+      "text": "Even setting aside the FaceTime recording, a mountain of properly admitted evidence proved petitioner’s guilt."
+    },
+    {
+      "start": 36.025,
+      "end": 51.55,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1189,
+          "end": 1455
+        }
+      ],
+      "text": "Most prominently, the evidence included a recording of a separate call petitioner made to the Federal Bureau of Investigation, in which she described the contents of the challenged FaceTime call in detail and acknowledged that she had offered to pay for murder."
+    },
+    {
+      "start": 51.55,
+      "end": 58.925,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1457,
+          "end": 1572
+        }
+      ],
+      "text": "Because the FaceTime recording was cumulative of other overwhelming evidence of guilt, I would deny the petition."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 146,
+      "expectedWords": 146,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "f4edef97d4e8fda4ed4d0b7b3a675a5467c24aab04adf960de279536d2b8df87"
+}

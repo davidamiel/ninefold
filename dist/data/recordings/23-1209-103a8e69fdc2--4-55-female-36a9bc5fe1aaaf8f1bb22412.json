@@ -1,0 +1,1996 @@
+{
+  "version": "f3f27d27df0e3fbe",
+  "duration": 1115.825,
+  "voice": "af_sky",
+  "audioSha256": "5f1982af79c40ff890529007fcbfdae76145ebe97e1313c21706cb5d30c083dd",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 12.075,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 107,
+          "end": 285
+        }
+      ],
+      "text": "An employer that stops participating in an underfunded Multiemployer Pension Plan must pay the plan “withdrawal liability”—that is, its share of the plan's unfunded vested benefits."
+    },
+    {
+      "start": 12.075,
+      "end": 21.975,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 286,
+          "end": 446
+        }
+      ],
+      "text": "Calculating the unfunded vested benefits is a complicated endeavor because the plan's actuary must predict the value of the plan's future assets and obligations."
+    },
+    {
+      "start": 21.975,
+      "end": 31.025,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 447,
+          "end": 601
+        }
+      ],
+      "text": "To do so, the actuary makes certain assumptions about, for example, retirees' life expectancies and the anticipated growth rate of the plan's investments."
+    },
+    {
+      "start": 31.025,
+      "end": 44.05,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 602,
+          "end": 819
+        }
+      ],
+      "text": "By statute, an employer's withdrawal liability is based on the value of the plan's unfunded vested benefits “as of” the last day of the plan year preceding the employer's withdrawal, also known as the measurement date."
+    },
+    {
+      "start": 44.05,
+      "end": 56.3,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 840,
+          "end": 1048
+        }
+      ],
+      "text": "The question presented in this case is whether the “as of” language sets the measurement date as the deadline by which actuaries must select the assumptions that underlie the withdrawal-liability calculation."
+    },
+    {
+      "start": 56.3,
+      "end": 64.0,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 1049,
+          "end": 1197
+        }
+      ],
+      "text": "The Court of Appeals for the D. C. Circuit held that it does not, concluding that actuaries may select their assumptions after the measurement date."
+    },
+    {
+      "start": 64.0,
+      "end": 65.525,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 1198,
+          "end": 1207
+        }
+      ],
+      "text": "We agree."
+    },
+    {
+      "start": 65.525,
+      "end": 78.325,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 1208,
+          "end": 1406
+        }
+      ],
+      "text": "The statute governing the selection and use of actuarial assumptions in the withdrawal-liability context contains no requirement that actuaries use assumptions adopted prior to the measurement date."
+    },
+    {
+      "start": 78.325,
+      "end": 87.2,
+      "paragraph": 4,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 1411,
+          "end": 1533
+        }
+      ],
+      "text": "The Employee Retirement Income Security Act of 1974 (ERISA) provides “comprehensive regulation for private pension plans.”"
+    },
+    {
+      "start": 87.2,
+      "end": 93.1,
+      "paragraph": 4,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 1610,
+          "end": 1694
+        }
+      ],
+      "text": "One type of pension plan that ERISA regulates is a Multiemployer Pension Plan (MPP)."
+    },
+    {
+      "start": 93.1,
+      "end": 101.35,
+      "paragraph": 4,
+      "ranges": [
+        {
+          "page": 4,
+          "start": 1695,
+          "end": 1834
+        }
+      ],
+      "text": "An MPP is a plan “to which more than one employer contributes” and is “maintained to fulfill the terms of collective-bargaining agreements.”"
+    },
+    {
+      "start": 101.35,
+      "end": 112.35,
+      "paragraph": 5,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 197,
+          "end": 359
+        }
+      ],
+      "text": "As amended by the Multiemployer Pension Plan Amendments Act of 1980, ERISA requires employers that withdraw from an underfunded MPP to pay “withdrawal liability.”"
+    },
+    {
+      "start": 112.35,
+      "end": 125.275,
+      "paragraph": 5,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 471,
+          "end": 692
+        }
+      ],
+      "text": "Withdrawal liability reflects the employer's share of the plan's unfunded vested benefits (UVBs)—that is, the difference between the present value of the benefits owed to employees and the current value of the plan's assets."
+    },
+    {
+      "start": 125.275,
+      "end": 134.725,
+      "paragraph": 5,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 717,
+          "end": 853
+        }
+      ],
+      "text": "By requiring employers to pay their share of the UVBs, ERISA seeks to ensure that plans do not become insolvent when employers withdraw."
+    },
+    {
+      "start": 134.725,
+      "end": 141.475,
+      "paragraph": 6,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 896,
+          "end": 983
+        }
+      ],
+      "text": "Section 1391 specifies the methods that plans may use to calculate withdrawal liability."
+    },
+    {
+      "start": 141.475,
+      "end": 154.425,
+      "paragraph": 6,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 984,
+          "end": 1197
+        }
+      ],
+      "text": "The common feature of each method is the requirement that withdrawal liability be calculated based on the plan's UVBs “as of” the last day of the plan year preceding the employer's withdrawal—the measurement date."
+    },
+    {
+      "start": 154.425,
+      "end": 158.8,
+      "paragraph": 7,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 1296,
+          "end": 1359
+        }
+      ],
+      "text": "Determining a plan's UVBs is not a matter of simple arithmetic."
+    },
+    {
+      "start": 158.8,
+      "end": 169.125,
+      "paragraph": 7,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 1360,
+          "end": 1543
+        }
+      ],
+      "text": "The value of the UVBs depends upon both hard data about the plan (such as the number of beneficiaries and the value of the plan's assets) and a variety of predictions about the future."
+    },
+    {
+      "start": 169.125,
+      "end": 173.4,
+      "paragraph": 7,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 1544,
+          "end": 1620
+        }
+      ],
+      "text": "For example, how many employees will draw on their benefits and for how long?"
+    },
+    {
+      "start": 173.4,
+      "end": 177.375,
+      "paragraph": 7,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 1621,
+          "end": 1686
+        }
+      ],
+      "text": "And what is the value of those future benefits in today's dollars?"
+    },
+    {
+      "start": 177.375,
+      "end": 186.05,
+      "paragraph": 8,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 1687,
+          "end": 1846
+        }
+      ],
+      "text": "To make these predictions, a plan's actuary must select demographic and economic assumptions about how the plan's assets and obligations will change over time."
+    },
+    {
+      "start": 186.05,
+      "end": 194.625,
+      "paragraph": 8,
+      "ranges": [
+        {
+          "page": 5,
+          "start": 1965,
+          "end": 2090
+        },
+        {
+          "page": 6,
+          "start": 55,
+          "end": 85
+        }
+      ],
+      "text": "A key actuarial assumption—the one relevant here—is the discount rate: the interest rate “used to discount future benefit payments to their present value.”"
+    },
+    {
+      "start": 194.625,
+      "end": 198.325,
+      "paragraph": 8,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 204,
+          "end": 264
+        }
+      ],
+      "text": "A higher discount rate reduces the value of the plan's UVBs."
+    },
+    {
+      "start": 198.325,
+      "end": 204.125,
+      "paragraph": 8,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 285,
+          "end": 363
+        }
+      ],
+      "text": "Lower UVBs, in turn, correspond to a lower withdrawal liability for employers."
+    },
+    {
+      "start": 204.125,
+      "end": 223.975,
+      "paragraph": 9,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 370,
+          "end": 708
+        }
+      ],
+      "text": "Actuaries select the assumptions underlying their UVB calculations based on relevant “current and historical data,” including growth in the plan's earnings, inflation, yields on securities, and other macroeconomic conditions, ERISA imposes few substantive requirements on the selection of these assumptions."
+    },
+    {
+      "start": 223.975,
+      "end": 248.1,
+      "paragraph": 9,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 709,
+          "end": 1098
+        }
+      ],
+      "text": "Section 1393, which governs the use of actuarial assumptions in calculating withdrawal liability, says only that the actuary must use “actuarial assumptions and methods which, in the aggregate, are reasonable (taking into account the experience of the plan and reasonable expectations) and which, in combination, offer the actuary's best estimate of anticipated experience under the plan.”"
+    },
+    {
+      "start": 248.1,
+      "end": 257.225,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 1801,
+          "end": 1936
+        }
+      ],
+      "text": "Footnote 1: In the alternative, the actuary can use “assumptions and methods set forth in the Pension Benefit Guaranty Corporation's regulations.”",
+      "footnote": "1"
+    },
+    {
+      "start": 257.225,
+      "end": 259.5,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 1981,
+          "end": 2019
+        }
+      ],
+      "text": "This alternative is not at issue here.",
+      "footnote": "1"
+    },
+    {
+      "start": 259.5,
+      "end": 261.425,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 2018,
+          "end": 2019
+        }
+      ],
+      "text": "End footnote 1.",
+      "transition": true,
+      "footnote": "1"
+    },
+    {
+      "start": 261.425,
+      "end": 272.275,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 1117,
+          "end": 1305
+        }
+      ],
+      "text": "The IAM National Pension Fund (Fund) is an MPP serving employees who are covered by collective bargaining agreements with the International Association of Machinists and Aerospace Workers."
+    },
+    {
+      "start": 272.275,
+      "end": 281.25,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 1306,
+          "end": 1443
+        }
+      ],
+      "text": "In November 2017, its actuarial firm, Cheiron, published the annual valuation of the Fund's assets and liabilities for the 2016 Plan Year."
+    },
+    {
+      "start": 281.25,
+      "end": 288.55,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 1444,
+          "end": 1532
+        }
+      ],
+      "text": "Using a discount rate of 7.50%, Cheiron valued the Fund's UVBs at close to $500 million."
+    },
+    {
+      "start": 288.55,
+      "end": 301.25,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 1533,
+          "end": 1728
+        }
+      ],
+      "text": "Two months later, on January 24, 2018, Cheiron met with the Fund's trustees to discuss the actuarial assumptions it would use to calculate withdrawal liability for employers who withdrew in 2018."
+    },
+    {
+      "start": 301.25,
+      "end": 307.15,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 6,
+          "start": 1729,
+          "end": 1797
+        },
+        {
+          "page": 7,
+          "start": 92,
+          "end": 105
+        }
+      ],
+      "text": "They settled on a discount rate of 6.50%, 1% lower than the rate previously used."
+    },
+    {
+      "start": 307.15,
+      "end": 314.075,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 106,
+          "end": 185
+        }
+      ],
+      "text": "Cheiron published its actuarial valuation for Plan Year 2017 on April 17, 2019."
+    },
+    {
+      "start": 314.075,
+      "end": 323.95,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 186,
+          "end": 300
+        }
+      ],
+      "text": "Using the 6.50% discount rate, it valued the Fund's UVBs at just over $3 billion—six times the prior year's figure."
+    },
+    {
+      "start": 323.95,
+      "end": 327.8,
+      "paragraph": 13,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 301,
+          "end": 367
+        }
+      ],
+      "text": "Petitioners are four employers who used to contribute to the Fund."
+    },
+    {
+      "start": 327.8,
+      "end": 331.3,
+      "paragraph": 13,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 368,
+          "end": 428
+        }
+      ],
+      "text": "Each withdrew from the Fund between April and December 2018."
+    },
+    {
+      "start": 331.3,
+      "end": 342.75,
+      "paragraph": 13,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 429,
+          "end": 604
+        }
+      ],
+      "text": "Pursuant to Section 1391, the Fund assessed each employer's withdrawal liability “as of” December 31, 2017 (the last day of the plan year preceding the year in which they withdrew)."
+    },
+    {
+      "start": 342.75,
+      "end": 350.65,
+      "paragraph": 13,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 605,
+          "end": 710
+        }
+      ],
+      "text": "The Fund applied the 6.50% discount rate adopted in January 2018 to calculate their withdrawal liability."
+    },
+    {
+      "start": 350.65,
+      "end": 373.4,
+      "paragraph": 13,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 711,
+          "end": 1034
+        }
+      ],
+      "text": "Using the 6.50% discount rate, as compared to the previously adopted 7.50% discount rate, dramatically increased petitioners' withdrawal liability; M&K Employee Solutions, for example, was assessed withdrawal liability of around $6.2 million, whereas it would have owed only around $1.8 million using the prior assumptions."
+    },
+    {
+      "start": 373.4,
+      "end": 379.375,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 1035,
+          "end": 1131
+        }
+      ],
+      "text": "Petitioners initiated separate arbitrations to challenge their withdrawal-liability assessments."
+    },
+    {
+      "start": 379.375,
+      "end": 389.125,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 1147,
+          "end": 1299
+        }
+      ],
+      "text": "Each of the arbitrators determined that the assessment was erroneous because the Fund had applied actuarial assumptions adopted after December 31, 2017."
+    },
+    {
+      "start": 389.125,
+      "end": 399.1,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 1300,
+          "end": 1441
+        }
+      ],
+      "text": "Doing so, the arbitrators reasoned, conflicted with Section 1391's requirement that withdrawal liability be calculated “as of” the measurement date."
+    },
+    {
+      "start": 399.1,
+      "end": 409.825,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 1442,
+          "end": 1594
+        }
+      ],
+      "text": "The arbitrators instead required the Fund to use the actuarial assumptions that were “in effect” on the measurement date—that is, the 7.50% discount rate."
+    },
+    {
+      "start": 409.825,
+      "end": 414.45,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 1656,
+          "end": 1728
+        }
+      ],
+      "text": "The Fund sought review of the arbitral awards in Federal District Court."
+    },
+    {
+      "start": 414.45,
+      "end": 418.775,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 1729,
+          "end": 1807
+        }
+      ],
+      "text": "Three of the actions were consolidated, while the fourth proceeded separately."
+    },
+    {
+      "start": 418.775,
+      "end": 429.625,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 7,
+          "start": 1808,
+          "end": 1989
+        }
+      ],
+      "text": "In both cases, the District Courts disagreed with the arbitrators, holding that actuaries could use assumptions adopted after the measurement date to calculate withdrawal liability."
+    },
+    {
+      "start": 429.625,
+      "end": 434.475,
+      "paragraph": 16,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 55,
+          "end": 132
+        }
+      ],
+      "text": "In a consolidated appeal, the Court of Appeals for the D. C. Circuit affirmed."
+    },
+    {
+      "start": 434.475,
+      "end": 453.125,
+      "paragraph": 16,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 160,
+          "end": 463
+        }
+      ],
+      "text": "The court reasoned that “requiring an actuary to determine what assumptions to use before the close of business on the measurement date” would conflict with Congress's instruction in Section 1393(a)(1) “that an actuary use its `best estimate' of the plan's anticipated experience as of the measurement date.”"
+    },
+    {
+      "start": 453.125,
+      "end": 464.175,
+      "paragraph": 16,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 481,
+          "end": 677
+        }
+      ],
+      "text": "Accordingly, the court held that actuaries could adopt assumptions after the measurement date as long as the assumptions were “based on the body of knowledge available up to the measurement date.”"
+    },
+    {
+      "start": 464.175,
+      "end": 477.225,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 726,
+          "end": 936
+        }
+      ],
+      "text": "The D. C. Circuit's decision conflicted with a decision of the Second Circuit, which held that MPPs must adopt their interest rate assumptions for withdrawal-liability purposes on or before the measurement date."
+    },
+    {
+      "start": 477.225,
+      "end": 486.45,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1019,
+          "end": 1160
+        }
+      ],
+      "text": "We granted certiorari to resolve this split over when actuarial assumptions may be selected for purposes of calculating withdrawal liability."
+    },
+    {
+      "start": 486.45,
+      "end": 495.575,
+      "paragraph": 18,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1721,
+          "end": 1858
+        }
+      ],
+      "text": "Footnote 2: The parties also disputed below whether actuarial assumptions must be based on only the information available as of the measurement date.",
+      "footnote": "2"
+    },
+    {
+      "start": 495.575,
+      "end": 497.925,
+      "paragraph": 18,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1859,
+          "end": 1898
+        }
+      ],
+      "text": "We leave that question for another day.",
+      "footnote": "2"
+    },
+    {
+      "start": 497.925,
+      "end": 499.85,
+      "paragraph": 18,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1897,
+          "end": 1898
+        }
+      ],
+      "text": "End footnote 2.",
+      "transition": true,
+      "footnote": "2"
+    },
+    {
+      "start": 499.85,
+      "end": 509.9,
+      "paragraph": 19,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1207,
+          "end": 1358
+        }
+      ],
+      "text": "For the reasons that follow, we now hold that withdrawal liability can be calculated based on actuarial assumptions adopted after the measurement date."
+    },
+    {
+      "start": 509.9,
+      "end": 518.6,
+      "paragraph": 21,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1362,
+          "end": 1449
+        }
+      ],
+      "text": "Two sections of ERISA govern the calculation of withdrawal liability: Sections 1391 and 1393."
+    },
+    {
+      "start": 518.6,
+      "end": 524.475,
+      "paragraph": 21,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1450,
+          "end": 1540
+        }
+      ],
+      "text": "Neither requires that actuarial assumptions be selected on or before the measurement date."
+    },
+    {
+      "start": 524.475,
+      "end": 531.15,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1543,
+          "end": 1638
+        }
+      ],
+      "text": "Section 1391 lays out the various methods that plans can use to calculate withdrawal liability."
+    },
+    {
+      "start": 531.15,
+      "end": 533.925,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1639,
+          "end": 1688
+        }
+      ],
+      "text": "It does not mention actuarial assumptions at all."
+    },
+    {
+      "start": 533.925,
+      "end": 546.575,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1689,
+          "end": 1719
+        },
+        {
+          "page": 9,
+          "start": 123,
+          "end": 300
+        }
+      ],
+      "text": "Nevertheless, petitioners ask us to identify a deadline for the selection of assumptions from Section 1391's directive that withdrawal liability be calculated based on the plan's UVBs “as of” the measurement date."
+    },
+    {
+      "start": 546.575,
+      "end": 549.95,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 333,
+          "end": 380
+        }
+      ],
+      "text": "But the “as of” language sets no such deadline."
+    },
+    {
+      "start": 549.95,
+      "end": 556.225,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 381,
+          "end": 582
+        }
+      ],
+      "text": "Dictionaries define “as of” to mean “at the date mentioned.” (“at or on (a specific time or date)”)."
+    },
+    {
+      "start": 556.225,
+      "end": 561.275,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 583,
+          "end": 688
+        }
+      ],
+      "text": "In context, the term is understood “to assign an event to one time and the recognition of it to another.”"
+    },
+    {
+      "start": 561.275,
+      "end": 564.85,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 743,
+          "end": 790
+        }
+      ],
+      "text": "Thus, Section 1391's use of “as of” means two things."
+    },
+    {
+      "start": 564.85,
+      "end": 570.225,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 791,
+          "end": 895
+        }
+      ],
+      "text": "First, the hard data about the plan that feeds the UVB calculation must be fixed on the measurement date."
+    },
+    {
+      "start": 570.225,
+      "end": 576.4,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 896,
+          "end": 993
+        }
+      ],
+      "text": "Second, and as all agree, the actual UVB calculation can be performed after the measurement date."
+    },
+    {
+      "start": 576.4,
+      "end": 592.65,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 994,
+          "end": 1271
+        }
+      ],
+      "text": "For purposes of this case, then, the key question is whether actuarial assumptions are akin to the facts about the plan that must be fixed on the measurement date, or whether they are a part of the UVB calculation itself and can therefore be selected after the measurement date."
+    },
+    {
+      "start": 592.65,
+      "end": 601.55,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 1272,
+          "end": 1422
+        }
+      ],
+      "text": "Petitioners argue that actuarial assumptions are factual inputs into the UVB calculation, much like hard data such as the number of plan beneficiaries."
+    },
+    {
+      "start": 601.55,
+      "end": 608.025,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 1423,
+          "end": 1527
+        }
+      ],
+      "text": "On this view, to comply with Section 1391, the actuarial assumptions must be “frozen” on the measurement date."
+    },
+    {
+      "start": 608.025,
+      "end": 619.275,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 1554,
+          "end": 1754
+        }
+      ],
+      "text": "In other words, they say, the actuary must use the assumptions that are “in effect” on the measurement date—that is, the assumptions most recently adopted before the measurement date—to value the UVBs."
+    },
+    {
+      "start": 619.275,
+      "end": 624.175,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 1781,
+          "end": 1866
+        }
+      ],
+      "text": "But petitioners' argument is based on a flawed understanding of actuarial assumptions."
+    },
+    {
+      "start": 624.175,
+      "end": 626.625,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 1867,
+          "end": 1908
+        }
+      ],
+      "text": "These assumptions are not factual inputs."
+    },
+    {
+      "start": 626.625,
+      "end": 634.125,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 1909,
+          "end": 2043
+        }
+      ],
+      "text": "Instead, they are predictive judgments about a plan's anticipated future performance—tools actuaries use to calculate the plan's UVBs."
+    },
+    {
+      "start": 634.125,
+      "end": 646.575,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 9,
+          "start": 2044,
+          "end": 2122
+        },
+        {
+          "page": 10,
+          "start": 55,
+          "end": 172
+        }
+      ],
+      "text": "The distinction between tool and fact is clear from the text of ERISA: Section 1393 groups actuarial assumptions together with “methods” in prescribing how withdrawal liability must be calculated."
+    },
+    {
+      "start": 646.575,
+      "end": 659.0,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 191,
+          "end": 429
+        }
+      ],
+      "text": "The relevant similarity between assumptions and methods is that both are tools used to make actuarial valuations. (referring to actuarial assumptions as something “used” to determine UVBs)."
+    },
+    {
+      "start": 659.0,
+      "end": 670.975,
+      "paragraph": 27,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 430,
+          "end": 607
+        }
+      ],
+      "text": "The Actuarial Standards of Practice likewise support our conclusion that actuarial assumptions are not observable facts about the plan that are “in effect” on a particular date."
+    },
+    {
+      "start": 670.975,
+      "end": 682.85,
+      "paragraph": 28,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 1770,
+          "end": 1956
+        }
+      ],
+      "text": "Footnote 3: Consulting the Actuarial Standards of Practice is appropriate here because this is a statute “addressed to specialists,” so it “must be read by judges with the minds of the specialists.”",
+      "footnote": "3"
+    },
+    {
+      "start": 682.85,
+      "end": 684.8,
+      "paragraph": 28,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 2091,
+          "end": 2092
+        }
+      ],
+      "text": "End footnote 3.",
+      "transition": true,
+      "footnote": "3"
+    },
+    {
+      "start": 684.8,
+      "end": 692.9,
+      "paragraph": 29,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 610,
+          "end": 747
+        }
+      ],
+      "text": "These professional guidelines instruct actuaries to select assumptions for the purpose of making a particular calculation or measurement."
+    },
+    {
+      "start": 692.9,
+      "end": 708.225,
+      "paragraph": 29,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 771,
+          "end": 1069
+        }
+      ],
+      "text": "(“The actuary should identify the types of assumptions to use for a specific measurement,” taking into account, among other things, “the purpose of the measurement”); (“The actuary should take into account the purpose of the measurement as a primary factor in selecting a discount rate”)."
+    },
+    {
+      "start": 708.225,
+      "end": 714.6,
+      "paragraph": 29,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 1070,
+          "end": 1161
+        }
+      ],
+      "text": "In other words, actuaries make assumptions when the need for an actuarial valuation arises."
+    },
+    {
+      "start": 714.6,
+      "end": 722.575,
+      "paragraph": 30,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 1162,
+          "end": 1280
+        }
+      ],
+      "text": "In this case, for example, the Fund's actuary adopted assumptions for purposes of its 2016 Plan Year annual valuation."
+    },
+    {
+      "start": 722.575,
+      "end": 735.375,
+      "paragraph": 30,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 1281,
+          "end": 1464
+        }
+      ],
+      "text": "The Fund then adopted new actuarial assumptions for purposes of calculating withdrawal liability for employers who withdrew in 2018, and later for its 2017 Plan Year annual valuation."
+    },
+    {
+      "start": 735.375,
+      "end": 747.15,
+      "paragraph": 30,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 1465,
+          "end": 1653
+        }
+      ],
+      "text": "As this case illustrates, actuarial assumptions are adopted for the purpose of a particular calculation or measurement; they are not generally “in effect” in the way that petitioners urge."
+    },
+    {
+      "start": 747.15,
+      "end": 754.65,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 1654,
+          "end": 1763
+        }
+      ],
+      "text": "With this understanding of actuarial assumptions, petitioners' proposed interpretation of Section 1391 falls apart."
+    },
+    {
+      "start": 754.65,
+      "end": 763.3,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 1764,
+          "end": 1766
+        },
+        {
+          "page": 11,
+          "start": 92,
+          "end": 239
+        }
+      ],
+      "text": "Because actuarial assumptions are tools used to calculate UVBs rather than hard data about the plan, they cannot be “frozen” on the measurement date."
+    },
+    {
+      "start": 763.3,
+      "end": 771.375,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 240,
+          "end": 348
+        }
+      ],
+      "text": "Section 1391's “as of” requirement sets the reference point for the factual inputs into the UVB calculation."
+    },
+    {
+      "start": 771.375,
+      "end": 779.425,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 349,
+          "end": 467
+        }
+      ],
+      "text": "It has no bearing on when actuaries must select the tools, including assumptions, they use to calculate a plan's UVBs."
+    },
+    {
+      "start": 779.425,
+      "end": 793.725,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 470,
+          "end": 688
+        }
+      ],
+      "text": "Section 1393, the section of ERISA that governs the use of actuarial assumptions for assessing withdrawal liability, confirms that the measurement date is not a deadline by which actuaries must select their assumptions."
+    },
+    {
+      "start": 793.725,
+      "end": 798.175,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 689,
+          "end": 732
+        }
+      ],
+      "text": "Indeed, Section 1393 provides no deadline at all."
+    },
+    {
+      "start": 798.175,
+      "end": 812.425,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 733,
+          "end": 979
+        }
+      ],
+      "text": "The statute merely says that the actuary's assumptions must be “reasonable,” must “take into account the experience of the plan and reasonable expectations,” and must “offer the actuary's best estimate of anticipated experience under the plan.”"
+    },
+    {
+      "start": 812.425,
+      "end": 819.95,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 994,
+          "end": 1193
+        }
+      ],
+      "text": "We generally do not read limitations into statutes that do not appear in their text, and we discern no basis for doing so here."
+    },
+    {
+      "start": 819.95,
+      "end": 829.95,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 1194,
+          "end": 1334
+        }
+      ],
+      "text": "The omission of any deadline in Section 1393 is significant given Congress's inclusion of a similar deadline in a different section of the statute."
+    },
+    {
+      "start": 829.95,
+      "end": 841.625,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 1335,
+          "end": 1524
+        }
+      ],
+      "text": "Specifically: The amortization period for an employer's withdrawal-liability payments must be determined based on “the assumptions used for the most recent actuarial valuation for the plan.”"
+    },
+    {
+      "start": 841.625,
+      "end": 850.925,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 1546,
+          "end": 1694
+        }
+      ],
+      "text": "But Congress imposed no similar limit for the actuarial assumptions used to calculate withdrawal liability; we presume this omission is intentional."
+    },
+    {
+      "start": 850.925,
+      "end": 864.375,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 1750,
+          "end": 2024
+        }
+      ],
+      "text": "(“Where Congress includes particular language in one section of a statute but omits it in another section of the same Act, it is generally presumed that Congress acts intentionally and purposely in the disparate inclusion or exclusion” )."
+    },
+    {
+      "start": 864.375,
+      "end": 878.075,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 55,
+          "end": 301
+        }
+      ],
+      "text": "Moreover, Section 1393's instruction that actuarial assumptions reflect the actuary's “best estimate of anticipated experience under the plan,” supports the conclusion that actuaries can select their assumptions after the measurement date."
+    },
+    {
+      "start": 878.075,
+      "end": 885.55,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 302,
+          "end": 435
+        }
+      ],
+      "text": "Recall that actuaries choose assumptions based on the plan's past performance, changes in the market, and other relevant information."
+    },
+    {
+      "start": 885.55,
+      "end": 890.6,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 456,
+          "end": 545
+        }
+      ],
+      "text": "Thus, the assumptions should “reflect the actuary's knowledge as of the measurement date.”"
+    },
+    {
+      "start": 890.6,
+      "end": 900.45,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 560,
+          "end": 742
+        }
+      ],
+      "text": "But the relevant information about the plan's performance or macroeconomic conditions, as it stood on the measurement date, may not become available until after the measurement date."
+    },
+    {
+      "start": 900.45,
+      "end": 909.65,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 853,
+          "end": 1031
+        }
+      ],
+      "text": "Requiring actuaries to use assumptions selected before the measurement date could therefore prevent them from relying on the most up-to-date data when selecting their assumptions."
+    },
+    {
+      "start": 909.65,
+      "end": 915.125,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1032,
+          "end": 1117
+        }
+      ],
+      "text": "This, in turn, could mean that their assumptions do not reflect their “best estimate.”"
+    },
+    {
+      "start": 915.125,
+      "end": 923.25,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1132,
+          "end": 1258
+        }
+      ],
+      "text": "More fundamentally, requiring actuaries to use assumptions based on stale data would result in an incoherent statutory scheme."
+    },
+    {
+      "start": 923.25,
+      "end": 935.025,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1259,
+          "end": 1458
+        }
+      ],
+      "text": "Under petitioners' view, actuaries must value a plan's UVBs based on hard data as it stood on the measurement date while at the same time applying assumptions selected based on an older set of facts."
+    },
+    {
+      "start": 935.025,
+      "end": 938.025,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1459,
+          "end": 1502
+        }
+      ],
+      "text": "The statute does not mandate this mismatch."
+    },
+    {
+      "start": 938.025,
+      "end": 946.6,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1503,
+          "end": 1632
+        }
+      ],
+      "text": "Instead, actuaries may select their assumptions after the measurement date in order to value the UVBs as of the measurement date."
+    },
+    {
+      "start": 946.6,
+      "end": 959.9,
+      "paragraph": 38,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1637,
+          "end": 1833
+        }
+      ],
+      "text": "Unable to identify a deadline for adopting actuarial assumptions in the text of ERISA, petitioners turn to two other arguments—one about statutory context and the other related to policy concerns."
+    },
+    {
+      "start": 959.9,
+      "end": 961.675,
+      "paragraph": 38,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1834,
+          "end": 1852
+        }
+      ],
+      "text": "Neither has merit."
+    },
+    {
+      "start": 961.675,
+      "end": 967.175,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1853,
+          "end": 1942
+        }
+      ],
+      "text": "First, petitioners contend that the statute contains a broad antiretroactivity principle."
+    },
+    {
+      "start": 967.175,
+      "end": 972.5,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1943,
+          "end": 1977
+        },
+        {
+          "page": 13,
+          "start": 92,
+          "end": 122
+        }
+      ],
+      "text": "They point to a different section of ERISA, Section 1394, for support."
+    },
+    {
+      "start": 972.5,
+      "end": 983.575,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 123,
+          "end": 302
+        }
+      ],
+      "text": "This section prohibits plans from applying any new “plan rule or amendment” to an employer's withdrawal liability if the rule or amendment is adopted after the employer withdraws."
+    },
+    {
+      "start": 983.575,
+      "end": 986.825,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 314,
+          "end": 367
+        }
+      ],
+      "text": "But this section hurts rather than helps petitioners."
+    },
+    {
+      "start": 986.825,
+      "end": 991.375,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 368,
+          "end": 444
+        }
+      ],
+      "text": "As they acknowledge, actuarial assumptions are not plan rules or amendments."
+    },
+    {
+      "start": 991.375,
+      "end": 997.775,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 445,
+          "end": 531
+        }
+      ],
+      "text": "Accordingly, the retroactivity limits in Section 1394 do not apply to actuarial assumptions."
+    },
+    {
+      "start": 997.775,
+      "end": 1008.825,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 532,
+          "end": 694
+        }
+      ],
+      "text": "Congress chose not to enact a similar antiretroactivity rule in Section 1393, which strongly suggests that actuarial assumptions are not subject to any such limitation."
+    },
+    {
+      "start": 1008.825,
+      "end": 1016.375,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 727,
+          "end": 839
+        }
+      ],
+      "text": "Inferring an antiretroactivity rule for the selection of actuarial assumptions would override Congress's choice."
+    },
+    {
+      "start": 1016.375,
+      "end": 1019.55,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 840,
+          "end": 886
+        }
+      ],
+      "text": "So petitioners fall back on a policy argument."
+    },
+    {
+      "start": 1019.55,
+      "end": 1026.45,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 887,
+          "end": 1013
+        }
+      ],
+      "text": "They contend that allowing plans to adopt actuarial assumptions after the measurement date will open the door to manipulation."
+    },
+    {
+      "start": 1026.45,
+      "end": 1034.2,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1014,
+          "end": 1152
+        }
+      ],
+      "text": "Plans and their actuaries, petitioners worry, will retroactively select assumptions in order to increase withdrawing employers' liability."
+    },
+    {
+      "start": 1034.2,
+      "end": 1043.1,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1153,
+          "end": 1307
+        }
+      ],
+      "text": "But their proposed rule—that withdrawal liability must be based on assumptions adopted before the measurement date—does nothing to address these concerns."
+    },
+    {
+      "start": 1043.1,
+      "end": 1055.7,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1308,
+          "end": 1505
+        }
+      ],
+      "text": "Plans and actuaries could still select assumptions with an eye towards inflating withdrawal liability before the measurement date given the significant discretion they enjoy in selecting assumptions."
+    },
+    {
+      "start": 1055.7,
+      "end": 1061.45,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1506,
+          "end": 1597
+        }
+      ],
+      "text": "In any event, “policy concerns cannot trump the best interpretation of the statutory text.”"
+    },
+    {
+      "start": 1061.45,
+      "end": 1065.8,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1643,
+          "end": 1723
+        }
+      ],
+      "text": "Congress chose which limits to impose on the selection of actuarial assumptions."
+    },
+    {
+      "start": 1065.8,
+      "end": 1072.375,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1724,
+          "end": 1826
+        }
+      ],
+      "text": "The statute requires that actuarial assumptions be “reasonable” and reflect actuaries' “best estimate.”"
+    },
+    {
+      "start": 1072.375,
+      "end": 1080.35,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1841,
+          "end": 1980
+        }
+      ],
+      "text": "And the statute permits employers to challenge actuarial assumptions in arbitration, including on the ground that they were “unreasonable.”"
+    },
+    {
+      "start": 1080.35,
+      "end": 1094.75,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 2001,
+          "end": 2161
+        },
+        {
+          "page": 14,
+          "start": 55,
+          "end": 134
+        }
+      ],
+      "text": "Indeed, many of the worst-case scenarios petitioners posit—for example, that actuaries will adopt intentionally low discount rates for withdrawal liability but high discount rates for other purposes—are subject to challenge in arbitration."
+    },
+    {
+      "start": 1094.75,
+      "end": 1101.475,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 135,
+          "end": 247
+        }
+      ],
+      "text": "It is not the role of the Court to supplant Congress's choices, as reflected in the statutory text, with our own."
+    },
+    {
+      "start": 1101.475,
+      "end": 1111.0,
+      "paragraph": 43,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 254,
+          "end": 389
+        }
+      ],
+      "text": "ERISA does not require pension plans to assess withdrawal liability based on actuarial assumptions adopted before the measurement date."
+    },
+    {
+      "start": 1111.0,
+      "end": 1113.975,
+      "paragraph": 43,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 390,
+          "end": 443
+        }
+      ],
+      "text": "We therefore affirm the judgment of the D. C. Circuit."
+    },
+    {
+      "start": 1113.975,
+      "end": 1115.475,
+      "paragraph": 43,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 444,
+          "end": 461
+        }
+      ],
+      "text": "It is so ordered."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 117,
+      "expectedWords": 117,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 1,
+      "matchedWords": 87,
+      "expectedWords": 87,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 4,
+      "matchedWords": 53,
+      "expectedWords": 53,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 5,
+      "matchedWords": 85,
+      "expectedWords": 85,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 6,
+      "matchedWords": 50,
+      "expectedWords": 50,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 7,
+      "matchedWords": 74,
+      "expectedWords": 74,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 8,
+      "matchedWords": 75,
+      "expectedWords": 75,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 9,
+      "matchedWords": 98,
+      "expectedWords": 98,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 10,
+      "matchedWords": 32,
+      "expectedWords": 32,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 12,
+      "matchedWords": 154,
+      "expectedWords": 154,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 13,
+      "matchedWords": 120,
+      "expectedWords": 120,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 14,
+      "matchedWords": 80,
+      "expectedWords": 80,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 15,
+      "matchedWords": 48,
+      "expectedWords": 48,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 16,
+      "matchedWords": 96,
+      "expectedWords": 96,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 17,
+      "matchedWords": 54,
+      "expectedWords": 54,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 18,
+      "matchedWords": 33,
+      "expectedWords": 33,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 19,
+      "matchedWords": 23,
+      "expectedWords": 23,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 21,
+      "matchedWords": 27,
+      "expectedWords": 27,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 23,
+      "matchedWords": 66,
+      "expectedWords": 66,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 24,
+      "matchedWords": 133,
+      "expectedWords": 133,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 25,
+      "matchedWords": 75,
+      "expectedWords": 75,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 26,
+      "matchedWords": 95,
+      "expectedWords": 95,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 27,
+      "matchedWords": 27,
+      "expectedWords": 27,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 28,
+      "matchedWords": 35,
+      "expectedWords": 35,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 29,
+      "matchedWords": 77,
+      "expectedWords": 77,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 30,
+      "matchedWords": 77,
+      "expectedWords": 77,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 31,
+      "matchedWords": 77,
+      "expectedWords": 77,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 33,
+      "matchedWords": 103,
+      "expectedWords": 103,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 34,
+      "matchedWords": 111,
+      "expectedWords": 111,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 35,
+      "matchedWords": 136,
+      "expectedWords": 136,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 36,
+      "matchedWords": 82,
+      "expectedWords": 82,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 38,
+      "matchedWords": 34,
+      "expectedWords": 34,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 39,
+      "matchedWords": 52,
+      "expectedWords": 52,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 40,
+      "matchedWords": 72,
+      "expectedWords": 72,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 41,
+      "matchedWords": 94,
+      "expectedWords": 94,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 42,
+      "matchedWords": 115,
+      "expectedWords": 115,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 43,
+      "matchedWords": 33,
+      "expectedWords": 33,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "95e9eaaf2a38162526cace2be810abc974ad15ea7e42c5bd349207aa5719b321"
+}

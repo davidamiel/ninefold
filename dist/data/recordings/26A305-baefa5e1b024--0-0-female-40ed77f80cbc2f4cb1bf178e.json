@@ -1,0 +1,57 @@
+{
+  "version": "0cd400513375fb44",
+  "duration": 19.175,
+  "voice": "af_sky",
+  "audioSha256": "13ccb45c1a645c44ffeb0ef2e231944f6a45162b769a7f0219bbfc637dea147b",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 6.3,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 246,
+          "end": 343
+        }
+      ],
+      "text": "The application for stay presented to Justice Jackson and by her referred to the Court is denied."
+    },
+    {
+      "start": 6.3,
+      "end": 12.675,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 344,
+          "end": 460
+        }
+      ],
+      "text": "The Government is unlikely to succeed on the merits of its challenge to the District Court’s preliminary injunction."
+    },
+    {
+      "start": 12.675,
+      "end": 18.825,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 461,
+          "end": 565
+        }
+      ],
+      "text": "And the equitable factors applicable for obtaining emergency relief from this Court do not favor a stay."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 53,
+      "expectedWords": 53,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "b6426e69c2ab14d41b73c048ca2db4012eb3c5d03c80ca4c6dd7f67a7aff81a9"
+}

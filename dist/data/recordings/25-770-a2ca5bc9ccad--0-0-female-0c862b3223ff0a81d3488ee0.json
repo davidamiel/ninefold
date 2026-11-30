@@ -1,0 +1,133 @@
+{
+  "version": "44f6e9f7c5825271",
+  "duration": 49.875,
+  "voice": "af_sky",
+  "audioSha256": "b54607da606c81c6cf9f6aa0d24387bf31e61e105826cc661c529356764aa564",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 5.05,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 458,
+          "end": 543
+        }
+      ],
+      "text": "Alan Dershowitz sued respondent, a major news network, alleging that it defamed him."
+    },
+    {
+      "start": 5.05,
+      "end": 14.1,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 545,
+          "end": 725
+        }
+      ],
+      "text": "Because Dershowitz is a “public person,” our precedents required him to prove not only the elements of common-law defamation, but also that the network acted with “actual malice.”"
+    },
+    {
+      "start": 14.1,
+      "end": 21.25,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 798,
+          "end": 955
+        }
+      ],
+      "text": "Predictably, Dershowitz did not prevail under that exacting standard, which this Court created in New York Times Co. versus Sullivan."
+    },
+    {
+      "start": 21.25,
+      "end": 26.125,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 957,
+          "end": 1033
+        }
+      ],
+      "text": "Dershowitz now asks this Court to overrule Sullivan and related precedents."
+    },
+    {
+      "start": 26.125,
+      "end": 33.925,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1034,
+          "end": 1161
+        }
+      ],
+      "text": "The “actual malice” standard for public figures “bears ‘no relation to the text, history, or structure of the Constitution.’”"
+    },
+    {
+      "start": 33.925,
+      "end": 41.35,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1556,
+          "end": 1693
+        }
+      ],
+      "text": "Instead, the founding generation believed that, if anything, public figures had stronger claims for damages when they were defamed."
+    },
+    {
+      "start": 41.35,
+      "end": 46.475,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1794,
+          "end": 1867
+        },
+        {
+          "page": 1,
+          "start": 78,
+          "end": 106
+        }
+      ],
+      "text": "I and others have thus called for reconsideration of the actual-malice standard for public figures."
+    },
+    {
+      "start": 46.475,
+      "end": 49.525,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 323,
+          "end": 378
+        }
+      ],
+      "text": "I would have granted certiorari to do so in this case."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 73,
+      "expectedWords": 73,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 1,
+      "matchedWords": 65,
+      "expectedWords": 65,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "3c765f5a75ee4211b7e506ae2df59e25f4c8f024d2e9c24dfe47ab4761444ab1"
+}

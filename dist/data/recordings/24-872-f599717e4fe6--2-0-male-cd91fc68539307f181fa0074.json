@@ -1,0 +1,44 @@
+{
+  "version": "935ef7880298b729",
+  "duration": 6.45,
+  "voice": "am_michael",
+  "audioSha256": "f22217e13b09d56cf42c3b4dfd10a27a99ba428afe01326a831b7d7e0984096d",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.325,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 2,
+          "start": 103,
+          "end": 164
+        }
+      ],
+      "text": "The writ of certiorari is dismissed as improvidently granted."
+    },
+    {
+      "start": 4.325,
+      "end": 6.1,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 2,
+          "start": 165,
+          "end": 182
+        }
+      ],
+      "text": "It is so ordered."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 13,
+      "expectedWords": 13,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "5ee49cbca4b20c2ddbfdfb6b891f6ca9fc5183dc434b2b9e8650c1844779870a"
+}

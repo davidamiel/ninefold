@@ -1,0 +1,115 @@
+{
+  "version": "73784523ced7b504",
+  "duration": 77.25,
+  "voice": "am_michael",
+  "audioSha256": "da8e9f731c992b461b5991db2bcf77e69606d9178bc025b07db19c9cdc6cadb4",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 10.325,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 433,
+          "end": 583
+        }
+      ],
+      "text": "As all agree, petitioner Michael Lairy’s prison sentence for unlawful handgun possession was five years longer than the applicable statutory maximum."
+    },
+    {
+      "start": 10.325,
+      "end": 26.425,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 584,
+          "end": 773
+        }
+      ],
+      "text": "When Lairy filed a motion under Section twenty-two fifty-five of Title twenty-eight seeking relief from that sentence, however, the Government argued, and the courts below held, that Lairy’s Section twenty-two fifty-five motion was untimely."
+    },
+    {
+      "start": 26.425,
+      "end": 35.575,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 775,
+          "end": 914
+        }
+      ],
+      "text": "As the Government now informs this Court, its decision to invoke that statute-of-limitations defense below was an “inadvertent” error."
+    },
+    {
+      "start": 35.575,
+      "end": 50.15,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 939,
+          "end": 1164
+        }
+      ],
+      "text": "The Government represents that it has a policy of waiving such defenses in cases involving “undisputed legal ineligibility for an enhanced noncapital sentence—that is, a sentence above the applicable statutory maximum.”"
+    },
+    {
+      "start": 50.15,
+      "end": 57.0,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1179,
+          "end": 1279
+        }
+      ],
+      "text": "Thus, it promised to “correct its oversight by waiving the limitations defense in district court.”"
+    },
+    {
+      "start": 57.0,
+      "end": 64.45,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1293,
+          "end": 1380
+        }
+      ],
+      "text": "Shortly thereafter, the District Court granted Lairy’s Section twenty-two fifty-five motion and released him."
+    },
+    {
+      "start": 64.45,
+      "end": 76.9,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1381,
+          "end": 1545
+        }
+      ],
+      "text": "In light of the Government’s policy, and the fact that Lairy has now received all the relief he requested in his Section twenty-two fifty-five motion, I concur in the denial of certiorari."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 62,
+      "expectedWords": 62,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 1,
+      "matchedWords": 120,
+      "expectedWords": 120,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "000b95a929c86a3e2c3433d7b277f7bbb86de69cc52fe39c1bc87f13c5806bc7"
+}

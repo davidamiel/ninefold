@@ -1,0 +1,153 @@
+{
+  "version": "b9752c1703a6b484",
+  "duration": 87.45,
+  "voice": "am_michael",
+  "audioSha256": "e958476320e9edde3e38ac9de666819e4cf5272caba902563e94a2f890dec648",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 17.175,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 852,
+          "end": 1121
+        }
+      ],
+      "text": "I would uphold the challenged Hawaii law because, as Justice Jackson shows in Part three of her opinion, it is a modern-day analogue of colonial and founding era laws that similarly prohibited carrying firearms onto private property without the owner's affirmative consent."
+    },
+    {
+      "start": 17.175,
+      "end": 26.625,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1145,
+          "end": 1281
+        }
+      ],
+      "text": "The “how” is identical: The new law, just like the old ones, sets a default rule against gun carry that a private landowner may reverse."
+    },
+    {
+      "start": 26.625,
+      "end": 29.625,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1282,
+          "end": 1313
+        }
+      ],
+      "text": "The “why” is sufficiently close."
+    },
+    {
+      "start": 29.625,
+      "end": 36.45,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1314,
+          "end": 1428
+        }
+      ],
+      "text": "Both sets of laws respond to the dangers and harms that someone with a gun can cause on another person's property."
+    },
+    {
+      "start": 36.45,
+      "end": 43.1,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1429,
+          "end": 1530
+        }
+      ],
+      "text": "That the old laws had a special (though by no means exclusive) concern with poaching does not matter."
+    },
+    {
+      "start": 43.1,
+      "end": 51.65,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1531,
+          "end": 1546
+        },
+        {
+          "page": 42,
+          "start": 45,
+          "end": 150
+        }
+      ],
+      "text": "“The regulatory challenges posed by firearms today are not always the same as those that preoccupied” earlier generations."
+    },
+    {
+      "start": 51.65,
+      "end": 60.05,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 226,
+          "end": 355
+        }
+      ],
+      "text": "The key question is whether the challenged regulation is “consistent with the principles that underpin our regulatory tradition.”"
+    },
+    {
+      "start": 60.05,
+      "end": 74.85,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 425,
+          "end": 648
+        }
+      ],
+      "text": "Here, the challenged law is consistent with those principles because it reflects, as the old laws did, the perceived “abuses, damages and inconveniences” that can be caused by persons carrying guns “on other people's lands.”"
+    },
+    {
+      "start": 74.85,
+      "end": 84.725,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 796,
+          "end": 944
+        }
+      ],
+      "text": "That conclusion is enough for me to resolve this case, without addressing Bruen's step-one inquiry or the use at step two of Louisiana's Black Code."
+    },
+    {
+      "start": 84.725,
+      "end": 87.1,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 945,
+          "end": 978
+        }
+      ],
+      "text": "I therefore respectfully dissent."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 218,
+      "expectedWords": 218,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "9429212ea0c0aefbd9245b3e96198426a7edf8ce5df9bf31b7c8475a2f65ee45"
+}

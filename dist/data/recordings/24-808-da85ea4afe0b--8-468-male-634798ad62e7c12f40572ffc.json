@@ -1,0 +1,141 @@
+{
+  "version": "a2b0eeb8bceaa1ca",
+  "duration": 71.6,
+  "voice": "am_michael",
+  "audioSha256": "d5d3d38ffe32dbfb3a17058d1770c9deae827275a812cb3581fb5a673a0c6ad0",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 12.775,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 515,
+          "end": 692
+        }
+      ],
+      "text": "The Court today rightly holds that a Rule sixty b four motion to set aside a default judgment that is void for lack of personal jurisdiction must be made “within a reasonable time.”"
+    },
+    {
+      "start": 12.775,
+      "end": 19.425,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 724,
+          "end": 803
+        }
+      ],
+      "text": "Rule sixty's text and structure require that conclusion, as the majority explains."
+    },
+    {
+      "start": 19.425,
+      "end": 31.25,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 804,
+          "end": 987
+        }
+      ],
+      "text": "I concur in the judgment because the majority unnecessarily opines on the potential validity of a constitutional challenge to the “reasonable time” limit under the Due Process Clause."
+    },
+    {
+      "start": 31.25,
+      "end": 37.05,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1002,
+          "end": 1091
+        }
+      ],
+      "text": "Coney Island did not make this argument below and the Sixth Circuit did not pass upon it."
+    },
+    {
+      "start": 37.05,
+      "end": 41.6,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1157,
+          "end": 1224
+        }
+      ],
+      "text": "(“Coney Island does not mount a constitutional attack on Rule sixty”)."
+    },
+    {
+      "start": 41.6,
+      "end": 47.475,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1225,
+          "end": 1299
+        }
+      ],
+      "text": "In this Court, Coney Island expressly disclaimed any due process argument."
+    },
+    {
+      "start": 47.475,
+      "end": 55.4,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1328,
+          "end": 1427
+        }
+      ],
+      "text": "(“To be clear, Coney Island does not contend that Rule sixty or Rule sixty c one is unconstitutional”)."
+    },
+    {
+      "start": 55.4,
+      "end": 63.625,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1428,
+          "end": 1555
+        }
+      ],
+      "text": "This Court does “not generally entertain arguments that were not raised below and are not advanced in this Court by any party.”"
+    },
+    {
+      "start": 63.625,
+      "end": 71.25,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 8,
+          "start": 1620,
+          "end": 1735
+        }
+      ],
+      "text": "There is no reason to depart from that practice absent unusual circumstances, which certainly are not present here."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 46,
+      "expectedWords": 46,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 1,
+      "matchedWords": 125,
+      "expectedWords": 125,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "bc9eaac32fc4913495bfbc541b3224d6087bbc2305618efed4f05f915bd49f7c"
+}

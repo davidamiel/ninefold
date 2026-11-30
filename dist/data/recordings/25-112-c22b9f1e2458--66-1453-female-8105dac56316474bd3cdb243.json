@@ -1,0 +1,62 @@
+{
+  "version": "772906afc94717f2",
+  "duration": 22.425,
+  "voice": "af_sky",
+  "audioSha256": "7b78be96732e8a96be6e595693d69494103934f5e2bab829c73e488b035b81a9",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 7.075,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 66,
+          "start": 1482,
+          "end": 1599
+        },
+        {
+          "page": 67,
+          "start": 58,
+          "end": 76
+        }
+      ],
+      "text": "I have no quarrel with Carpenter versus United States or with the Court's decision to grant certiorari in this case."
+    },
+    {
+      "start": 7.075,
+      "end": 19.925,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 67,
+          "start": 77,
+          "end": 296
+        }
+      ],
+      "text": "But I agree with Justice Alito that under our Fourth Amendment precedent, including Carpenter, Chatrie had no reasonable expectation of privacy in data about his public movements that he voluntarily disclosed to Google."
+    },
+    {
+      "start": 19.925,
+      "end": 22.075,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 67,
+          "start": 297,
+          "end": 330
+        }
+      ],
+      "text": "I therefore respectfully dissent."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 58,
+      "expectedWords": 58,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "9b680af98a1a5b443fce5cef7279586723f5d1767877e50c386be51c51bcc2eb"
+}

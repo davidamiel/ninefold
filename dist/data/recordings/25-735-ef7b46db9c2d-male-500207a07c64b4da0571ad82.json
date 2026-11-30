@@ -1,0 +1,6467 @@
+{
+  "version": "943c37dc88068396",
+  "duration": 5203.425,
+  "voice": "am_michael",
+  "audioSha256": "550739bf2ed98b5e776448eecc5a55b52ab6b10b78b91924652583229a7a1a46",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.425,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 4,
+          "end": 23
+        }
+      ],
+      "text": "QUESTION PRESENTED"
+    },
+    {
+      "start": 2.425,
+      "end": 18.1,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 24,
+          "end": 272
+        }
+      ],
+      "text": "Whether the district court had jurisdiction over petitioner’s constitutional challenge to the reduction of his veteran’s benefits, notwithstanding the administrative and judicial review scheme established by the Veterans’ Judicial Review Act, Pub."
+    },
+    {
+      "start": 18.1,
+      "end": 21.4,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 273,
+          "end": 294
+        }
+      ],
+      "text": "L. No. 100-687, Div."
+    },
+    {
+      "start": 21.4,
+      "end": 24.15,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 295,
+          "end": 319
+        }
+      ],
+      "text": "A, (1988)"
+    },
+    {
+      "start": 24.15,
+      "end": 25.875,
+      "paragraph": 3,
+      "ranges": [
+        {
+          "page": 2,
+          "start": 0,
+          "end": 4
+        }
+      ],
+      "text": "(II)"
+    },
+    {
+      "start": 25.875,
+      "end": 27.825,
+      "paragraph": 9,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 420,
+          "end": 432
+        }
+      ],
+      "text": "JURISDICTION"
+    },
+    {
+      "start": 27.825,
+      "end": 33.55,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 433,
+          "end": 501
+        }
+      ],
+      "text": "The judgment of the court of appeals was entered on August 19, 2025."
+    },
+    {
+      "start": 33.55,
+      "end": 48.575,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 504,
+          "end": 693
+        }
+      ],
+      "text": "On November 3, 2025, Justice Thomas extended the time within which to file a petition for a writ of certiorari to and including December 17, 2025, and the petition was filed on that date."
+    },
+    {
+      "start": 48.575,
+      "end": 54.725,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 695,
+          "end": 762
+        }
+      ],
+      "text": "The petition for a writ of certiorari was granted on April 6, 2026."
+    },
+    {
+      "start": 54.725,
+      "end": 61.85,
+      "paragraph": 10,
+      "ranges": [
+        {
+          "page": 10,
+          "start": 764,
+          "end": 823
+        }
+      ],
+      "text": "The jurisdiction of this Court rests on 28 U.S.C. 1254(1)."
+    },
+    {
+      "start": 61.85,
+      "end": 66.1,
+      "paragraph": 11,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 3,
+          "end": 47
+        }
+      ],
+      "text": "STATUTORY AND REGULATORY PROVISIONS INVOLVED"
+    },
+    {
+      "start": 66.1,
+      "end": 71.425,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 48,
+          "end": 125
+        }
+      ],
+      "text": "Pertinent statutory and regulatory provisions are reproduced in the appendix."
+    },
+    {
+      "start": 71.425,
+      "end": 75.0,
+      "paragraph": 12,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 127,
+          "end": 147
+        }
+      ],
+      "text": "App., infra, 1a-11a."
+    },
+    {
+      "start": 75.0,
+      "end": 76.95,
+      "paragraph": 13,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 148,
+          "end": 160
+        }
+      ],
+      "text": "INTRODUCTION"
+    },
+    {
+      "start": 76.95,
+      "end": 84.15,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 161,
+          "end": 259
+        }
+      ],
+      "text": "Petitioner, an Army veteran, was convicted of a felony and sentenced to 40 years of imprisonment."
+    },
+    {
+      "start": 84.15,
+      "end": 101.875,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 261,
+          "end": 488
+        }
+      ],
+      "text": "The Department of Veterans Affairs (VA) then reduced his disability benefits pursuant to 38 U.S.C. 5313, which requires benefit cuts for certain veterans who are incarcerated and thus being cared for at taxpayers’ expense."
+    },
+    {
+      "start": 101.875,
+      "end": 113.2,
+      "paragraph": 14,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 489,
+          "end": 635
+        }
+      ],
+      "text": "Petitioner filed this suit in federal district court to challenge the reduction of his benefits, arguing that Section 5313 is unconstitutional."
+    },
+    {
+      "start": 113.2,
+      "end": 125.1,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 636,
+          "end": 812
+        }
+      ],
+      "text": "It is common ground that, i n the typical case, a veteran cannot sue in federal district court to challenge a denial of his VA-benefits claim or a reduction of his benefits."
+    },
+    {
+      "start": 125.1,
+      "end": 136.4,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 814,
+          "end": 985
+        }
+      ],
+      "text": "Rather, t he veteran must invoke the comprehensive and exclusive scheme of administrative and judicial review established by the Veterans’ Judicial Review Act (VJRA), Pub."
+    },
+    {
+      "start": 136.4,
+      "end": 139.475,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 986,
+          "end": 1007
+        }
+      ],
+      "text": "L. No. 100-687, Div."
+    },
+    {
+      "start": 139.475,
+      "end": 142.15,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 1008,
+          "end": 1033
+        }
+      ],
+      "text": "A, (1988)."
+    },
+    {
+      "start": 142.15,
+      "end": 162.45,
+      "paragraph": 15,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 1035,
+          "end": 1332
+        }
+      ],
+      "text": "Under the VJRA, a veteran can obtain review of an adverse benefits decision before the Board of Veterans’ Appeals, a body within the VA; then the United States Court of Appeals for Veterans Claims; then the United States Court of Appeals for the Federal Circuit; and then potentially this Court."
+    },
+    {
+      "start": 162.45,
+      "end": 177.75,
+      "paragraph": 16,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 1333,
+          "end": 1558
+        }
+      ],
+      "text": "Petitioner has acknowledged that the “vast majority” of veterans’ challenges to VA benefits decisions —including as-applied constitutional challenges to federal statutory provisions—are channeled into that review scheme."
+    },
+    {
+      "start": 177.75,
+      "end": 185.9,
+      "paragraph": 16,
+      "ranges": [
+        {
+          "page": 11,
+          "start": 1595,
+          "end": 1699
+        }
+      ],
+      "text": "He contends, however, that his current facial challenge to Section 5313 may proceed in district court."
+    },
+    {
+      "start": 185.9,
+      "end": 189.675,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 3,
+          "end": 52
+        }
+      ],
+      "text": "Petitioner’s jurisdictional theory is incorrect."
+    },
+    {
+      "start": 189.675,
+      "end": 211.35,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 54,
+          "end": 353
+        }
+      ],
+      "text": "Facial and as -applied c onstitutional challenge s alike are covered by the VJRA, which broadly displaces district courts’ jurisdiction over all “question s of law * * * necessary to a decision by the [VA] Secretary under a law that affects the provision of benefits by the Secretary to veterans.”"
+    },
+    {
+      "start": 211.35,
+      "end": 221.675,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 374,
+          "end": 526
+        }
+      ],
+      "text": "The statutory provisions that authorize judicial review of VA benefits decisions confirm that the VJRA framework encompasses claims like petitioner’s."
+    },
+    {
+      "start": 221.675,
+      "end": 237.75,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 528,
+          "end": 699
+        }
+      ],
+      "text": "E.g., 38 U.S.C. 7292(c) (granting the Federal Circuit “ exclusive jurisdiction to review and decide any challenge to the validity of any statute ” brought under the VJRA)."
+    },
+    {
+      "start": 237.75,
+      "end": 254.3,
+      "paragraph": 17,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 701,
+          "end": 935
+        }
+      ],
+      "text": "In construing other jurisdiction -preclusion provisions, t his Court has previously rejected proposed distinctions among different types of constitutional claims, describing such distinctions as “hazy,” “ incoherent,” and “amorphous.”"
+    },
+    {
+      "start": 254.3,
+      "end": 268.525,
+      "paragraph": 18,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 999,
+          "end": 1225
+        }
+      ],
+      "text": "Petitioner invokes Johnson versus Robison,, in which this Court held that district courts could adjudicate constitutional challenge s to VA benefits statutes under the statutory scheme in effect at that time."
+    },
+    {
+      "start": 268.525,
+      "end": 279.525,
+      "paragraph": 18,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1227,
+          "end": 1386
+        }
+      ],
+      "text": "But when Robison was decid ed, filing suit in district court was the only means by which veterans could obtain judicial review of those constitutional claims."
+    },
+    {
+      "start": 279.525,
+      "end": 295.325,
+      "paragraph": 18,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1389,
+          "end": 1595
+        }
+      ],
+      "text": "Because the VJRA now authorizes the Veterans Court and the Federal Circuit to resolve constitutional challenges to VA -benefits statutes, the potential gap that concerned the Robison Court no longer exists."
+    },
+    {
+      "start": 295.325,
+      "end": 304.375,
+      "paragraph": 19,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1596,
+          "end": 1738
+        }
+      ],
+      "text": "Although petitioner contends that the Board of Veterans’ Appeals cannot adjudicate constitutional challenges to statutes, that is incorrect."
+    },
+    {
+      "start": 304.375,
+      "end": 318.55,
+      "paragraph": 19,
+      "ranges": [
+        {
+          "page": 12,
+          "start": 1740,
+          "end": 1872
+        },
+        {
+          "page": 13,
+          "start": 3,
+          "end": 81
+        }
+      ],
+      "text": "Current Section 511(a) requires the Secretary to resolve all legal issues that bear on the proper disposition of a veteran ’s bene-fits claim, subject to review by the Veterans Court and the Federal Circuit."
+    },
+    {
+      "start": 318.55,
+      "end": 326.7,
+      "paragraph": 19,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 83,
+          "end": 175
+        }
+      ],
+      "text": "Indeed, the Board has previously consider ed and rejected challenges to Section 5313 itself."
+    },
+    {
+      "start": 326.7,
+      "end": 328.525,
+      "paragraph": 20,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 176,
+          "end": 185
+        }
+      ],
+      "text": "STATEMENT"
+    },
+    {
+      "start": 328.525,
+      "end": 330.85,
+      "paragraph": 21,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 189,
+          "end": 205
+        }
+      ],
+      "text": "Legal Background"
+    },
+    {
+      "start": 330.85,
+      "end": 342.575,
+      "paragraph": 22,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 206,
+          "end": 383
+        }
+      ],
+      "text": "1. “The law entitles veterans who have served on active duty in the United States military to receive benefits for disabilities caused or aggravated by their military service.”"
+    },
+    {
+      "start": 342.575,
+      "end": 360.55,
+      "paragraph": 22,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 453,
+          "end": 713
+        }
+      ],
+      "text": "The Department of Veterans Affairs, formerly the Veterans’ Administration (both of which we refer to as the VA), determines when veterans or their families are entitled to benefits for disability or death incurred in connection with eligible military service."
+    },
+    {
+      "start": 360.55,
+      "end": 367.625,
+      "paragraph": 22,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 715,
+          "end": 751
+        }
+      ],
+      "text": "38 U.S.C. 301(b), 1110, 1131, 1310."
+    },
+    {
+      "start": 367.625,
+      "end": 372.8,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 752,
+          "end": 839
+        }
+      ],
+      "text": "The government has provided veterans’ benefits since the earliest days of the Republic."
+    },
+    {
+      "start": 372.8,
+      "end": 385.325,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 841,
+          "end": 1049
+        }
+      ],
+      "text": "In 1789, Congress passed a law to assume responsibility for “the military pensions which have been granted and paid by the states * * * to the invalids who were wounded and disabled during the late war.”"
+    },
+    {
+      "start": 385.325,
+      "end": 393.125,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1051,
+          "end": 1098
+        }
+      ],
+      "text": "Act of Sept. 29, 1789, ch. 24, § 1, 1 Stat. 95."
+    },
+    {
+      "start": 393.125,
+      "end": 405.75,
+      "paragraph": 23,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1100,
+          "end": 1223
+        }
+      ],
+      "text": "One of this Court’s earliest landmark cases, Hayburn’s Case, 2 Dall. 409 (1792), arose from a 1792 veterans’ pension law."
+    },
+    {
+      "start": 405.75,
+      "end": 429.25,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1278,
+          "end": 1591
+        }
+      ],
+      "text": "For most of the Nation’s history, veterans’ benefits decisions were not subject to judicial review. for example, Decatur versus Paulding, 14 Pet. 497, 517 (1840) (affirming the denial of mandamus relief to a Navy officer’s widow who claimed survivor’s benefits)."
+    },
+    {
+      "start": 429.25,
+      "end": 451.675,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 13,
+          "start": 1593,
+          "end": 1735
+        },
+        {
+          "page": 14,
+          "start": 3,
+          "end": 219
+        }
+      ],
+      "text": "A 1933 statute made the unavailability of judicial review explicit, providing that “[a]ll decisions rendered by the Administrator of Veter-ans’ Affairs * * * shall be final and conclusive on all questions of law and fact, and no other official or court of the United States shall have jurisdiction to review by mandamus or otherwise any such decision.”"
+    },
+    {
+      "start": 451.675,
+      "end": 459.55,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 221,
+          "end": 323
+        }
+      ],
+      "text": "Act of Mar. 20, 1933, ch. 3, § 5, 48 Stat. 9;."
+    },
+    {
+      "start": 459.55,
+      "end": 485.825,
+      "paragraph": 24,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 325,
+          "end": 710
+        }
+      ],
+      "text": "Congress would later expand that judicial -review bar in response to court decisions finding various exceptions to the bar. for example, Daylo versus Administrator of Veterans’ Affs.; see also H.R. Rep. No. 11 66, 91st Cong., 2d Sess. 10 (1970) ( explaining that “the exemption from judicial review ” was “intended * * * to be all inclusive”)."
+    },
+    {
+      "start": 485.825,
+      "end": 493.75,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 711,
+          "end": 866
+        }
+      ],
+      "text": "2., this Court recognized another exception to the general bar on judicial review of VA benefits decisions."
+    },
+    {
+      "start": 493.75,
+      "end": 507.45,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 868,
+          "end": 1070
+        }
+      ],
+      "text": "In that case, the VA denied a conscientious objector’s application for education benefits on the ground that federal statutory provisions rendered conscientious objectors ineligible for such benefits."
+    },
+    {
+      "start": 507.45,
+      "end": 515.95,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 1089,
+          "end": 1218
+        }
+      ],
+      "text": "The applicant sued the VA in federal district court, alleging that the relevant statutes violated the First and Fifth Amendments."
+    },
+    {
+      "start": 515.95,
+      "end": 544.175,
+      "paragraph": 25,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 1233,
+          "end": 1629
+        }
+      ],
+      "text": "The VA invoked the judicial-review bar, which then was codified at 38 U.S.C. 211(a) (1970) and provided that “the decisions” of the VA Administrator “on any question o f law or fact under any law * * * providing benefits for veterans * * * shall be final and conclusive and no other official or any court of the United States shall have power or jurisdiction to review any such decision.”"
+    },
+    {
+      "start": 544.175,
+      "end": 554.425,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 1666,
+          "end": 1804
+        }
+      ],
+      "text": "This Court held that Section 211(a) did not “bar[] federal courts from deciding the constitutionality of veterans’ benefits legislation.”"
+    },
+    {
+      "start": 554.425,
+      "end": 569.875,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 14,
+          "start": 1829,
+          "end": 1889
+        },
+        {
+          "page": 15,
+          "start": 3,
+          "end": 131
+        }
+      ],
+      "text": "66. The Court stated that a contrary reading of the statute, as precluding all judicial review of such claims, would “raise serious questions concerning the constitutionality of § 211(a).”"
+    },
+    {
+      "start": 569.875,
+      "end": 601.125,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 140,
+          "end": 658
+        }
+      ],
+      "text": "The Court emphasized that the statutory text barred judicial review of VA decisions “on any question of law or fact under any law administered by ” the VA, whereas “[t]he questions of law presented in these proceedings arise under the Constitution, not under the statute whose validity is challenged.” (emphasis added; citations omitted); see ibid. (noting that the “constitutional challenge is not to any such decision of the Administrator, but rather to a decision of Congress ”) (emphasis omitted)."
+    },
+    {
+      "start": 601.125,
+      "end": 615.7,
+      "paragraph": 26,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 661,
+          "end": 883
+        }
+      ],
+      "text": "The Court also observed that “adjudication of the constitutionality of congressional enactments has generally been thought beyond the jurisdiction of administrative agencies.” ( citation and brackets omitted)."
+    },
+    {
+      "start": 615.7,
+      "end": 663.525,
+      "paragraph": 27,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 884,
+          "end": 1619
+        }
+      ],
+      "text": "The Robison Court held that reading Section 211(a) not to preclude constitutional challenges to legislation was “ not only ‘fairly possible’ but [was] the most reasonable construction, for neither the text nor the scant legislative history of § 211(a) provides the ‘clear and convincing’ evidence of congressional intent required by this Court before a statute will be construed to restrict access to judicial review. ” (citing Abbott Labs. versus Gardner, )., the Court extended Robison’s reasoning to allow district -court review of a claim that a VA benefits regulation was invalid under the Rehabilitation Act of 1973, 29 U.S.C. 701 et seq."
+    },
+    {
+      "start": 663.525,
+      "end": 666.725,
+      "paragraph": 28,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 1658,
+          "end": 1692
+        }
+      ],
+      "text": "The Veterans ’ Judicial Review Act"
+    },
+    {
+      "start": 666.725,
+      "end": 680.9,
+      "paragraph": 29,
+      "ranges": [
+        {
+          "page": 15,
+          "start": 1693,
+          "end": 1850
+        },
+        {
+          "page": 16,
+          "start": 3,
+          "end": 57
+        }
+      ],
+      "text": "In 1988 Congress enacted the Veterans’ Judicial Review Act,, which established a comprehensive, integrated, and exclusive scheme of adminis-trative and judicial review of VA benefits decisions."
+    },
+    {
+      "start": 680.9,
+      "end": 690.25,
+      "paragraph": 29,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 59,
+          "end": 137
+        }
+      ],
+      "text": "The VJRA amended Section 211(a), which today is codified at 38 U.S.C. 511(a)."
+    },
+    {
+      "start": 690.25,
+      "end": 692.675,
+      "paragraph": 29,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 156,
+          "end": 182
+        }
+      ],
+      "text": "That provision now states:"
+    },
+    {
+      "start": 692.675,
+      "end": 704.8,
+      "paragraph": 30,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 183,
+          "end": 343
+        }
+      ],
+      "text": "The [VA] Secretary shall decide all questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits by the"
+    },
+    {
+      "start": 704.8,
+      "end": 709.9,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 344,
+          "end": 409
+        }
+      ],
+      "text": "Secretary to veterans or the dependents or survivors of veterans."
+    },
+    {
+      "start": 709.9,
+      "end": 726.35,
+      "paragraph": 31,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 411,
+          "end": 646
+        }
+      ],
+      "text": "Subject to subsection (b), the decision of the Secretary as to any such question shall be final and conclusive and may not be reviewed by any other official or by any court, whether by an action in the nature of mandamus or otherwise."
+    },
+    {
+      "start": 726.35,
+      "end": 734.625,
+      "paragraph": 32,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 666,
+          "end": 767
+        }
+      ],
+      "text": "The Secretary renders his initial decision granting or denying benefits through a VA regional office."
+    },
+    {
+      "start": 734.625,
+      "end": 764.175,
+      "paragraph": 32,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 798,
+          "end": 1182
+        }
+      ],
+      "text": "If the regional office denies a claim, the veteran may appeal its decision to the Board of Veterans’ Appeals (Board), an administrative body “within the VA that makes the agency’s final decision in cases appealed to it,”, and “is under the administrative control and supervision of a chairman directly responsible to the Secretary,” 38 U.S.C. 7101(a); see 38 U.S.C. 7104(a)."
+    },
+    {
+      "start": 764.175,
+      "end": 779.15,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 1183,
+          "end": 1357
+        }
+      ],
+      "text": "Section 511(b) provides that Section 511(a) ’s review bar does not apply to, among other matters not directly relevant here, “matters covered by chapter 72 of [Title 38].”"
+    },
+    {
+      "start": 779.15,
+      "end": 792.425,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 1382,
+          "end": 1574
+        }
+      ],
+      "text": "Enacted as part of the VJRA, Chapter 72 established the United States Court of Veterans Appeals, which is now called the United States Court of Appeals for Veterans Claims (Veterans Court)."
+    },
+    {
+      "start": 792.425,
+      "end": 804.475,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 16,
+          "start": 1592,
+          "end": 1686
+        },
+        {
+          "page": 17,
+          "start": 3,
+          "end": 82
+        }
+      ],
+      "text": "The Veterans Court is a non-Article III court that is independent of the VA and is vested with “exclusive jurisdiction to review decisions of the Board of Veterans’ Appeals.”"
+    },
+    {
+      "start": 804.475,
+      "end": 810.275,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 84,
+          "end": 105
+        }
+      ],
+      "text": "38 U.S.C. 7251, 7252."
+    },
+    {
+      "start": 810.275,
+      "end": 828.725,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 108,
+          "end": 390
+        }
+      ],
+      "text": "In reviewing Board decisions, the Veterans Court must, among other things, “decide all relevant questions of law, interpret constitutional, statutory, and regulatory provisions,” and “hold unlawful and set aside decisions” as “contrary to constitutional right” and on other grounds."
+    },
+    {
+      "start": 828.725,
+      "end": 835.525,
+      "paragraph": 33,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 391,
+          "end": 423
+        }
+      ],
+      "text": "38 U.S.C. 7261(a)(1) and (3)(B)."
+    },
+    {
+      "start": 835.525,
+      "end": 845.6,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 424,
+          "end": 567
+        }
+      ],
+      "text": "Under Chapter 72, further review is available by appeal from the Veterans Court to the United States Court of Appeals for the Federal Circuit."
+    },
+    {
+      "start": 845.6,
+      "end": 859.65,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 586,
+          "end": 809
+        }
+      ],
+      "text": "“[A]ny party to the case may obtain a review of the [Veterans Court’s] decision with respect to,” among other matters, “the validity * * * of any statute * * * that was relied on by the Court in making the decision.”"
+    },
+    {
+      "start": 859.65,
+      "end": 881.775,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 832,
+          "end": 1133
+        }
+      ],
+      "text": "The Federal Circuit has “exclusive jurisdiction to review and decide any challenge to the validity of any statute or regulation or any interpretation thereof brought under [Section 7292], and to interpret constitutional and statutory provisions, to the extent presented and necessary to a decision.”"
+    },
+    {
+      "start": 881.775,
+      "end": 896.325,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1155,
+          "end": 1394
+        }
+      ],
+      "text": "Like the Veterans Court, the Federal Circuit “decide[s] all relevant questions of law, including interpreting constitutional and statutory provisions,” and can set aside decisions as “contrary to constitutional right” and on other grounds."
+    },
+    {
+      "start": 896.325,
+      "end": 911.725,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1420,
+          "end": 1669
+        }
+      ],
+      "text": "“Except to the extent that an appeal * * * presents a constitutional issue,” the Federal Circuit “may not review (A) a challenge to a factual determination, or (B) a challenge to a law or regulation as applied to the facts of a particular case."
+    },
+    {
+      "start": 911.725,
+      "end": 917.05,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1670,
+          "end": 1694
+        }
+      ],
+      "text": "” 38 U.S.C. 7292(d)(2)."
+    },
+    {
+      "start": 917.05,
+      "end": 921.875,
+      "paragraph": 34,
+      "ranges": [
+        {
+          "page": 17,
+          "start": 1697,
+          "end": 1765
+        }
+      ],
+      "text": "Further review may be available in this Court by writ of certiorari."
+    },
+    {
+      "start": 921.875,
+      "end": 924.65,
+      "paragraph": 35,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 6,
+          "end": 29
+        }
+      ],
+      "text": "The Present Controversy"
+    },
+    {
+      "start": 924.65,
+      "end": 934.325,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 30,
+          "end": 167
+        }
+      ],
+      "text": "1. Petitioner is an Army veteran who, in 2013, was convicted of a felony and sentenced to 40 years of imprisonment., 24a."
+    },
+    {
+      "start": 934.325,
+      "end": 948.425,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 169,
+          "end": 344
+        }
+      ],
+      "text": "“During his incarceration,” petitioner applied to the VA “for disability benefits based on service -related post -traumatic stress disorder.” a; see 38 U.S.C. 1131."
+    },
+    {
+      "start": 948.425,
+      "end": 959.2,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 346,
+          "end": 509
+        }
+      ],
+      "text": "The VA “ initially approved [petitioner’s] application at a 70 percent [disability] rate and later increased it to 80 percent following an administrative appeal.”"
+    },
+    {
+      "start": 959.2,
+      "end": 991.825,
+      "paragraph": 36,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 526,
+          "end": 902
+        }
+      ],
+      "text": "But the VA later lowered petitioner’s benefit payments “ under section 5313 of the Veterans’ Benefits Act, which limits disability benefits to veterans incarcerated for more than 60 days due to a felony conviction. ”; see 38 U.S.C. 5313; see also 38 U.S.C. 5307, 5313(b) (authorizing benefits withheld from incarcerated veterans to be apportioned to their dependents)."
+    },
+    {
+      "start": 991.825,
+      "end": 1007.675,
+      "paragraph": 37,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 903,
+          "end": 1211
+        }
+      ],
+      "text": "Section 5313 reflects Congress’s concern with “providing government benefits to individuals who [a]re already being provided for by taxpayer funding of penal institutions.”, 1348 (Fed. Cir. 2015), cert. denied."
+    },
+    {
+      "start": 1007.675,
+      "end": 1020.475,
+      "paragraph": 37,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 1213,
+          "end": 1461
+        }
+      ],
+      "text": "The statute has been “uniformly and consistently upheld * * * against various constitutional challenges,”, including by the Board, the Veterans Court, and the Federal Circuit. for example, Hall versus West, 16 Vet."
+    },
+    {
+      "start": 1020.475,
+      "end": 1032.775,
+      "paragraph": 37,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 1472,
+          "end": 1781
+        }
+      ],
+      "text": "(Tbl.),, aff ’d, (Tbl.); Wanless versus McDonough, No. 23-326; Estrada versus Shinseki, No. 11-3439; Bd."
+    },
+    {
+      "start": 1032.775,
+      "end": 1033.6,
+      "paragraph": 37,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 1782,
+          "end": 1786
+        }
+      ],
+      "text": "Vet."
+    },
+    {
+      "start": 1033.6,
+      "end": 1042.475,
+      "paragraph": 37,
+      "ranges": [
+        {
+          "page": 18,
+          "start": 1806,
+          "end": 1841
+        }
+      ],
+      "text": "WL 752915, at *11 (Jan. 24, 2011)."
+    },
+    {
+      "start": 1042.475,
+      "end": 1065.475,
+      "paragraph": 38,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 4,
+          "end": 329
+        }
+      ],
+      "text": "Rather than seek review of his benefits reduction through the VJRA scheme, petitioner filed a pro se complaint in the United States District Court for the Middle District of Florida, naming Congress as the sole defendant and alleging that Section 5313 is unconstitutional on bill-of-attainder and equal-protection grounds."
+    },
+    {
+      "start": 1065.475,
+      "end": 1084.075,
+      "paragraph": 38,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 346,
+          "end": 656
+        }
+      ],
+      "text": "A magistrate judge, while stating that the district court “may have jurisdiction over [petitioner’s] claim for veterans benefits to the extent he alleges only facial constitutional challenges to 38 U.S.C. § 5313,” recommended that the complaint be dismissed on the merits. a; a-30a."
+    },
+    {
+      "start": 1084.075,
+      "end": 1088.525,
+      "paragraph": 38,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 658,
+          "end": 722
+        }
+      ],
+      "text": "The district court adopted that recommendation. a-22a."
+    },
+    {
+      "start": 1088.525,
+      "end": 1094.9,
+      "paragraph": 38,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 724,
+          "end": 828
+        }
+      ],
+      "text": "Petitioner then appealed to the Eleventh Circuit, which appointed counsel to represent him. a."
+    },
+    {
+      "start": 1094.9,
+      "end": 1104.275,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 829,
+          "end": 967
+        }
+      ],
+      "text": "2. The court of appeals vacated the district court’s judgment and remanded with instructions to dismiss the suit for lack of jurisdiction."
+    },
+    {
+      "start": 1104.275,
+      "end": 1116.375,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 988,
+          "end": 1166
+        }
+      ],
+      "text": "The court first held that Congress was “not a proper defendant” because “Congress has not waived sovereign immunity for constitutional challenges to section 5313.” a."
+    },
+    {
+      "start": 1116.375,
+      "end": 1127.9,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 1168,
+          "end": 1366
+        }
+      ],
+      "text": "Although petitioner had asked the court “to construe his complaint as naming a proper defendant or to grant him leave to amend on appeal to substitute a proper party,” the court declined to do so."
+    },
+    {
+      "start": 1127.9,
+      "end": 1146.1,
+      "paragraph": 39,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 1375,
+          "end": 1679
+        }
+      ],
+      "text": "The court of appeals concluded that “ any amendment would be futile because Congress has vested exclusive jurisdiction to review challenges to the constitutionality of veterans’ benefits laws in the Court of Appeals for Veterans Claims and in the United States Court of Appeals for the Federal Circuit.”"
+    },
+    {
+      "start": 1146.1,
+      "end": 1174.925,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 19,
+          "start": 1687,
+          "end": 1847
+        },
+        {
+          "page": 20,
+          "start": 4,
+          "end": 318
+        }
+      ],
+      "text": "The court of appeals stated that, because the VJRA “does not eliminate judicial review” but “instead channels review” to the Veterans Court and the Federal Cir-cuit, the availability of district-court review turned on “ ‘whether Congress’ intent to preclude district court jurisdiction is fairly discernible in the statutory scheme. ’ ” (quoting Elgin versus Department of the Treasury, -10 (2012)) (brackets and internal quotation marks omitted)."
+    },
+    {
+      "start": 1174.925,
+      "end": 1186.4,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 321,
+          "end": 498
+        }
+      ],
+      "text": "The court found that “Congress clearly barred district courts from exercising jurisdiction over constitutional claims related to veterans’ benefits decisions.” a-10a."
+    },
+    {
+      "start": 1186.4,
+      "end": 1212.425,
+      "paragraph": 40,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 500,
+          "end": 843
+        }
+      ],
+      "text": "The court emphasized the VJRA provision s “vesting in the Federal Circuit ‘exclusive jurisdiction ’ to interpret constitutional provisions ‘necessary to a decision ’ and empowering that federal court to set aside any regulation or interpretation found ‘contrary to constitutional right.’ ” a (quoting 38 U.S.C. 7292(c) and (d)(1))."
+    },
+    {
+      "start": 1212.425,
+      "end": 1226.575,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 844,
+          "end": 1047
+        }
+      ],
+      "text": "The court of appeals noted petitioner’s concession that the VJRA “strips district courts of jurisdiction over as-applied constitutional challenges to statutes affecting individual benefits decisions.”"
+    },
+    {
+      "start": 1226.575,
+      "end": 1234.7,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 1066,
+          "end": 1186
+        }
+      ],
+      "text": "And the cour t found “no textual support in the Act distinguishing between facial and as-applied claims.” a."
+    },
+    {
+      "start": 1234.7,
+      "end": 1258.675,
+      "paragraph": 41,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 1188,
+          "end": 1530
+        }
+      ],
+      "text": "The court also found inapposite this Court’s construction of former 38 U.S.C. 211(a) (1970) in Robison, supra, because that decision involved “materially different” statutory language and the potential preclusion of all judicial review rather than the channeling of judicial review to a specified forum. a."
+    },
+    {
+      "start": 1258.675,
+      "end": 1261.25,
+      "paragraph": 42,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 1531,
+          "end": 1550
+        }
+      ],
+      "text": "SUMMARY OF ARGUMENT"
+    },
+    {
+      "start": 1261.25,
+      "end": 1273.525,
+      "paragraph": 43,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 1551,
+          "end": 1704
+        }
+      ],
+      "text": "The district court lacked jurisdiction over petitioner’s constitutional challenge to the reduction of his veteran’s benefits pursuant to 38 U.S.C. 5313."
+    },
+    {
+      "start": 1273.525,
+      "end": 1296.0,
+      "paragraph": 44,
+      "ranges": [
+        {
+          "page": 20,
+          "start": 1705,
+          "end": 1818
+        },
+        {
+          "page": 21,
+          "start": 4,
+          "end": 201
+        }
+      ],
+      "text": "A. Although the federal-question statute, 28 U.S.C. 1331, grants federal district courts “ original jurisdiction of all civil actions arising under the Constitution, laws, or treaties of the United States,” Congress is free to displace that jurisdiction and channel particular federal claims to other forums."
+    },
+    {
+      "start": 1296.0,
+      "end": 1301.15,
+      "paragraph": 44,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 203,
+          "end": 270
+        }
+      ],
+      "text": "Congress has frequently done so, either explicitly or implicitly."
+    },
+    {
+      "start": 1301.15,
+      "end": 1314.25,
+      "paragraph": 44,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 272,
+          "end": 482
+        }
+      ],
+      "text": "To determine whether a statute implicitly precludes district-court jurisdiction, this Court applies the three-factor analytical framework described in Thunder Basin Coal Co. versus Reich."
+    },
+    {
+      "start": 1314.25,
+      "end": 1323.9,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 483,
+          "end": 617
+        }
+      ],
+      "text": "B. Here, the Veterans’ Judicial Review Act explicitly bars district courts from exercising jurisdiction over claims like petitioner’s."
+    },
+    {
+      "start": 1323.9,
+      "end": 1336.225,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 619,
+          "end": 775
+        }
+      ],
+      "text": "The VJRA directs the VA Secretary to resolve “all questions of law * * * necessary to a decision ” by the VA under a law affecting veterans’ benefits."
+    },
+    {
+      "start": 1336.225,
+      "end": 1351.625,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 797,
+          "end": 1041
+        }
+      ],
+      "text": "That language encompasses a constitutional challenge to a statute, like Section 5313, that requires a reduction of benefits and therefore bears on the agency’s ultimate determination as to the amount of benefits petitioner should receive."
+    },
+    {
+      "start": 1351.625,
+      "end": 1368.725,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 1043,
+          "end": 1288
+        }
+      ],
+      "text": "Section 511(a)’s second sentence in turn directs that “the decision of the Secretary as to any such question * * * may not be reviewed * * * by any court” except (as relevant here) through the VJRA’s specialized judicial-review mechanisms."
+    },
+    {
+      "start": 1368.725,
+      "end": 1379.975,
+      "paragraph": 45,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 1299,
+          "end": 1464
+        }
+      ],
+      "text": "The phrase “any such question ” makes clear that district courts are precluded from reviewing the same set of legal questions that the agency is directed to resolve."
+    },
+    {
+      "start": 1379.975,
+      "end": 1393.325,
+      "paragraph": 46,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 1465,
+          "end": 1670
+        }
+      ],
+      "text": "The VJRA provisions that govern review of VA decisions by the Veterans Court and the Federal Circuit reinforce the conclusion that the VJRA review framework covers constitutional challenges to statutes."
+    },
+    {
+      "start": 1393.325,
+      "end": 1405.2,
+      "paragraph": 46,
+      "ranges": [
+        {
+          "page": 21,
+          "start": 1672,
+          "end": 1849
+        },
+        {
+          "page": 22,
+          "start": 4,
+          "end": 13
+        }
+      ],
+      "text": "For example, the Federal Circuit is specifically authorized “to review and decide any challenge to the validity of any statute * * * to the extent presented and necessary to a decision."
+    },
+    {
+      "start": 1405.2,
+      "end": 1410.05,
+      "paragraph": 46,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 14,
+          "end": 35
+        }
+      ],
+      "text": "” 38 U.S.C. 7292(c)."
+    },
+    {
+      "start": 1410.05,
+      "end": 1419.65,
+      "paragraph": 46,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 37,
+          "end": 171
+        }
+      ],
+      "text": "Petitioner previously recognized that as-applied constitutional challenges to VA statutes are channeled into the VJRA review scheme."
+    },
+    {
+      "start": 1419.65,
+      "end": 1429.65,
+      "paragraph": 46,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 172,
+          "end": 315
+        }
+      ],
+      "text": "Nothing in the statutory text or structure, or in this Court’s jurisdiction -preclusion cases, supports a different rule for facial challenges."
+    },
+    {
+      "start": 1429.65,
+      "end": 1433.15,
+      "paragraph": 47,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 316,
+          "end": 360
+        }
+      ],
+      "text": "C. Petitioner’s counterarguments lack merit."
+    },
+    {
+      "start": 1433.15,
+      "end": 1452.225,
+      "paragraph": 47,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 363,
+          "end": 631
+        }
+      ],
+      "text": "Petitioner relies principally on Johnson versus Robison,, in which this Court held that a previous preclusion statute for VA decisions, 38 U.S.C. 211(a) (1970), did not displace district courts’ jurisdiction over constitutional challenges to statutes."
+    },
+    {
+      "start": 1452.225,
+      "end": 1458.525,
+      "paragraph": 47,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 634,
+          "end": 724
+        }
+      ],
+      "text": "“But Robison involved a materially different statutory scheme that has since been amended."
+    },
+    {
+      "start": 1458.525,
+      "end": 1469.35,
+      "paragraph": 48,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 743,
+          "end": 876
+        }
+      ],
+      "text": "Former Section 211(a) precluded district -court review of legal or factual questions that arose under laws administered by the VA."
+    },
+    {
+      "start": 1469.35,
+      "end": 1482.825,
+      "paragraph": 48,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 878,
+          "end": 1092
+        }
+      ],
+      "text": "The Robison Court held that the plaintiff ’s First and Fifth Amendment claims were not subject to that preclusion rule because those claims arose under the Constitution, not under the challenged VA-benefits law."
+    },
+    {
+      "start": 1482.825,
+      "end": 1497.925,
+      "paragraph": 48,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 1095,
+          "end": 1315
+        }
+      ],
+      "text": "Under current Section 511(a), by contrast, preclusion turns on whether a particular legal or factual question is “necessary to a decision by the Secretary under a law that affects the provision of ” veterans’ benefits."
+    },
+    {
+      "start": 1497.925,
+      "end": 1512.725,
+      "paragraph": 48,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 1354,
+          "end": 1556
+        }
+      ],
+      "text": "Here, the VA’s ultimate determination as to the amount of benefits petitioner should receive is such a “decision,” and the question whether Section 5313 is constitutional is necessary to that decision."
+    },
+    {
+      "start": 1512.725,
+      "end": 1531.6,
+      "paragraph": 48,
+      "ranges": [
+        {
+          "page": 22,
+          "start": 1559,
+          "end": 1852
+        }
+      ],
+      "text": "In addition, because Robison was decided before VA benefits decisions were made reviewable by the Veterans Court and the Federal Circuit, reading former Section 211(a) to preclude district -court jurisdiction would have wholly barred judicial review of the veteran’s constitutional challenge."
+    },
+    {
+      "start": 1531.6,
+      "end": 1543.9,
+      "paragraph": 48,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 4,
+          "end": 178
+        }
+      ],
+      "text": "Under the current statutory scheme, by contrast, the effect of precluding district-court review is to channel review to other courts, not to deny judicial review altogether."
+    },
+    {
+      "start": 1543.9,
+      "end": 1555.925,
+      "paragraph": 49,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 179,
+          "end": 364
+        }
+      ],
+      "text": "Petitioner is also wrong in invoking the Board’s purported lack of authority to consider constitutional challenges to statutes as a justification for allowing district -court review."
+    },
+    {
+      "start": 1555.925,
+      "end": 1570.85,
+      "paragraph": 49,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 366,
+          "end": 575
+        }
+      ],
+      "text": "The premise that the Board is disabled from considering such challenges is incorrect, and it is undisputed that such issues can be decided by the VA Secretary and at higher levels of the VJRA review scheme."
+    },
+    {
+      "start": 1570.85,
+      "end": 1581.4,
+      "paragraph": 49,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 577,
+          "end": 709
+        }
+      ],
+      "text": "And because (among other reasons) the VJRA is not ambiguous in any relevant respect, the pro -veteran canon is inapplicable here."
+    },
+    {
+      "start": 1581.4,
+      "end": 1591.975,
+      "paragraph": 50,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 710,
+          "end": 873
+        }
+      ],
+      "text": "D. To the extent that the Thunder Basin factors are relevant in this case, they point strongly in the same direction as the VJRA ’s text, structure, and history."
+    },
+    {
+      "start": 1591.975,
+      "end": 1599.3,
+      "paragraph": 50,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 875,
+          "end": 992
+        }
+      ],
+      "text": "The VJRA provides for “meaningful judicial review” of veterans’ claims in the Veterans Court and the Federal Circuit."
+    },
+    {
+      "start": 1599.3,
+      "end": 1600.725,
+      "paragraph": 50,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 994,
+          "end": 1031
+        }
+      ],
+      "text": "Thunder Basin."
+    },
+    {
+      "start": 1600.725,
+      "end": 1609.65,
+      "paragraph": 50,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1034,
+          "end": 1149
+        }
+      ],
+      "text": "Those courts have addressed and rejected the same constitutional challenges to Section 5313 that petitioner raises."
+    },
+    {
+      "start": 1609.65,
+      "end": 1626.075,
+      "paragraph": 50,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1150,
+          "end": 1377
+        }
+      ],
+      "text": "And because petitioner challenges the constitutionality of the very statute under which his benefits were reduced, his claim is neither “ ‘entirely collateral’ ” to the VJRA review scheme nor “outside the agency’s expertise.”"
+    },
+    {
+      "start": 1626.075,
+      "end": 1627.95,
+      "paragraph": 51,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1410,
+          "end": 1418
+        }
+      ],
+      "text": "ARGUMENT"
+    },
+    {
+      "start": 1627.95,
+      "end": 1639.6,
+      "paragraph": 52,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1419,
+          "end": 1577
+        }
+      ],
+      "text": "THE DISTRICT COURT LACKED JURISDICTION OVER PETITIONER’S CONSTITUTIONAL CHALLENGE TO THE STATUTORY PROVISION THAT MANDATES REDUCTION OF HIS VETERAN’S BENEFITS"
+    },
+    {
+      "start": 1639.6,
+      "end": 1650.6,
+      "paragraph": 53,
+      "ranges": [
+        {
+          "page": 23,
+          "start": 1578,
+          "end": 1688
+        },
+        {
+          "page": 24,
+          "start": 4,
+          "end": 44
+        }
+      ],
+      "text": "The court of appeals correctly held that the district court lacked jurisdiction over petitioner’s challenge to the constitutionality of 38 U.S.C. 5313."
+    },
+    {
+      "start": 1650.6,
+      "end": 1668.55,
+      "paragraph": 53,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 46,
+          "end": 287
+        }
+      ],
+      "text": "Section 511(a) of Title 38 explicitly di vests district courts of federalquestion jurisdiction over such claims, and other provisions of the Veterans’ Judicial Review Act channel those claims to the Veterans Court and the Federal Circuit."
+    },
+    {
+      "start": 1668.55,
+      "end": 1674.45,
+      "paragraph": 54,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 291,
+          "end": 368
+        }
+      ],
+      "text": "Congress Regularly Displaces District Courts’ Federal -Question Jurisdiction"
+    },
+    {
+      "start": 1674.45,
+      "end": 1691.05,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 369,
+          "end": 654
+        }
+      ],
+      "text": "The Constitution empowers Congress to establish inferior federal courts, “invest[] them with jurisdiction either limited, concurrent, or exclusive, and * * * withhold[] jurisdiction from them in the exact degrees and character which to Congress may seem proper for the public good.”"
+    },
+    {
+      "start": 1691.05,
+      "end": 1702.525,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 656,
+          "end": 726
+        }
+      ],
+      "text": "Cary versus Curtis, 3 How. 236, 245 (1845); see U.S. Const. Art. III, § 1."
+    },
+    {
+      "start": 1702.525,
+      "end": 1717.65,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 728,
+          "end": 921
+        }
+      ],
+      "text": "As a general matter, Section 1331 of Title 28 grants federal district courts “ original jurisdiction of all civil actions arising under the Constitution, laws, or treaties of the United States."
+    },
+    {
+      "start": 1717.65,
+      "end": 1721.525,
+      "paragraph": 55,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 922,
+          "end": 940
+        }
+      ],
+      "text": "” 28 U.S.C. 1331."
+    },
+    {
+      "start": 1721.525,
+      "end": 1732.0,
+      "paragraph": 56,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 941,
+          "end": 1112
+        }
+      ],
+      "text": "Cong ress frequently has chosen, however, to “substitute for that district court authority an alternative scheme of review ” for various claims arising under federal law."
+    },
+    {
+      "start": 1732.0,
+      "end": 1738.65,
+      "paragraph": 56,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 1167,
+          "end": 1273
+        }
+      ],
+      "text": "Congress “ may do so explicitly, providing in so many words that district court jurisdiction will yield.”"
+    },
+    {
+      "start": 1738.65,
+      "end": 1764.975,
+      "paragraph": 56,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 1281,
+          "end": 1741
+        }
+      ],
+      "text": "Or it may “do so implicitly,” without expressly foreclosing resort to Section 1331, “by specifying a different method to resolve claims about agency action.” cf. RadLAX Gateway Hotel, LLC versus Amalgamated Bank, (“ It is a commonplace of statutory construction that the specific governs the general. ”) ( brackets and citation omitted)."
+    },
+    {
+      "start": 1764.975,
+      "end": 1787.075,
+      "paragraph": 56,
+      "ranges": [
+        {
+          "page": 24,
+          "start": 1744,
+          "end": 1835
+        },
+        {
+          "page": 25,
+          "start": 4,
+          "end": 188
+        }
+      ],
+      "text": "This Court recently applied similar logic in holding that federal prisoners may not circum-vent the constraints on collateral review of criminal convictions, see 28 U.S.C. 2255, by seeking similar relief under the “compassionate release” statute, 18 U.S.C. 3582 (c)(1)(A)."
+    },
+    {
+      "start": 1787.075,
+      "end": 1796.525,
+      "paragraph": 57,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 243,
+          "end": 408
+        }
+      ],
+      "text": "“When dealing with an express preclusion clause,” this Court generally “determine [s] the scope of preclusion simply by interpreting the words Congress has chosen.”"
+    },
+    {
+      "start": 1796.525,
+      "end": 1806.85,
+      "paragraph": 57,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 470,
+          "end": 665
+        }
+      ],
+      "text": "(Alito, J., dissenting); for example, Shalala versus Illinois Council on Long Term Care, Inc.; see also Axon, (Gorsuch, J., concurring in the judgment)."
+    },
+    {
+      "start": 1806.85,
+      "end": 1817.525,
+      "paragraph": 57,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 667,
+          "end": 848
+        }
+      ],
+      "text": "Absent express preclusion, the question is “whether the particular claims brought were ‘of the type Congress intended to be reviewed within ’ ” the relevant special review scheme."
+    },
+    {
+      "start": 1817.525,
+      "end": 1826.025,
+      "paragraph": 57,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 893,
+          "end": 1025
+        }
+      ],
+      "text": "The Court asks “whether Congress ’ intent to preclude district court jurisdiction [i]s fairly discernible in the statutory scheme.”"
+    },
+    {
+      "start": 1826.025,
+      "end": 1830.975,
+      "paragraph": 57,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1026,
+          "end": 1099
+        }
+      ],
+      "text": "Elgin, (citation and internal quotation marks omitted)."
+    },
+    {
+      "start": 1830.975,
+      "end": 1842.675,
+      "paragraph": 58,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1100,
+          "end": 1310
+        }
+      ],
+      "text": "In Thunder Basin Coal Co. versus Reich,, this Court “ identified three considerations designed to aid in that [implicit -preclusion] inquiry, commonly known now as the Thunder Basin factors."
+    },
+    {
+      "start": 1842.675,
+      "end": 1843.55,
+      "paragraph": 58,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1311,
+          "end": 1335
+        }
+      ],
+      "text": "” Axon."
+    },
+    {
+      "start": 1843.55,
+      "end": 1850.875,
+      "paragraph": 58,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1337,
+          "end": 1462
+        }
+      ],
+      "text": "The Court asks: (1) “could precluding district court jurisdiction ‘foreclose all meaningful judicial review ’ of the claim?"
+    },
+    {
+      "start": 1850.875,
+      "end": 1859.525,
+      "paragraph": 58,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1463,
+          "end": 1604
+        }
+      ],
+      "text": "”; (2) “ is the claim ‘wholly collateral to the statute ’s review provisions ’?”; and (3) “ is the claim ‘outside the agency ’s expertise ’?”"
+    },
+    {
+      "start": 1859.525,
+      "end": 1864.05,
+      "paragraph": 58,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1605,
+          "end": 1679
+        }
+      ],
+      "text": "Ibid. (quoting Thunder Basin, ) (brackets omitted)."
+    },
+    {
+      "start": 1864.05,
+      "end": 1874.275,
+      "paragraph": 58,
+      "ranges": [
+        {
+          "page": 25,
+          "start": 1681,
+          "end": 1818
+        }
+      ],
+      "text": "“When the answer to all three questions is yes,” Congress is presumed not to have displaced Section 1331 —although “ the same conclusion"
+    },
+    {
+      "start": 1874.275,
+      "end": 1878.6,
+      "paragraph": 59,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 4,
+          "end": 62
+        }
+      ],
+      "text": "might follow if the factors point in different directions."
+    },
+    {
+      "start": 1878.6,
+      "end": 1883.55,
+      "paragraph": 60,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 71,
+          "end": 144
+        }
+      ],
+      "text": "This case can be decided without considering the Thunder Basin factors."
+    },
+    {
+      "start": 1883.55,
+      "end": 1889.7,
+      "paragraph": 60,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 146,
+          "end": 248
+        }
+      ],
+      "text": "The VJRA explicitly channels claims like petitioner’s to the Veterans Court and the Federal Circuit."
+    },
+    {
+      "start": 1889.7,
+      "end": 1903.05,
+      "paragraph": 60,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 250,
+          "end": 415
+        }
+      ],
+      "text": "The express preclusion language in Section 511(a) mandates that result, and other VJRA provisions reinforce the most natural understanding of Section 511(a)’s text."
+    },
+    {
+      "start": 1903.05,
+      "end": 1912.65,
+      "paragraph": 60,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 418,
+          "end": 513
+        }
+      ],
+      "text": "But cf. pp. 38-43, infra (explaining that the Thunder Basin factors point to the same result)."
+    },
+    {
+      "start": 1912.65,
+      "end": 1921.95,
+      "paragraph": 60,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 515,
+          "end": 644
+        }
+      ],
+      "text": "Congress’s intent to displace district courts’ jurisdiction over such claim s is not just “ ‘fairly discernible’ ” but “clear[].”"
+    },
+    {
+      "start": 1921.95,
+      "end": 1933.225,
+      "paragraph": 61,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 682,
+          "end": 818
+        }
+      ],
+      "text": "The VJRA Expressly Channels Facial Constitutional Challenge s Into That Statute’ s Specialized Administrative And Judicial Review Scheme"
+    },
+    {
+      "start": 1933.225,
+      "end": 1936.6,
+      "paragraph": 62,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 822,
+          "end": 837
+        }
+      ],
+      "text": "Section 511 (a)"
+    },
+    {
+      "start": 1936.6,
+      "end": 1943.0,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 838,
+          "end": 888
+        }
+      ],
+      "text": "Section 511(a) of Title 38 contains two sentences."
+    },
+    {
+      "start": 1943.0,
+      "end": 1950.275,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 889,
+          "end": 1002
+        }
+      ],
+      "text": "The first describes a set of questions that the VA “shall decide” in adjudicating a veteran’s claim for benefits."
+    },
+    {
+      "start": 1950.275,
+      "end": 1964.325,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1022,
+          "end": 1231
+        }
+      ],
+      "text": "The second sentence provides, as relevant here, that “the decision of the Secretary as to any such question” may be challeng ed only through the specialized judicial-review mechanisms established by the VJRA."
+    },
+    {
+      "start": 1964.325,
+      "end": 1974.95,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1240,
+          "end": 1410
+        }
+      ],
+      "text": "The phrase “any such question” in that sentence makes clear that the VJRA at least precludes district -court re view of the questions that the VA is required to decide."
+    },
+    {
+      "start": 1974.95,
+      "end": 1989.8,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1431,
+          "end": 1632
+        }
+      ],
+      "text": "Thus, while Section 511(a)’s second sentence explicitly addresses preclusion, the provision’s first sentence effectively defines a class of questions for which district -court review is foreclosed. a."
+    },
+    {
+      "start": 1989.8,
+      "end": 2005.8,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 26,
+          "start": 1633,
+          "end": 1742
+        },
+        {
+          "page": 27,
+          "start": 4,
+          "end": 136
+        }
+      ],
+      "text": "Section 511(a) ’s first sentence directs that “[t]he Secretary [of the VA] shall decide all questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits by the Secretary to veterans.”"
+    },
+    {
+      "start": 2005.8,
+      "end": 2021.85,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 158,
+          "end": 370
+        }
+      ],
+      "text": "Petitioner suggests (Br. 17-19) that the phrase “decision by the Secretary ” refers to the agency ’s resolution of a subsidiary legal or factual issue in the course of adjudicating a claim for veterans’ benefits."
+    },
+    {
+      "start": 2021.85,
+      "end": 2038.925,
+      "paragraph": 63,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 373,
+          "end": 585
+        }
+      ],
+      "text": "From that premise, petitioner contends ( Br. 18) that a VA decision as to Section 5313 ’s constitutional ity is not a decision “under a law that affects the provision of benefits by the Secretary to veterans.”"
+    },
+    {
+      "start": 2038.925,
+      "end": 2049.95,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 605,
+          "end": 740
+        }
+      ],
+      "text": "Within the context of Section 511(a)’s first sentence, petitioner’s reading of the phrase “decision by the Secretary” is implausible."
+    },
+    {
+      "start": 2049.95,
+      "end": 2060.925,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 742,
+          "end": 892
+        }
+      ],
+      "text": "It would make no sense to require the agency to resolve all subsidiary issues that are necessary to the VA’s resolution of the same subsidiary issues."
+    },
+    {
+      "start": 2060.925,
+      "end": 2079.8,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 894,
+          "end": 1183
+        }
+      ],
+      "text": "Rather, in this sentence the phrase “decision by the Secretary” can sensibly be understood only as referring to the Secretary’s ultimate decision in the matter, that is, his bottom-line determination whether a particular claimant is entitled to veteran’s benefits, and if so in what amount."
+    },
+    {
+      "start": 2079.8,
+      "end": 2088.675,
+      "paragraph": 64,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 1186,
+          "end": 1317
+        }
+      ],
+      "text": "That ultimate decision necessarily will be made “ under a law that affects the provision of benefits by the Secretary to veterans.”"
+    },
+    {
+      "start": 2088.675,
+      "end": 2104.575,
+      "paragraph": 65,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 1337,
+          "end": 1505
+        }
+      ],
+      "text": "Here, p etitioner receives VA disability benefits under 38 U.S.C. 1131, and the VA reduced those benefits pursuant to 38 U.S.C. 5313 as a result of his incarceration."
+    },
+    {
+      "start": 2104.575,
+      "end": 2115.45,
+      "paragraph": 65,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 1507,
+          "end": 1639
+        }
+      ],
+      "text": "Petitioner contends that the VA’s decision to reduce his benefits was erroneous because Section 5313 is facially unconstitutional."
+    },
+    {
+      "start": 2115.45,
+      "end": 2133.675,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 27,
+          "start": 1659,
+          "end": 1878
+        },
+        {
+          "page": 28,
+          "start": 4,
+          "end": 71
+        }
+      ],
+      "text": "If petitioner had presented that argument to the Board in a challenge to the reduction of his benefits, rather than to the district court in this federal-question suit, Section 511(a) would have required the agency to decide the constitutional issue in order to resolve that challenge."
+    },
+    {
+      "start": 2133.675,
+      "end": 2144.8,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 74,
+          "end": 214
+        }
+      ],
+      "text": "For purposes of Section 511(a)’s first sentence, the relevant “decision by the Secretary” is the decision to reduce petitioner’s benefits."
+    },
+    {
+      "start": 2144.8,
+      "end": 2159.675,
+      "paragraph": 66,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 216,
+          "end": 410
+        }
+      ],
+      "text": "Sections 11 31 and 5313 are “law[s] that affect [] the provision of benefits by the Secretary to veterans,” and the decision to reduce petitioner’s benefits was made “under” those provisions."
+    },
+    {
+      "start": 2159.675,
+      "end": 2171.775,
+      "paragraph": 67,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 430,
+          "end": 595
+        }
+      ],
+      "text": "Finally, in a case like this one, the constitutionality of Section 5313 is a question “necessary to a decision by the Secretary under” the veterans’ benefits laws."
+    },
+    {
+      "start": 2171.775,
+      "end": 2175.2,
+      "paragraph": 67,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 597,
+          "end": 616
+        }
+      ],
+      "text": "38 U.S.C. 5 11(a)."
+    },
+    {
+      "start": 2175.2,
+      "end": 2192.975,
+      "paragraph": 67,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 618,
+          "end": 906
+        }
+      ],
+      "text": "Petitioner contends that Congress could not have viewed resolution of such constitutional challenges as “necessary” to the VA’s benefits decisions because, in a decision 16 years before the VJRA was enacted, the Board had disclaimed authority to resolve those challenges."
+    },
+    {
+      "start": 2192.975,
+      "end": 2206.275,
+      "paragraph": 67,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 959,
+          "end": 1167
+        }
+      ],
+      "text": "But even assuming that that decision reflected the Board’s consistent practices at the time, there is no reason to suppose that Section 511(a)’s first sentence was intended to freeze in place those practices."
+    },
+    {
+      "start": 2206.275,
+      "end": 2223.85,
+      "paragraph": 67,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 1169,
+          "end": 1372
+        }
+      ],
+      "text": "That is especially so because that sentence, which identifies a set of legal and factual questions that the “Secretary shall decide,” 38 U.S.C. 511(a), had no analogue in former 38 U.S.C. 211(a) (1970)."
+    },
+    {
+      "start": 2223.85,
+      "end": 2237.275,
+      "paragraph": 67,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 1374,
+          "end": 1572
+        }
+      ],
+      "text": "Rather, this language is best understood to require the Secretary to resolve all questions that are logically necessary to a determination of the claimant’s actual legal entitlement to benefits."
+    },
+    {
+      "start": 2237.275,
+      "end": 2249.15,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 1573,
+          "end": 1773
+        }
+      ],
+      "text": "When a veteran disputes the constitutionality of a statutory barrier to his benefits request, the veteran’s legal right to benefits cannot be determined without resolving that constitutional issue."
+    },
+    {
+      "start": 2249.15,
+      "end": 2263.425,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 28,
+          "start": 1775,
+          "end": 1854
+        },
+        {
+          "page": 29,
+          "start": 4,
+          "end": 138
+        }
+      ],
+      "text": "Here, for example, p etitioner has an incentive (and standing) to challenge the constitutionality of Section 5313 only because resolution of the constitutional question will affect his own entitlement to benefits."
+    },
+    {
+      "start": 2263.425,
+      "end": 2267.125,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 140,
+          "end": 158
+        }
+      ],
+      "text": "Cf. Compl., D. Ct."
+    },
+    {
+      "start": 2267.125,
+      "end": 2281.925,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 159,
+          "end": 362
+        }
+      ],
+      "text": "Doc. 1, at 7 (Mar. 9, 2022) ( requesting that the district court declare Section 5313 unconstitutional and “[o]rder a time-table on which the Veterans Administration is to complete payment adjustment”)."
+    },
+    {
+      "start": 2281.925,
+      "end": 2294.85,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 365,
+          "end": 557
+        }
+      ],
+      "text": "The first sentence of Section 511(a) therefore directs that the Secretary “shall decide” a constitutional challenge if a claimant presents that challenge to the agency. b."
+    },
+    {
+      "start": 2294.85,
+      "end": 2311.525,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 558,
+          "end": 794
+        }
+      ],
+      "text": "Section 511(a)’s second sentence in turn provides that, “[s]ubject to subsection (b), the decision of the Secretary as to any such question shall be final and conclusive and may not be reviewed by any other official or by any court."
+    },
+    {
+      "start": 2311.525,
+      "end": 2316.125,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 795,
+          "end": 815
+        }
+      ],
+      "text": "” 38 U.S.C. 511(a)."
+    },
+    {
+      "start": 2316.125,
+      "end": 2331.25,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 818,
+          "end": 1050
+        }
+      ],
+      "text": "The only provision within Subsection (b) that is relevant here is paragraph (4), which cross-references Chapter 72 of Title 38, the VJRA provisions for review of VA benefits decisions in the Veterans Court and the Federal Circuit."
+    },
+    {
+      "start": 2331.25,
+      "end": 2347.0,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 1052,
+          "end": 1197
+        }
+      ],
+      "text": "See 38 U.S.C. 511(b)(4); cf. 38 U.S.C. 511(b)(1) -(3) (pertaining to review of VA rules and regulations and certain insurance and loan programs)."
+    },
+    {
+      "start": 2347.0,
+      "end": 2372.175,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 1200,
+          "end": 1539
+        }
+      ],
+      "text": "Because the phrase “any such question ” clearly refers back to the “questions of law and fact necessary to a decision by the Secretary” referenced in Section 511(a)’s first sentence, Section 511(a)’s preclusion of district-court review encompasses the range of legal and factual issues that the provision directs the agency to decide."
+    },
+    {
+      "start": 2372.175,
+      "end": 2389.9,
+      "paragraph": 68,
+      "ranges": [
+        {
+          "page": 29,
+          "start": 1542,
+          "end": 1770
+        }
+      ],
+      "text": "Section 511(a)’s first sentence would have required the VA to decide the constitutionality of Section 5313 if that question had been presented to the agency, so the second sentence precludes district-court review of that issue."
+    },
+    {
+      "start": 2389.9,
+      "end": 2392.425,
+      "paragraph": 69,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 7,
+          "end": 17
+        }
+      ],
+      "text": "Chapter 72"
+    },
+    {
+      "start": 2392.425,
+      "end": 2401.15,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 18,
+          "end": 149
+        }
+      ],
+      "text": "Other VJRA provisions reinforce the conclusion that the district court lacked jurisdiction over petitioner’s constitutional claim."
+    },
+    {
+      "start": 2401.15,
+      "end": 2417.575,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 152,
+          "end": 355
+        }
+      ],
+      "text": "As we have explained, review of decisions covered by Section 511(a) is channeled to the Board of Veterans’ Appeals and then, under Chapter 72 of Title 38, to the Veterans Court and the Federal Circuit."
+    },
+    {
+      "start": 2417.575,
+      "end": 2453.45,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 357,
+          "end": 790
+        }
+      ],
+      "text": "See 38 U.S.C. 7104(a) (providing for review by the Board of “[a] ll questions in a matter which under section 511(a) of this title is subject to decision by the Secretary”); 38 U.S.C. 7252(a) (providing that the Veterans Court “ shall have exclusive jurisdiction to review decisions of the Board of Veterans’ Appeals ”); 38 U.S.C. 7292 (granting the Federal Circuit exclusive jurisdiction to review decisions of the Veterans Court )."
+    },
+    {
+      "start": 2453.45,
+      "end": 2463.45,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 792,
+          "end": 931
+        }
+      ],
+      "text": "Several provisions of Chapter 72 confirm that the VJRA’s scheme of administrative and judicial review encompasses constitutional claims. a."
+    },
+    {
+      "start": 2463.45,
+      "end": 2474.825,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 932,
+          "end": 1098
+        }
+      ],
+      "text": "In reviewing Board decisions, the Veterans Court must “ decide all relevant questions of law, [and] interpret constitutional, statutory, and regulatory provisions.”"
+    },
+    {
+      "start": 2474.825,
+      "end": 2487.525,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 1141,
+          "end": 1334
+        }
+      ],
+      "text": "It must “hold unlawful and set aside decisions ” of the Board found to be, among other things, “not in accordance with law” or “contrary to constitutional right, power, privilege, or immunity.”"
+    },
+    {
+      "start": 2487.525,
+      "end": 2499.6,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 1359,
+          "end": 1561
+        }
+      ],
+      "text": "That language, which is largely copied from the Administrative Procedure Act, 5 U.S.C. 706;, includes constitutional challenges to VA benefits statutes."
+    },
+    {
+      "start": 2499.6,
+      "end": 2512.4,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 1563,
+          "end": 1735
+        }
+      ],
+      "text": "A VA decision that denies or reduces benefits based on an unconstitutional statute would be “contrary to constitutional right,” or at least “ not in accordance with law.”"
+    },
+    {
+      "start": 2512.4,
+      "end": 2543.8,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 30,
+          "start": 1737,
+          "end": 1832
+        },
+        {
+          "page": 31,
+          "start": 4,
+          "end": 391
+        }
+      ],
+      "text": "38 U.S.C. 7261( a)(3)(A) and (B); see FCC versus Fox Television Stations, Inc., (“agency action that is ‘unlawful,’ 5 U.S.C. § 706(2)(A), * * * of course includes unconstitutional action”); Preseault versus ICC, (“ A party seeking judicial review of administrative action may, ordinarily, ‘draw in question the constitutionality’ of the statute under which the agency acted.”), aff ’d. b."
+    },
+    {
+      "start": 2543.8,
+      "end": 2554.325,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 392,
+          "end": 517
+        }
+      ],
+      "text": "The VJRA provision that governs Federal Circuit review of Veterans Court decisions, 38 U.S.C. 7292, is even more explicit."
+    },
+    {
+      "start": 2554.325,
+      "end": 2589.05,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 519,
+          "end": 1033
+        }
+      ],
+      "text": "Under that provision, “the Federal Circuit shall have exclusive jurisdiction to review and decide any challenge to the validity of any statute * * * brought under this section, and to interpret constitutional * * * provisions, to the extent presented and necessary to a decision.” see 38 U.S.C. 7292(a) (authorizing Federal Circuit review “with respect to the validity of * * * any statute * * * that was relied on by the [Veterans] Court in making the decision ”)."
+    },
+    {
+      "start": 2589.05,
+      "end": 2609.35,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 1035,
+          "end": 1323
+        }
+      ],
+      "text": "Like the Veterans Court, the Federal Circuit “ decide[s] all relevant questions of law, including interpreting constitutional * * * provisions,” and must set aside decisions found to be “not in accordance with law” or “contrary to constitutional right, power, privilege, or immunity.”"
+    },
+    {
+      "start": 2609.35,
+      "end": 2628.175,
+      "paragraph": 70,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 1349,
+          "end": 1598
+        }
+      ],
+      "text": "Section 7292 also bars the Federal Circuit from reviewing “a factual determination ” or “a law or regulation as applied to the facts of a particular case,” “[e]xcept to the extent that an appeal under this chapter presents a constitutional issue.”"
+    },
+    {
+      "start": 2628.175,
+      "end": 2643.175,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 1622,
+          "end": 1798
+        }
+      ],
+      "text": "Petitioner o bserves (Br. 34 -35) that Section 7292 refers specifically to the Federal Circuit’s exclusive jurisdiction over constitutional claims “brought under this section.”"
+    },
+    {
+      "start": 2643.175,
+      "end": 2658.925,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 31,
+          "start": 1821,
+          "end": 1908
+        },
+        {
+          "page": 32,
+          "start": 4,
+          "end": 133
+        }
+      ],
+      "text": "Section 7292(c) thus does not directly address the availability of district-court re-view, but instead designates the Federal Circuit as the only court of appeals that can review decisions of the Veterans Court."
+    },
+    {
+      "start": 2658.925,
+      "end": 2674.875,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 137,
+          "end": 401
+        }
+      ],
+      "text": "In mandating that form of exclusivity, however, Congress sought to facilitate uniform resolution of recurring legal issues pertaining to veterans’ benefits, and to enable the Federal Circuit to accumulate expertise regarding those issues over the course of time."
+    },
+    {
+      "start": 2674.875,
+      "end": 2686.475,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 403,
+          "end": 587
+        }
+      ],
+      "text": "Allowing district courts around the country to resolve constitutional challenges to VA-benefits statutes, subject to review in the regional circuits, would disserve those interests."
+    },
+    {
+      "start": 2686.475,
+      "end": 2717.85,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 589,
+          "end": 1024
+        }
+      ],
+      "text": "Cf. Elgin, (explaining that, where the Civil Service Reform Act (CSRA), 5 U.S.C. 1101 et seq., channeled judicial review of specified federal personnel actions to the Federal Circuit, allowing district -court review of challenges to the constitutionality of federal statutes “would reintroduce the very potential for inconsistent decisionmaking and d uplicative judicial review that the CSRA was designed to avoid”). c."
+    },
+    {
+      "start": 2717.85,
+      "end": 2723.875,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 1025,
+          "end": 1108
+        }
+      ],
+      "text": "Chapter 72’s legislative history provides “extra icing on a cake already frosted.”"
+    },
+    {
+      "start": 2723.875,
+      "end": 2741.1,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 1110,
+          "end": 1395
+        }
+      ],
+      "text": "Van Buren versus United States, (quoting Yates versus United States, (Kagan, J., dissenting)); compare (invoking the VJRA’s congressional committee reports), with petitioner’s brief (disavowing reliance on legislative history)."
+    },
+    {
+      "start": 2741.1,
+      "end": 2756.8,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 1398,
+          "end": 1650
+        }
+      ],
+      "text": "In discussing proposed Section 7292, the House committee report on the VJRA explained that under the VJRA, “district courts would no longer have jurisdiction to entertain challenges to the constitutionality of any matter affecting veterans benefits.”"
+    },
+    {
+      "start": 2756.8,
+      "end": 2761.525,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 1652,
+          "end": 1692
+        }
+      ],
+      "text": "H.R. Rep. No. 963, 100th Cong., 2d Sess."
+    },
+    {
+      "start": 2761.525,
+      "end": 2790.425,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 32,
+          "start": 1694,
+          "end": 1862
+        },
+        {
+          "page": 33,
+          "start": 4,
+          "end": 189
+        }
+      ],
+      "text": "Pt. 1, at 30 (1988) (House Report);; see also 134 Cong. Rec. 31, 482 (1988) (statement of Sen. Murkowski) (“If a veteran believes that a law or regula-tion is invalid on its face and if that law or regulation was germane to his claim, then the veteran can ask the Federal [C]ircuit to rule on the validity of that law or regulation.”)."
+    },
+    {
+      "start": 2790.425,
+      "end": 2795.95,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 191,
+          "end": 281
+        }
+      ],
+      "text": "That statement did not pertain to a proposed abolition of the Board of Veterans’ Appeals."
+    },
+    {
+      "start": 2795.95,
+      "end": 2798.725,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 283,
+          "end": 325
+        }
+      ],
+      "text": "See House Report 29;."
+    },
+    {
+      "start": 2798.725,
+      "end": 2813.925,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 327,
+          "end": 567
+        }
+      ],
+      "text": "The report likewise stated that the Veterans Court “would have exclusive jurisdiction to consider all questions involving benefits under laws administered by the VA, ” and “[t]his would include factual, legal, and constitutional questions.”"
+    },
+    {
+      "start": 2813.925,
+      "end": 2815.75,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 569,
+          "end": 584
+        }
+      ],
+      "text": "House Report 5."
+    },
+    {
+      "start": 2815.75,
+      "end": 2823.65,
+      "paragraph": 71,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 587,
+          "end": 711
+        }
+      ],
+      "text": "The House Report’s expectations align with the text and structure of the law that Congress passed and the President signed."
+    },
+    {
+      "start": 2823.65,
+      "end": 2837.95,
+      "paragraph": 72,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1495,
+          "end": 1681
+        }
+      ],
+      "text": "Footnote 1: As petitioner points out (Br. 35-36), the House Report discussed a version of the judicial-review bar that was not identical to the language contained in the VJRA as ultimately enacted.",
+      "footnote": "1"
+    },
+    {
+      "start": 2837.95,
+      "end": 2843.375,
+      "paragraph": 72,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1683,
+          "end": 1783
+        }
+      ],
+      "text": "Contrary to petitioner’s suggestion (), however, the differences in wording are insignificant.",
+      "footnote": "1"
+    },
+    {
+      "start": 2843.375,
+      "end": 2849.25,
+      "paragraph": 72,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1785,
+          "end": 1850
+        }
+      ],
+      "text": "Compare House Report 54 with and 38 U.S.C. 511(a).",
+      "footnote": "1"
+    },
+    {
+      "start": 2849.25,
+      "end": 2851.35,
+      "paragraph": 72,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1849,
+          "end": 1850
+        }
+      ],
+      "text": "End footnote 1.",
+      "transition": true,
+      "footnote": "1"
+    },
+    {
+      "start": 2851.35,
+      "end": 2854.3,
+      "paragraph": 73,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 716,
+          "end": 745
+        }
+      ],
+      "text": "Facial and as-applied claims"
+    },
+    {
+      "start": 2854.3,
+      "end": 2866.575,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 746,
+          "end": 914
+        }
+      ],
+      "text": "As explained above, the VJRA ’s comprehensive and exclusive administrative and judicial review scheme encompasses constitutional challenges to VA benefits legislation."
+    },
+    {
+      "start": 2866.575,
+      "end": 2881.2,
+      "paragraph": 74,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 917,
+          "end": 1140
+        }
+      ],
+      "text": "Indeed, petitioner acknowledged below that district courts lack jurisdiction over VA claimants’ “as -applied constitutional challenges to statutes,” and no court of appeals has held otherwise. see Cert."
+    },
+    {
+      "start": 2881.2,
+      "end": 2896.375,
+      "paragraph": 75,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1158,
+          "end": 1398
+        }
+      ],
+      "text": "With respect to the proper forum for judicial review, nothing in the statutory scheme distinguishes between facial and as-applied constitutional challenges to federal statutory provisions that bear on a veteran’s entitlement to benefits."
+    },
+    {
+      "start": 2896.375,
+      "end": 2906.925,
+      "paragraph": 75,
+      "ranges": [
+        {
+          "page": 33,
+          "start": 1400,
+          "end": 1491
+        },
+        {
+          "page": 34,
+          "start": 4,
+          "end": 72
+        }
+      ],
+      "text": "This Court has declined to rely on “amorphous distinctions” between facial and as-applied constitutional challenges for purposes of jurisdictional preclusion."
+    },
+    {
+      "start": 2906.925,
+      "end": 2913.45,
+      "paragraph": 75,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 214,
+          "end": 316
+        }
+      ],
+      "text": "And the Court “generally do[es] not read limitations into statutes that do not appear in their text.”"
+    },
+    {
+      "start": 2913.45,
+      "end": 2939.325,
+      "paragraph": 76,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 418,
+          "end": 781
+        }
+      ],
+      "text": "In a footnote in his opening brief (at 16 ), petitioner argues that district courts may adjudicate “claims asserting that a statute is invalid in all of the circumstances where it governs” or “a subset” thereof, and that the VJRA channels to the Veterans Court and Federal Circuit only constitutional challenges to “the VA’s actions in applying a statute.”"
+    },
+    {
+      "start": 2939.325,
+      "end": 2957.725,
+      "paragraph": 76,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 784,
+          "end": 1097
+        }
+      ],
+      "text": "But “[a]gencies are created by and act pursuant to statutes,” so a plaintiff ’s claim that an “agency ‘acted in an unconstitutional manner’ will generally be a claim that the statute authorizing the agency action was unconstitutionally applied to him.” see National Fed’n of Indep."
+    },
+    {
+      "start": 2957.725,
+      "end": 2967.35,
+      "paragraph": 76,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 1098,
+          "end": 1261
+        }
+      ],
+      "text": "Bus. versus Department of Labor, (noting that administrative agencies “possess only the authority that Congress has provided”)."
+    },
+    {
+      "start": 2967.35,
+      "end": 2981.05,
+      "paragraph": 76,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 1263,
+          "end": 1490
+        }
+      ],
+      "text": "The Elgin Court accordingly described the same proffered distinction between types of constitutional claims as “ hazy at best and incoherent at worst.” (“dubious at best”; a “curious line”)."
+    },
+    {
+      "start": 2981.05,
+      "end": 2987.8,
+      "paragraph": 77,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 1494,
+          "end": 1576
+        }
+      ],
+      "text": "Petitioner’s Understanding Of The VJRA ’s Jurisdictional Provisions Is Incorrect"
+    },
+    {
+      "start": 2987.8,
+      "end": 2990.675,
+      "paragraph": 78,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 1580,
+          "end": 1599
+        }
+      ],
+      "text": "Johnson versus Robison"
+    },
+    {
+      "start": 2990.675,
+      "end": 3020.0,
+      "paragraph": 79,
+      "ranges": [
+        {
+          "page": 34,
+          "start": 1600,
+          "end": 1771
+        },
+        {
+          "page": 35,
+          "start": 4,
+          "end": 240
+        }
+      ],
+      "text": "Petitioner’s contrary view rests principally (Br. i, 2, 18-19, 32-34) on Johnson versus Robison,, in which this Court held that the then-existing statutory scheme did not preclude district courts from hearing constitutional challenges to VA benefits statutes —in that case, First and Fifth Amendment challenges to laws that excluded conscientious objectors from certain veterans’ benefits."
+    },
+    {
+      "start": 3020.0,
+      "end": 3036.75,
+      "paragraph": 79,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 242,
+          "end": 481
+        }
+      ],
+      "text": "Petitioner argues that when Congress enacted the VJRA ’s judicial-review provisions 14 years later, it left untouched Robison’s holding that constitutional challenges to relevant statutory provisions may be brought in district court."
+    },
+    {
+      "start": 3036.75,
+      "end": 3039.825,
+      "paragraph": 79,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 483,
+          "end": 514
+        }
+      ],
+      "text": "That contention lacks merit. a."
+    },
+    {
+      "start": 3039.825,
+      "end": 3067.425,
+      "paragraph": 79,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 515,
+          "end": 878
+        }
+      ],
+      "text": "When this Court decided Robison in 1974, 38 U.S.C. 211(a) (1970) provided in pertinent part that the decisions of the Administrator on any question of law or fact under any law administered by the Veterans’ Administration providing benefits for veterans and their dependents or survivors shall be final and conclusive and no other official or any court of the"
+    },
+    {
+      "start": 3067.425,
+      "end": 3076.325,
+      "paragraph": 80,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 879,
+          "end": 1007
+        }
+      ],
+      "text": "United States shall have power or jurisdiction to review any such decision by an action in the nature of mandamus or otherwise."
+    },
+    {
+      "start": 3076.325,
+      "end": 3093.425,
+      "paragraph": 80,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 1008,
+          "end": 1232
+        }
+      ],
+      "text": "Consistent with the historical unavailability of judicial review of veterans’ benefits matters, see pp. 4-5, supra, there was at that time no statutory provision authorizing judicial review of the VA’s benefits decisions."
+    },
+    {
+      "start": 3093.425,
+      "end": 3103.4,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 1233,
+          "end": 1365
+        }
+      ],
+      "text": "The Robison Court held that Section 211(a) did not preclude district-court jurisdiction over constitutional challenges to statutes."
+    },
+    {
+      "start": 3103.4,
+      "end": 3134.75,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 35,
+          "start": 1367,
+          "end": 1802
+        },
+        {
+          "page": 36,
+          "start": 4,
+          "end": 66
+        }
+      ],
+      "text": "The Court first stated that, given Section 211(a)’s total preclusion of judicial review of covered claims, a contrary construction would “ raise serious questions concerning the constitutionality of § 211(a).” see also Webster versus Doe, (noting “the ‘serious constitutional question’ that would arise if a federal statute were construed to deny any judicial fo-rum for a colorable constitutional claim”)."
+    },
+    {
+      "start": 3134.75,
+      "end": 3156.8,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 68,
+          "end": 356
+        }
+      ],
+      "text": "The Court also emphasized that Section 211(a) insulated from review only decisions on questions of “law or fact ‘under’ a statute” administered by the VA, and it observed that constitutional questions “ ‘arise under the Constitution, not under the statute whose validity is challenged.’"
+    },
+    {
+      "start": 3156.8,
+      "end": 3157.875,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 358,
+          "end": 405
+        }
+      ],
+      "text": "” Robison."
+    },
+    {
+      "start": 3157.875,
+      "end": 3181.325,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 406,
+          "end": 751
+        }
+      ],
+      "text": "The Court further observed that the Board of Veterans’ Appeals had “ disclaimed authority to decide constitutional questions,” and that nothing in Section 211(a)’s legislative history “ suggest[ed] any congressional intent to preclude judicial cognizance of constitutional challenges to veterans ’ benefits legislation.”, 373. b."
+    },
+    {
+      "start": 3181.325,
+      "end": 3187.05,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 752,
+          "end": 824
+        }
+      ],
+      "text": "That reasoning is largely inapplicable to the subsequently enacted VJRA."
+    },
+    {
+      "start": 3187.05,
+      "end": 3200.275,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 826,
+          "end": 1025
+        }
+      ],
+      "text": "The VJRA obviated the Robison Court’s constitutional concerns by establishing an avenue for judicial review of VA benefits decisions in the Federal Circuit (and in this Court by writ of certiorari)."
+    },
+    {
+      "start": 3200.275,
+      "end": 3204.25,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1027,
+          "end": 1047
+        }
+      ],
+      "text": "See 38 U.S.C. 7292."
+    },
+    {
+      "start": 3204.25,
+      "end": 3217.775,
+      "paragraph": 81,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1049,
+          "end": 1258
+        }
+      ],
+      "text": "Constitutional concerns of the kind discussed in Robison do not arise when “Congress simply channels judicial review of a constitutional claim to a particular court ” instead of foreclosing review altogether."
+    },
+    {
+      "start": 3217.775,
+      "end": 3227.825,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1283,
+          "end": 1491
+        }
+      ],
+      "text": "As for former Section 211(a)’s text, the VJRA “expanded” that provision’s coverage. (en banc), cert. denied."
+    },
+    {
+      "start": 3227.825,
+      "end": 3236.875,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1493,
+          "end": 1631
+        }
+      ],
+      "text": "The statutory provision at issue in Robison covered VA decisions “ on any question of law or fact under any law administered by ” the VA."
+    },
+    {
+      "start": 3236.875,
+      "end": 3242.425,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1633,
+          "end": 1658
+        }
+      ],
+      "text": "38 U.S.C. 211(a) (1970)."
+    },
+    {
+      "start": 3242.425,
+      "end": 3256.625,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 36,
+          "start": 1660,
+          "end": 1836
+        },
+        {
+          "page": 37,
+          "start": 4,
+          "end": 67
+        }
+      ],
+      "text": "In construing that provision, the Robison Court endorsed the conclusion of the district court in that case that the veteran’s constitutional challenges “ar[o]se under the Con-stitution, not under the statute whose validity is challenged.”"
+    },
+    {
+      "start": 3256.625,
+      "end": 3272.725,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 108,
+          "end": 325
+        }
+      ],
+      "text": "The current Section 511(a), however, covers decisions “as to” “ all questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits by the Secretary to veterans.”"
+    },
+    {
+      "start": 3272.725,
+      "end": 3299.525,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 345,
+          "end": 778
+        }
+      ],
+      "text": "The amended version thus separates the “questions of law” clause from the phrase “under a law,” which now modifies “decision of the Secretary” instead. see Lockhart versus United States, (describing the “rule of the last antecedent,” under which “a limiting clause or phrase should ordinarily be read as modifying only the noun or phrase that it immediately follows”) (citation and ellipsis omitted)."
+    },
+    {
+      "start": 3299.525,
+      "end": 3318.675,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 780,
+          "end": 1075
+        }
+      ],
+      "text": "And as explained above, the relevant “decision by the Secretary” —that is, the agency’s bottom -line determination whether a particular claimant is entitled to benefits and if so in what amount—will necessarily arise “under a law that affects the provision of benefits by the Secretary to veterans."
+    },
+    {
+      "start": 3318.675,
+      "end": 3325.35,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1076,
+          "end": 1116
+        }
+      ],
+      "text": "” 38 U.S.C. 511(a); see p. 18-20, supra."
+    },
+    {
+      "start": 3325.35,
+      "end": 3342.15,
+      "paragraph": 82,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1118,
+          "end": 1325
+        }
+      ],
+      "text": "Thus, if resolution of a particular legal question is necessary to a VA benefits decision, it is covered by current Section 511(a), whether or not the question itself arises “under” a VA benefits statute."
+    },
+    {
+      "start": 3342.15,
+      "end": 3358.575,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1326,
+          "end": 1504
+        }
+      ],
+      "text": "Petitioner recognizes (Br. 33-34), for example, that current Section 511(a) covers a claim that a VA benefits regulation conflicts with a generally applicable federal statute."
+    },
+    {
+      "start": 3358.575,
+      "end": 3381.275,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1506,
+          "end": 1831
+        }
+      ],
+      "text": "Indeed, petitioner contends ( ) that Congress crafted current Section 511(a) in order to abrogate this Court’s holding in Traynor versus Turnage,, that former Section 211(a) did not bar two veterans’ district-court suits alleging that a VA regulation conflicted with the Rehabilitation Act."
+    },
+    {
+      "start": 3381.275,
+      "end": 3397.15,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 37,
+          "start": 1832,
+          "end": 1887
+        },
+        {
+          "page": 38,
+          "start": 4,
+          "end": 185
+        }
+      ],
+      "text": "But for purposes of the changes in wording between for-mer Section 211(a) and current Section 511(a), there is no relevant difference between the Traynor plaintiffs’ Rehabilitation Act claims and petitioner’s constitutional challenge."
+    },
+    {
+      "start": 3397.15,
+      "end": 3412.625,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 187,
+          "end": 404
+        }
+      ],
+      "text": "Both present questions of law that are necessary to the VA’s ultimate benefits determination, even though neither claim presents a question “under any law administered by the [VA]” (as former Section 211(a) required)."
+    },
+    {
+      "start": 3412.625,
+      "end": 3428.55,
+      "paragraph": 83,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 407,
+          "end": 597
+        }
+      ],
+      "text": "There is no sound textual basis for petitioner’s contention (Br. 33 -34) that the VJRA ’s specialized judicial-review scheme encompasses claims of the former variety but not of the latter."
+    },
+    {
+      "start": 3428.55,
+      "end": 3437.35,
+      "paragraph": 84,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 598,
+          "end": 683
+        }
+      ],
+      "text": "Current Section 511(a) differs from former Section 211(a) in another respect as well."
+    },
+    {
+      "start": 3437.35,
+      "end": 3453.05,
+      "paragraph": 84,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 685,
+          "end": 888
+        }
+      ],
+      "text": "Former Section 211(a)’s sole purpose and effect was to preclude judicial review of specified VA decisions; that provision did not specify which issues the VA must consider in rendering those decisions."
+    },
+    {
+      "start": 3453.05,
+      "end": 3470.9,
+      "paragraph": 84,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 890,
+          "end": 1111
+        }
+      ],
+      "text": "By contrast, current Section 511(a) ’s first sentence, which had no analogue in former Section 211(a), states that “[t]he Secretary shall decide ” the “questions of law and fact” that the provision goes on to describe."
+    },
+    {
+      "start": 3470.9,
+      "end": 3505.525,
+      "paragraph": 84,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 1134,
+          "end": 1692
+        }
+      ],
+      "text": "Thus, if (as we argue above) petitioner’s constitutional challenge presents a question that is “necessary to a decision by the Secretary under a law that affects the provision of benefits by the Secretary to veterans,”, the agency would be obligated to decide that quest ion before ruling on petitioner’s benefits application, notwithstanding the Robison Court’s statement that determining the constitutionality of federal statutes “has generally been thought beyond the jurisdiction of administrative agencies,”."
+    },
+    {
+      "start": 3505.525,
+      "end": 3517.2,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 38,
+          "start": 1693,
+          "end": 1856
+        },
+        {
+          "page": 39,
+          "start": 4,
+          "end": 21
+        }
+      ],
+      "text": "As detailed below, the Board has not uniformly “disclaimed authority to decide constitutional questions ” since the VJRA was enacted. see p. 33, infra."
+    },
+    {
+      "start": 3517.2,
+      "end": 3528.075,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 23,
+          "end": 209
+        }
+      ],
+      "text": "And the VJRA’s legislative history indicates that Congress intended to channel constitutional challenges to statutes into the VJRA’s exclusive framework for review of benefits decisions."
+    },
+    {
+      "start": 3528.075,
+      "end": 3537.475,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 212,
+          "end": 264
+        }
+      ],
+      "text": "See House Report 5, 27, 30; 134 Cong. Rec. 31,482."
+    },
+    {
+      "start": 3537.475,
+      "end": 3559.25,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 266,
+          "end": 619
+        }
+      ],
+      "text": "Although the Robison Court rendered an “authoritative construction” of Section 511(a) ’s predecessor statute 52 years ago,, that statute no longer exists. -173 (1989) (“in the area of statutory interpretation,” “Congress remains free to alter what [the Court has] done”). c."
+    },
+    {
+      "start": 3559.25,
+      "end": 3562.975,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 620,
+          "end": 665
+        }
+      ],
+      "text": "Petitioner’s contrary arguments lack merit."
+    },
+    {
+      "start": 3562.975,
+      "end": 3579.95,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 667,
+          "end": 871
+        }
+      ],
+      "text": "Although petitioner minimizes (Br. 32) the significance of the Robison Court’s constitutional concerns, the Court raised those concerns at both the opening and closing of its analysis of Section 211(a)."
+    },
+    {
+      "start": 3579.95,
+      "end": 3600.7,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 905,
+          "end": 1201
+        }
+      ],
+      "text": "During the following Term, the Court observed that Robison “was expressly based, at least in part, on ” the constitutional concerns that would arise “if § 211(a) reached constitutional challenges to statutory limitations, [and] absolutely no judicial consideration of the issue [were] available."
+    },
+    {
+      "start": 3600.7,
+      "end": 3603.375,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 1202,
+          "end": 1252
+        }
+      ],
+      "text": "” Weinberger versus Salfi."
+    },
+    {
+      "start": 3603.375,
+      "end": 3621.175,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 1254,
+          "end": 1517
+        }
+      ],
+      "text": "The Court made that observation in the course of distinguishing the pre -VJRA veterans ’ benefits regime from the Social Security Act, which “itself provide[d] jurisdiction for constitutional challenges to its provisions,” —just as the VJRA does now."
+    },
+    {
+      "start": 3621.175,
+      "end": 3652.9,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 39,
+          "start": 1518,
+          "end": 1848
+        },
+        {
+          "page": 40,
+          "start": 4,
+          "end": 149
+        }
+      ],
+      "text": "And even if the Robison Court’s discussion of constitutional concerns was ultimately unnecessary to the Court’s interpretation of former Section 211(a),, the availability of judicial review under the VJRA is relevant to the Court’s construction of current Section 511(a), since “[i]t is a ‘fundamental canon of statutory construction that the words of a statute must be read in their context and with a view to their place in the overall statutory scheme.’"
+    },
+    {
+      "start": 3652.9,
+      "end": 3657.075,
+      "paragraph": 85,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 151,
+          "end": 241
+        }
+      ],
+      "text": "” FDA versus Brown & Williamson Tobacco Corp.."
+    },
+    {
+      "start": 3657.075,
+      "end": 3679.6,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 242,
+          "end": 497
+        }
+      ],
+      "text": "Petitioner contends (Br. 33) that Section 511(a) still precludes review of “decision[s] by the Secretary under” VA benefits laws, 38 U.S.C. 511(a), and that the VJRA preserved the statutory language that drove the Robison Court’s interpretive analysis."
+    },
+    {
+      "start": 3679.6,
+      "end": 3685.05,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 500,
+          "end": 570
+        }
+      ],
+      "text": "That argument glosses over the VJRA’s changes to the statutory text."
+    },
+    {
+      "start": 3685.05,
+      "end": 3698.375,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 571,
+          "end": 739
+        }
+      ],
+      "text": "Section 511(a) precludes district courts from deciding any “questions of law and fact necessary to a decision by the Secretary under a law that affects” VA benefits."
+    },
+    {
+      "start": 3698.375,
+      "end": 3712.675,
+      "paragraph": 86,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 747,
+          "end": 949
+        }
+      ],
+      "text": "Questions concerning the constitutionality of a VA-benefits law are comfortably encompassed by that language, even if they were not covered by the significantly different text of former Section 211(a)."
+    },
+    {
+      "start": 3712.675,
+      "end": 3723.725,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 950,
+          "end": 1085
+        }
+      ],
+      "text": "The House Report’s description (at 19) of Robison as “properly decided” and “clearly correct” does not help petitioner, contra Br. 36."
+    },
+    {
+      "start": 3723.725,
+      "end": 3731.775,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1088,
+          "end": 1216
+        }
+      ],
+      "text": "The committee viewed Robison as correct “in asserting judicial authority to decide whether statutes meet constitutional muster.”"
+    },
+    {
+      "start": 3731.775,
+      "end": 3734.15,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1218,
+          "end": 1234
+        }
+      ],
+      "text": "House Report 22."
+    },
+    {
+      "start": 3734.15,
+      "end": 3752.3,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1236,
+          "end": 1523
+        }
+      ],
+      "text": "But in enacting the VJRA, Congress established a specialized judicial-review scheme under which the Veterans Court and the Federal Circuit are expressly authorized to decide constitutional challenges to VA benefits statutes, thus filling the gap that the Robison Court had identified."
+    },
+    {
+      "start": 3752.3,
+      "end": 3757.1,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1525,
+          "end": 1544
+        }
+      ],
+      "text": "See 38 U.S.C. 7292."
+    },
+    {
+      "start": 3757.1,
+      "end": 3771.35,
+      "paragraph": 87,
+      "ranges": [
+        {
+          "page": 40,
+          "start": 1546,
+          "end": 1736
+        }
+      ],
+      "text": "The House committee’s view that Robison was correctly decided under former Section 211(a) does not suggest that district-court review remains available under the current statutory scheme."
+    },
+    {
+      "start": 3771.35,
+      "end": 3775.025,
+      "paragraph": 88,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 7,
+          "end": 50
+        }
+      ],
+      "text": "Authority of the Board of Veterans’ Appeals"
+    },
+    {
+      "start": 3775.025,
+      "end": 3803.15,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 51,
+          "end": 430
+        }
+      ],
+      "text": "Petitioner ’s other principal contention (Br. 20-28) is that Section 511(a) ’s preclusion of district-court review does not encompass constitutional challenges to statutes because the Board of Veterans’ Appeals—which acts on behalf of the VA Secretary in resolving individual veterans ’ benefits applications, see 38 U.S.C. 7104(a) —does not and cannot decide such questions."
+    },
+    {
+      "start": 3803.15,
+      "end": 3805.85,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 433,
+          "end": 461
+        }
+      ],
+      "text": "That theory is incorrect. a."
+    },
+    {
+      "start": 3805.85,
+      "end": 3821.6,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 462,
+          "end": 688
+        }
+      ],
+      "text": "Section 511(a)’s first sentence states that “[t]he Secretary shall decide all questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits by the Secretary to veterans.”"
+    },
+    {
+      "start": 3821.6,
+      "end": 3834.075,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 709,
+          "end": 897
+        }
+      ],
+      "text": "As explained above, that language is best read to encompass questions concerning the constitutionality of federal statutory provisions that bear on a claimant’s entitlement to benefits."
+    },
+    {
+      "start": 3834.075,
+      "end": 3847.1,
+      "paragraph": 89,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 899,
+          "end": 1082
+        }
+      ],
+      "text": "Where resolution of a constitutional question is necessary to the proper disposition of a veteran’s request for benefits, the Secretary therefore is required to decide that question."
+    },
+    {
+      "start": 3847.1,
+      "end": 3857.025,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1083,
+          "end": 1231
+        }
+      ],
+      "text": "This does not mean that each individual Board member may make benefits decisions based on her own perception of the applicable constitutional rules."
+    },
+    {
+      "start": 3857.025,
+      "end": 3864.025,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1234,
+          "end": 1317
+        }
+      ],
+      "text": "See petitioner’s brief (noting that more than 100 administrative judges sit on the Board)."
+    },
+    {
+      "start": 3864.025,
+      "end": 3881.775,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1319,
+          "end": 1581
+        }
+      ],
+      "text": "As we explain below, important mechanisms exist by which the VA Secretary may ensure that individual Board members act in accordance with legal and policy judgments —including decisions as to the constitutionality of statutes —made by higher-level VA officials."
+    },
+    {
+      "start": 3881.775,
+      "end": 3894.525,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 41,
+          "start": 1583,
+          "end": 1769
+        },
+        {
+          "page": 42,
+          "start": 4,
+          "end": 6
+        }
+      ],
+      "text": "But the statute makes clear that the agency writ large must decide any constitutional issues whose resolution is necessary to the proper disposition of a veteran’s request for benefits. b."
+    },
+    {
+      "start": 3894.525,
+      "end": 3913.0,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 7,
+          "end": 292
+        }
+      ],
+      "text": "Although petitioner now contends (Br. 12, 20-21) that the Board “steadfast[ly]” and “consistently ” refuses to decide constitutional challenges to statutes, he said at the petition stage (; ) that the Board has “equivocated” about its authority to do so."
+    },
+    {
+      "start": 3913.0,
+      "end": 3915.175,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 294,
+          "end": 325
+        }
+      ],
+      "text": "He was correct the first time."
+    },
+    {
+      "start": 3915.175,
+      "end": 3932.975,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 327,
+          "end": 545
+        }
+      ],
+      "text": "Board members have stated that they lack the authority to decide constitutional challenges to statutes. for example, Robison, (citing Appeal of Sly, No. C-27 593 725 (Bd. Vet. App. May 10, 1972) ); Bd."
+    },
+    {
+      "start": 3932.975,
+      "end": 3933.6,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 546,
+          "end": 550
+        }
+      ],
+      "text": "Vet."
+    },
+    {
+      "start": 3933.6,
+      "end": 3942.3,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 571,
+          "end": 611
+        }
+      ],
+      "text": "WL 18700969, at * 5-*6 (Dec. 22, 2022)."
+    },
+    {
+      "start": 3942.3,
+      "end": 3949.1,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 613,
+          "end": 712
+        }
+      ],
+      "text": "But they have also exercised such authority and resolved such claims on the merits. for example, Bd."
+    },
+    {
+      "start": 3949.1,
+      "end": 3950.325,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 713,
+          "end": 717
+        }
+      ],
+      "text": "Vet."
+    },
+    {
+      "start": 3950.325,
+      "end": 3964.55,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 737,
+          "end": 886
+        }
+      ],
+      "text": "WL 2882100, at *5 (May 17, 2012) ( rejecting an equal -protection challenge to laws providing benefits for certain children of female veterans); Bd."
+    },
+    {
+      "start": 3964.55,
+      "end": 3965.375,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 887,
+          "end": 891
+        }
+      ],
+      "text": "Vet."
+    },
+    {
+      "start": 3965.375,
+      "end": 3981.375,
+      "paragraph": 90,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 911,
+          "end": 1080
+        }
+      ],
+      "text": "WL 4144303, at *2 (July 18, 2011) (rejecting an equal -protection challenge to a benefits law that distinguished between veterans based on their citizenship status )."
+    },
+    {
+      "start": 3981.375,
+      "end": 3991.875,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1081,
+          "end": 1224
+        }
+      ],
+      "text": "On several occasions, the Board has resolved constitutional challenges to Section 5313, rejecting the challenge in each case. for example, Bd."
+    },
+    {
+      "start": 3991.875,
+      "end": 3992.65,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1225,
+          "end": 1229
+        }
+      ],
+      "text": "Vet."
+    },
+    {
+      "start": 3992.65,
+      "end": 4005.8,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1249,
+          "end": 1359
+        }
+      ],
+      "text": "WL 752915, at *11 (Jan. 24, 2011) ( finding “ no legal merit to the Veteran ’s constitutionality claim ”); Bd."
+    },
+    {
+      "start": 4005.8,
+      "end": 4007.1,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1360,
+          "end": 1364
+        }
+      ],
+      "text": "Vet."
+    },
+    {
+      "start": 4007.1,
+      "end": 4023.825,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1384,
+          "end": 1570
+        }
+      ],
+      "text": "WL 34593043, at * 10 (Oct. 23, 2001) (“reject[ing] as unmeritorious the argument that the statute requiring reduction of the [veteran’s] monthly benefits payment is unconstitutional ”)."
+    },
+    {
+      "start": 4023.825,
+      "end": 4030.575,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1572,
+          "end": 1680
+        }
+      ],
+      "text": "And the Veterans Court has stated that the Board can, but is not required to, decide constitutional claims."
+    },
+    {
+      "start": 4030.575,
+      "end": 4033.725,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1682,
+          "end": 1712
+        }
+      ],
+      "text": "See Saunders versus Brown, 4 Vet."
+    },
+    {
+      "start": 4033.725,
+      "end": 4036.3,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1727,
+          "end": 1737
+        }
+      ],
+      "text": "(1993). c."
+    },
+    {
+      "start": 4036.3,
+      "end": 4052.375,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 42,
+          "start": 1738,
+          "end": 1893
+        },
+        {
+          "page": 43,
+          "start": 4,
+          "end": 129
+        }
+      ],
+      "text": "Petitioner invokes the proposition, recited in Robison, that “adjudication of the constitutionality of congressional enactments has generally been thought beyond the jurisdiction of administrative agencies.” ( brackets and citation omitted);."
+    },
+    {
+      "start": 4052.375,
+      "end": 4081.0,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 131,
+          "end": 614
+        }
+      ],
+      "text": "But the Executive Branch, which executes the laws principally through administrative agencies, has an “independent obligation[] to interpret and uphold the Constitution.” accord United States versus Nixon, (“ In the performance of assigned constitutional duties each branch of the Government must initially interpret the Constitution [.]”); see U.S. Const. Art. II, § 3 (Take Care Clause ); Art. II, § 1, Cl."
+    },
+    {
+      "start": 4081.0,
+      "end": 4083.325,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 615,
+          "end": 630
+        }
+      ],
+      "text": "8, Art. VI, Cl."
+    },
+    {
+      "start": 4083.325,
+      "end": 4086.725,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 631,
+          "end": 665
+        }
+      ],
+      "text": "3 (Oath or Affirmation Clauses)."
+    },
+    {
+      "start": 4086.725,
+      "end": 4101.625,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 667,
+          "end": 911
+        }
+      ],
+      "text": "The Office of Legal Counsel recently concluded that the Merit Systems Protection Board (MSPB) is required to consider certain constitutional issues that may be raised in proceedings where federal officers and employees contest their removals."
+    },
+    {
+      "start": 4101.625,
+      "end": 4118.3,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 913,
+          "end": 1091
+        }
+      ],
+      "text": "See The Merit Systems Protection Board’s Authority to Adjudicate Constitutional Questions within an Administrative Proceeding, 49 Op. O.L.C. __, at *1, *9-*10 (Sept. 26, 2025)."
+    },
+    {
+      "start": 4118.3,
+      "end": 4147.9,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1094,
+          "end": 1469
+        }
+      ],
+      "text": "Agencies have regularly assessed the constitutionality of statutes, sometimes concluding that particular statutes are invalid and declining to enforce them. for example, Exclusion of Religiously Affiliated Schools from Charter-School Grant Program, 44 Op. O.L.C. 131 (2020); see also 28 U.S.C. 530D; Brian Lipshutz, Administrative Self -Constitutionalism, 94 U. Chi."
+    },
+    {
+      "start": 4147.9,
+      "end": 4161.4,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1470,
+          "end": 1622
+        }
+      ],
+      "text": "L. Rev. (forthcoming) (manuscript at 14-19, 34-37); Yonatan Gelblum, The Myth That Agency Adjudications Cannot Address Constitutional Claims, 32 Geo."
+    },
+    {
+      "start": 4161.4,
+      "end": 4168.9,
+      "paragraph": 91,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1623,
+          "end": 1657
+        }
+      ],
+      "text": "Mason L. Rev. 223, 248-251 (2025)."
+    },
+    {
+      "start": 4168.9,
+      "end": 4180.6,
+      "paragraph": 92,
+      "ranges": [
+        {
+          "page": 43,
+          "start": 1658,
+          "end": 1814
+        },
+        {
+          "page": 44,
+          "start": 4,
+          "end": 13
+        }
+      ],
+      "text": "The Robison Court did not suggest that Congress lacks power to authorize or require administrative agencies to resolve constitutional challenges to federal statutes."
+    },
+    {
+      "start": 4180.6,
+      "end": 4197.25,
+      "paragraph": 92,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 15,
+          "end": 232
+        }
+      ],
+      "text": "Congress exercised that power when it enacted Section 511(a), which directs that “[t]he Secretary shall decide all questions of law and fact necessary to a decision by the Secretary under a” veterans’ benefits law."
+    },
+    {
+      "start": 4197.25,
+      "end": 4211.75,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 251,
+          "end": 457
+        }
+      ],
+      "text": "Petitioner errs in suggesting (Br. 24 ) that Congress assumed the VJRA would disable the VA from resolving constitutional issues bearing on the proper disposition of veterans ’ requests for benefits."
+    },
+    {
+      "start": 4211.75,
+      "end": 4229.025,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 459,
+          "end": 727
+        }
+      ],
+      "text": "To the contrary, the House Report explained that, under the bill proposed in the House, if a veteran alleges that a statute is unconstitutional, * * * the Administrator must take a position with respect to such a contention if it is necessary to a decision in a case."
+    },
+    {
+      "start": 4229.025,
+      "end": 4245.775,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 729,
+          "end": 979
+        }
+      ],
+      "text": "By requiring the Administrator to rule on such challenges, the Administra tor is fairly apprised of a matter which may become the subject of further judicial review and may reformulate or clarify the position of the agency on the particular question."
+    },
+    {
+      "start": 4245.775,
+      "end": 4248.35,
+      "paragraph": 93,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 980,
+          "end": 996
+        }
+      ],
+      "text": "House Report 27."
+    },
+    {
+      "start": 4248.35,
+      "end": 4258.15,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 997,
+          "end": 1154
+        }
+      ],
+      "text": "Adoption of petitioner’s view —that the Board is categorically barred from deciding constitutional challenges to statutes —would have startling consequences."
+    },
+    {
+      "start": 4258.15,
+      "end": 4273.75,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1155,
+          "end": 1411
+        }
+      ],
+      "text": "Petitioner appears to argue from the premise that the Board would be required to apply even flagran tly unconstitutional statutes, such as “a law limiting veterans’ benefits based on religion, or capping benefits for married women but not for married men.”"
+    },
+    {
+      "start": 4273.75,
+      "end": 4278.975,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1413,
+          "end": 1435
+        }
+      ],
+      "text": "Br. 30; see Br. 30-31."
+    },
+    {
+      "start": 4278.975,
+      "end": 4294.075,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 44,
+          "start": 1437,
+          "end": 1646
+        },
+        {
+          "page": 45,
+          "start": 4,
+          "end": 6
+        }
+      ],
+      "text": "And petitioner’s approach presumably would extend even to statutes that ha d been declared unconstitutional by this Court or by the Federal Circuit, so long as those statutes had not been repealed by Congress. d."
+    },
+    {
+      "start": 4294.075,
+      "end": 4315.8,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 7,
+          "end": 307
+        }
+      ],
+      "text": "Petitioner cites (Br. 3, 20) a VA regulation providing that, “[i]n the consideration of appeals and in its decisions, the Board is bound by applicable statutes, regulations of the Department of Veterans Affairs and precedent opinions of the General Counsel of the Department of Veterans Affairs.”"
+    },
+    {
+      "start": 4315.8,
+      "end": 4330.9,
+      "paragraph": 94,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 328,
+          "end": 552
+        }
+      ],
+      "text": "A statutory provision similarly states that the Board is “bound in its decisions by the regulations of the Department, instructions of the Secretary, and the precedent opinions of the chief legal officer of the Department.”"
+    },
+    {
+      "start": 4330.9,
+      "end": 4343.5,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 591,
+          "end": 769
+        }
+      ],
+      "text": "As explained above, however, Section 511(a) directs “the Secretary” to decide all legal questions that are relevant to the proper disposition of a veteran’s request for benefits."
+    },
+    {
+      "start": 4343.5,
+      "end": 4352.475,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 771,
+          "end": 914
+        }
+      ],
+      "text": "The statutory and regulatory provisions that circumscribe the Board’s authority do not call into question the power of the agency writ large."
+    },
+    {
+      "start": 4352.475,
+      "end": 4359.575,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 916,
+          "end": 1014
+        }
+      ],
+      "text": "Rather, those provisions simply confirm the Board’s subordinate status vis-à-vis VA leadership."
+    },
+    {
+      "start": 4359.575,
+      "end": 4379.5,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 1016,
+          "end": 1306
+        }
+      ],
+      "text": "Thus, if the VA’s General Counsel issued a precedent opinion stating his view as to the prop er resolution of a recurring constitutional issue, all Board members would be required to adhere to that view in resolving any benefits requests where the constitutional question was implicated."
+    },
+    {
+      "start": 4379.5,
+      "end": 4408.275,
+      "paragraph": 95,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 1308,
+          "end": 1768
+        }
+      ],
+      "text": "Because an “unconstitutional law is void, and is as no law,” Montgomery versus Louisiana, (quoting Ex parte Siebold, ), the regulation’s statement that “the Board is bound by applicable statutes,” 38 C.F.R. 20.105, would not preclude the Board from treating a federal statutory provision as unconstitutional if that treatment were consistent with relevant directives issued by higher-level VA officials."
+    },
+    {
+      "start": 4408.275,
+      "end": 4416.625,
+      "paragraph": 96,
+      "ranges": [
+        {
+          "page": 45,
+          "start": 1769,
+          "end": 1872
+        },
+        {
+          "page": 46,
+          "start": 4,
+          "end": 58
+        }
+      ],
+      "text": "For much the same reason, there is nothing odd about the VA Secretary ’s inability to appeal Board de-cisions to the Veterans Court."
+    },
+    {
+      "start": 4416.625,
+      "end": 4421.45,
+      "paragraph": 96,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 60,
+          "end": 82
+        }
+      ],
+      "text": "See 38 U.S.C. 7252(a)."
+    },
+    {
+      "start": 4421.45,
+      "end": 4427.05,
+      "paragraph": 96,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 84,
+          "end": 167
+        }
+      ],
+      "text": "The Board decides cases on the Secretary’s behalf and is bound by his instructions."
+    },
+    {
+      "start": 4427.05,
+      "end": 4432.9,
+      "paragraph": 96,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 169,
+          "end": 195
+        }
+      ],
+      "text": "38 U.S.C. 7104(a) and (c)."
+    },
+    {
+      "start": 4432.9,
+      "end": 4451.325,
+      "paragraph": 96,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 198,
+          "end": 452
+        }
+      ],
+      "text": "If the Board nevertheless issued a constitutional ruling with which the Secretary disagreed, the Secretary could order reconsideration through the Board’s chairman, who is “ directly responsible to the Secretary.” see 38 U.S.C. 7103."
+    },
+    {
+      "start": 4451.325,
+      "end": 4453.875,
+      "paragraph": 97,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 456,
+          "end": 478
+        }
+      ],
+      "text": "The pro-veteran canon"
+    },
+    {
+      "start": 4453.875,
+      "end": 4472.35,
+      "paragraph": 98,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 479,
+          "end": 778
+        }
+      ],
+      "text": "Petitioner additionally contends that, “[i]f this Court concludes that Section 511(a) is subject to multiple plausible readings, it should resolve that ambiguity by applying ‘the canon that provisions for benefits to members of the Armed Services are to be construed in the beneficiaries’ favor.’"
+    },
+    {
+      "start": 4472.35,
+      "end": 4474.5,
+      "paragraph": 98,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 779,
+          "end": 808
+        }
+      ],
+      "text": "” Br. 37."
+    },
+    {
+      "start": 4474.5,
+      "end": 4477.375,
+      "paragraph": 98,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 811,
+          "end": 856
+        }
+      ],
+      "text": "The legitimacy of that canon is questionable."
+    },
+    {
+      "start": 4477.375,
+      "end": 4482.2,
+      "paragraph": 98,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 917,
+          "end": 983
+        }
+      ],
+      "text": "(Kavanaugh, J., concurring); (Thomas, J., dissenting)."
+    },
+    {
+      "start": 4482.2,
+      "end": 4501.3,
+      "paragraph": 98,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 985,
+          "end": 1297
+        }
+      ],
+      "text": "And even assuming the pro-veteran canon remains in effect, it would apply only in circumstances where “competing interpretations ” of the statutory text “are equally plausible,” Arellano versus McDonough,, not when the text is merely “subject to multiple plausible readings,”."
+    },
+    {
+      "start": 4501.3,
+      "end": 4513.1,
+      "paragraph": 99,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 1298,
+          "end": 1478
+        }
+      ],
+      "text": "It would be particularly inappropriate to apply a proveteran canon in a manner that facilitates evasion of the specialized statutory scheme that governs requests for VA benefits."
+    },
+    {
+      "start": 4513.1,
+      "end": 4522.1,
+      "paragraph": 99,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 1480,
+          "end": 1614
+        }
+      ],
+      "text": "“The VA ’s adjudicatory ‘process is designed to function throughout with a high degree of informality and solicitude for the claimant."
+    },
+    {
+      "start": 4522.1,
+      "end": 4529.5,
+      "paragraph": 99,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 1615,
+          "end": 1786
+        }
+      ],
+      "text": "’ ” Henderson versus Shinseki; (describing features of the procedural scheme that reflect that solicitude)."
+    },
+    {
+      "start": 4529.5,
+      "end": 4542.325,
+      "paragraph": 99,
+      "ranges": [
+        {
+          "page": 46,
+          "start": 1788,
+          "end": 1863
+        },
+        {
+          "page": 47,
+          "start": 4,
+          "end": 131
+        }
+      ],
+      "text": "The statutory scheme demonstrates the political branches’ commitment to as-sisting veterans through the regular lawmaking process, without a need for a judicial “thumb on the scale” in veterans’ favor."
+    },
+    {
+      "start": 4542.325,
+      "end": 4545.275,
+      "paragraph": 99,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 159,
+          "end": 187
+        }
+      ],
+      "text": "(Kavanaugh, J., concurring)."
+    },
+    {
+      "start": 4545.275,
+      "end": 4555.525,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 188,
+          "end": 326
+        }
+      ],
+      "text": "Finally, it is far from clear that petitioner’s position in this case in fact reflects the pro -veteran interpretation of Section 511(a)."
+    },
+    {
+      "start": 4555.525,
+      "end": 4573.475,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 328,
+          "end": 602
+        }
+      ],
+      "text": "Petitioner’s argument that district-court review is available here is inextricably linked to his contention that the Board lacks authority to consider constitutional challenges to federal statutes, and that the merits of such challenges may be considered only by a court."
+    },
+    {
+      "start": 4573.475,
+      "end": 4593.7,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 604,
+          "end": 896
+        }
+      ],
+      "text": "The government, by contrast, reads Section 511(a) as requiring the agency to decide any constitutional issues that bear on the proper disposition of a veteran’s request for benefits, while channeling all judicial review of those decisions through the Veterans Court and the Federal Circuit."
+    },
+    {
+      "start": 4593.7,
+      "end": 4602.325,
+      "paragraph": 100,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 899,
+          "end": 1042
+        }
+      ],
+      "text": "There is no evident basis for concluding that the former approach would better serve the interests of veterans ’ benefits claimants as a group."
+    },
+    {
+      "start": 4602.325,
+      "end": 4610.7,
+      "paragraph": 101,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1046,
+          "end": 1141
+        }
+      ],
+      "text": "Implied-Preclusion Principles Reinforce The Most Natural Understanding Of Section 511(a)’s Text"
+    },
+    {
+      "start": 4610.7,
+      "end": 4624.75,
+      "paragraph": 102,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1142,
+          "end": 1340
+        }
+      ],
+      "text": "As noted above, the Court can decide this case by simply interpreting and applying Section 511(a), without resort to the Thunder Basin factors that the Court employs in implied-preclusion cases."
+    },
+    {
+      "start": 4624.75,
+      "end": 4654.725,
+      "paragraph": 102,
+      "ranges": [
+        {
+          "page": 47,
+          "start": 1342,
+          "end": 1810
+        },
+        {
+          "page": 48,
+          "start": 4,
+          "end": 11
+        }
+      ],
+      "text": "In applying express preclusion provision s, however, the Court has sometimes consulted th ose factors. for example, McNary versus Haitian Refugee Ctr., (describing claims as “collateral challenges” and discussing the availability of “meaningful judicial review”); Board of Governors of the Fed. Reserve Sys. versus MCorp Fin., Inc., (discussing the availability of “a meaningful and adequate opportunity for judicial re-view”)."
+    },
+    {
+      "start": 4654.725,
+      "end": 4666.15,
+      "paragraph": 102,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 13,
+          "end": 166
+        }
+      ],
+      "text": "To the extent they are relevant here, all three of the Thunder Basin factors reinforce the most natural understanding of Section 511(a) ’s plain text."
+    },
+    {
+      "start": 4666.15,
+      "end": 4669.15,
+      "paragraph": 103,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 170,
+          "end": 196
+        }
+      ],
+      "text": "Meaningful judicial review"
+    },
+    {
+      "start": 4669.15,
+      "end": 4679.175,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 197,
+          "end": 376
+        }
+      ],
+      "text": "The first Thunder Basin factor, whether “a finding of preclusion could foreclose all meaningful judicial review,”, squarely supports preclusion of this suit."
+    },
+    {
+      "start": 4679.175,
+      "end": 4688.975,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 378,
+          "end": 531
+        }
+      ],
+      "text": "Even where district -court review is unavailable, “[r]eview of agency action in a court of appeals can alone ‘meaningfully address ’ a party ’s claims.”"
+    },
+    {
+      "start": 4688.975,
+      "end": 4693.8,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 533,
+          "end": 617
+        }
+      ],
+      "text": "Axon, ( quoting Thunder Basin, ) (brackets omitted)."
+    },
+    {
+      "start": 4693.8,
+      "end": 4703.275,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 619,
+          "end": 756
+        }
+      ],
+      "text": "The VJRA provides for review of claims like petitioner’s in the non-Article I II Veterans Court and then the Article III Federal Circuit."
+    },
+    {
+      "start": 4703.275,
+      "end": 4708.125,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 758,
+          "end": 783
+        }
+      ],
+      "text": "See 38 U.S.C. 7261, 7292."
+    },
+    {
+      "start": 4708.125,
+      "end": 4720.225,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 786,
+          "end": 969
+        }
+      ],
+      "text": "In fact, those tribunals have already addressed and rejected the same constitutional challenges to Section 5313 that petitioner has asserted here. for example, Hall versus West, 16 Vet."
+    },
+    {
+      "start": 4720.225,
+      "end": 4723.725,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 979,
+          "end": 1103
+        }
+      ],
+      "text": "(Tbl.),, aff ’d, (Tbl.)."
+    },
+    {
+      "start": 4723.725,
+      "end": 4740.625,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1104,
+          "end": 1367
+        }
+      ],
+      "text": "In Elgin, this Court held that the CSRA provides meaningful judicial review of federal employees’ constitutional challenges to statutes because “ the CSRA provides review in the Federal Circuit, an Article III court fully competent to adjudicate [those] claims.”"
+    },
+    {
+      "start": 4740.625,
+      "end": 4750.825,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1387,
+          "end": 1549
+        }
+      ],
+      "text": "The VJRA likewise authorizes ultimate Federal Circuit review of any constitutional issue that is relevant to the disposition of a veteran’s claim for benefits."
+    },
+    {
+      "start": 4750.825,
+      "end": 4755.425,
+      "paragraph": 104,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1550,
+          "end": 1569
+        }
+      ],
+      "text": "See 38 U.S.C. 7292."
+    },
+    {
+      "start": 4755.425,
+      "end": 4764.675,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1570,
+          "end": 1697
+        }
+      ],
+      "text": "It is irrelevant for this purpose that petitioner deems (Br. 30, 42) the Board’s review process to be too “long” and “slow.”"
+    },
+    {
+      "start": 4764.675,
+      "end": 4772.7,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1699,
+          "end": 1826
+        }
+      ],
+      "text": "The Board statistics he cites (Br. 30) appear to reflect temporary changes to the Board’s docket rather than long-term trends."
+    },
+    {
+      "start": 4772.7,
+      "end": 4783.75,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 48,
+          "start": 1828,
+          "end": 1852
+        },
+        {
+          "page": 49,
+          "start": 4,
+          "end": 76
+        }
+      ],
+      "text": "See Bd. of Veterans’ Ap-peals, Annual Report: Fiscal Year (FY) 2024, at 13-14 & fig. 5 (2025)."
+    },
+    {
+      "start": 4783.75,
+      "end": 4802.6,
+      "paragraph": 105,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 78,
+          "end": 355
+        }
+      ],
+      "text": "And requiring the VA to defend against constitutional challenges to its benefits statutes in district courts and courts of appeals around the country, instead of channeling such claims to a single, specialized court of appeals, would increase the agency’s litigation burdens."
+    },
+    {
+      "start": 4802.6,
+      "end": 4805.7,
+      "paragraph": 106,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 359,
+          "end": 394
+        }
+      ],
+      "text": "Collateral nature of the challenge"
+    },
+    {
+      "start": 4805.7,
+      "end": 4815.6,
+      "paragraph": 107,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 395,
+          "end": 557
+        }
+      ],
+      "text": "Constitutional claims like petitioner’s are also not “wholly ‘collateral’ ” to the VJRA’s review provisions. ( citation omitted)."
+    },
+    {
+      "start": 4815.6,
+      "end": 4829.95,
+      "paragraph": 107,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 560,
+          "end": 756
+        }
+      ],
+      "text": "To the contrary, petitioner’s challenge to the constitutionality of Section 5313 is “the vehicle by which” he seeks to undo the VA’s reduction of his veteran’s benefits pursuant to that statute."
+    },
+    {
+      "start": 4829.95,
+      "end": 4841.625,
+      "paragraph": 107,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 782,
+          "end": 939
+        }
+      ],
+      "text": "If Section 5313 were found to be unconstitutional, the VA could not lawfully apply it to petitioner, and he would receive benefit payments at a higher rate."
+    },
+    {
+      "start": 4841.625,
+      "end": 4853.175,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 959,
+          "end": 1131
+        }
+      ],
+      "text": "Reductions of benefits are “precisely the type of * * * action regularly adjudicated by” the Board, the Veterans Court, “and the Federal Circuit within the [VJRA] scheme.”"
+    },
+    {
+      "start": 4853.175,
+      "end": 4872.475,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1158,
+          "end": 1501
+        }
+      ],
+      "text": "While proceedings in those tribunals often involve factual disputes about veterans’ disabilities and “similar ‘medical, legal, and other technical questions,’ ”, that does not mean that broader constitutional questions directly affecting veterans’ entitlement to benefits are collateral to the review scheme."
+    },
+    {
+      "start": 4872.475,
+      "end": 4887.525,
+      "paragraph": 108,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1503,
+          "end": 1665
+        }
+      ],
+      "text": "As noted above, the VJRA expressly contemplates that challenges to the validity of statutes will be resolved within that framework. for example, 38 U.S.C. 7292(c)."
+    },
+    {
+      "start": 4887.525,
+      "end": 4894.725,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1666,
+          "end": 1747
+        }
+      ],
+      "text": "Although petitioner likens (Br. 43) this case to Axon, the comparison is inapt."
+    },
+    {
+      "start": 4894.725,
+      "end": 4919.65,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 49,
+          "start": 1749,
+          "end": 1829
+        },
+        {
+          "page": 50,
+          "start": 4,
+          "end": 305
+        }
+      ],
+      "text": "In Axon, the respondents in two agency enforcement proceedings sued the relevant agencies in federal district court; both respondents alleged that the agencies’ administrative law judges were unconstitutionally insulated from removal, and one respondent challenged the consolidation of prosecutorial and adjudicatory functions in a single agency. -184."
+    },
+    {
+      "start": 4919.65,
+      "end": 4934.1,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 307,
+          "end": 549
+        }
+      ],
+      "text": "In holding those claims to be collateral under Thunder Basin, this Court emphasized that the claims “ challeng [ed] the [agencies’] power to proceed at all, rather than actions taken in the agency proceedings.” see Free Enter."
+    },
+    {
+      "start": 4934.1,
+      "end": 4935.725,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 550,
+          "end": 569
+        }
+      ],
+      "text": "Fund versus Public Co."
+    },
+    {
+      "start": 4935.725,
+      "end": 4941.6,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 570,
+          "end": 669
+        }
+      ],
+      "text": "Accounting Oversight Bd., (categorizing similar claims as collateral )."
+    },
+    {
+      "start": 4941.6,
+      "end": 4955.225,
+      "paragraph": 109,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 671,
+          "end": 848
+        }
+      ],
+      "text": "Here, by contrast, petitioner challenges not the VA’s power to adjudicate benefits claims in general, but the reduction of his own veteran’s benefits pursuant to Section 5313."
+    },
+    {
+      "start": 4955.225,
+      "end": 4970.0,
+      "paragraph": 110,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1589,
+          "end": 1827
+        }
+      ],
+      "text": "Footnote 2: In any event, this Court has suggested that Section 511(a) would preclude district -court jurisdiction over even collateral constitutional challenges to agency procedures. but.",
+      "footnote": "2"
+    },
+    {
+      "start": 4970.0,
+      "end": 4973.85,
+      "paragraph": 110,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1829,
+          "end": 1893
+        }
+      ],
+      "text": "The Court need not resolve that question in this case, however.",
+      "footnote": "2"
+    },
+    {
+      "start": 4973.85,
+      "end": 4975.95,
+      "paragraph": 110,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1892,
+          "end": 1893
+        }
+      ],
+      "text": "End footnote 2.",
+      "transition": true,
+      "footnote": "2"
+    },
+    {
+      "start": 4975.95,
+      "end": 4978.525,
+      "paragraph": 111,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 854,
+          "end": 870
+        }
+      ],
+      "text": "Agency expertise"
+    },
+    {
+      "start": 4978.525,
+      "end": 4986.7,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 871,
+          "end": 985
+        }
+      ],
+      "text": "For purposes of the final Thunder Basin factor, petitioner’s claim does not lie “outside the agency’s expertise.”"
+    },
+    {
+      "start": 4986.7,
+      "end": 4989.95,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1005,
+          "end": 1041
+        }
+      ],
+      "text": "Here too, Elgin is closely on point."
+    },
+    {
+      "start": 4989.95,
+      "end": 5008.725,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1043,
+          "end": 1334
+        }
+      ],
+      "text": "In that case, the plaintiffs contended that their claims should not be channeled into the CSRA review system because the MSPB lack s expertise over constitutional challenges to statutes (there, laws barring from federal employment men who had failed to register for the Selective Service )."
+    },
+    {
+      "start": 5008.725,
+      "end": 5024.975,
+      "paragraph": 112,
+      "ranges": [
+        {
+          "page": 50,
+          "start": 1370,
+          "end": 1584
+        }
+      ],
+      "text": "This Court rejected that argument, noting that “the challenged statute may be one that the MSPB regularly construes,” and that “the MSPB can apply its expertise” to “the many threshold questions that may accompany"
+    },
+    {
+      "start": 5024.975,
+      "end": 5032.1,
+      "paragraph": 113,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 4,
+          "end": 96
+        }
+      ],
+      "text": "a constitutional claim ” and “may obviate the need to address the constitutional challenge.”"
+    },
+    {
+      "start": 5032.1,
+      "end": 5035.175,
+      "paragraph": 114,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 113,
+          "end": 153
+        }
+      ],
+      "text": "That reasoning is fully applicable here."
+    },
+    {
+      "start": 5035.175,
+      "end": 5050.325,
+      "paragraph": 114,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 155,
+          "end": 333
+        }
+      ],
+      "text": "Section 5313 is a statute that the VA regularly construes and applies: a Westlaw search for Board decisions citing 38 U.S.C. 5313 generates more than 1300 decisions since 1991."
+    },
+    {
+      "start": 5050.325,
+      "end": 5063.475,
+      "paragraph": 114,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 334,
+          "end": 542
+        }
+      ],
+      "text": "And such cases often present other questions whose resolution may obviate the need to resolve a challenge to the statute’s constitutionality or that otherwise bear on the veteran’s entitlement to benefits."
+    },
+    {
+      "start": 5063.475,
+      "end": 5087.15,
+      "paragraph": 114,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 544,
+          "end": 983
+        }
+      ],
+      "text": "For example, there may be a dispute over whether the veteran is incarcerated in a “ penal institution or correctional facility” within the meaning of Section 5313. for example, Philbrook versus McDonough, (holding that a state mental institution does not count); Wanless versus Shinseki, (holding that a privately owned prison does count)."
+    },
+    {
+      "start": 5087.15,
+      "end": 5092.85,
+      "paragraph": 115,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 984,
+          "end": 1065
+        }
+      ],
+      "text": "The Board would likely have expertise to apply to many constitutional challenges."
+    },
+    {
+      "start": 5092.85,
+      "end": 5113.2,
+      "paragraph": 115,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1068,
+          "end": 1386
+        }
+      ],
+      "text": "For example, resolving an equal-protection claim like petitioner’s would entail an assessment of the government’s interest in reducing benefits for incarcerated veterans. for example, Hall, (finding the governmental interests supporting Section 5313 sufficient under rational-basis review)."
+    },
+    {
+      "start": 5113.2,
+      "end": 5123.775,
+      "paragraph": 115,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1389,
+          "end": 1531
+        }
+      ],
+      "text": "The Board’s longstanding familiarity with Section 5313, and with the veterans’ benefits system in general, would contribute to that inquiry."
+    },
+    {
+      "start": 5123.775,
+      "end": 5133.1,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1532,
+          "end": 1662
+        }
+      ],
+      "text": "Constitutional claims like petitioner’s thus are deeply “intertwined with or embedded in matters on which” the agency is “expert.”"
+    },
+    {
+      "start": 5133.1,
+      "end": 5146.35,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 51,
+          "start": 1689,
+          "end": 1849
+        },
+        {
+          "page": 52,
+          "start": 4,
+          "end": 66
+        }
+      ],
+      "text": "And while Board members are not typically experts in constitutional law more generally, the statut ory scheme includes mechanisms by which Board members may be guided by other federal officials who possess that expertise."
+    },
+    {
+      "start": 5146.35,
+      "end": 5168.425,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 68,
+          "end": 340
+        }
+      ],
+      "text": "The VA may “require the opinion of the Attorney General on any question of law arising in the administration of the Department.” for example, Constitutionality of Section 7(b)(3) of the Emergency Veterans’ Job Training Act of 1983, 13 Op. O.L.C. 31 (1989)."
+    },
+    {
+      "start": 5168.425,
+      "end": 5175.625,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 342,
+          "end": 437
+        }
+      ],
+      "text": "And Board members may obtain, and are bound by, precedent opinions of the VA’s general counsel."
+    },
+    {
+      "start": 5175.625,
+      "end": 5194.45,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 439,
+          "end": 634
+        }
+      ],
+      "text": "See 38 U.S.C. 7104(c); 38 C.F.R. 20.906(c); for example, Constitutionality of Retroactive Application of Proposed Legislation to Limit Time to Claim Insurance Proceeds, VA Op. Gen. Couns."
+    },
+    {
+      "start": 5194.45,
+      "end": 5195.35,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 635,
+          "end": 640
+        }
+      ],
+      "text": "Prec."
+    },
+    {
+      "start": 5195.35,
+      "end": 5197.475,
+      "paragraph": 116,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 641,
+          "end": 682
+        }
+      ],
+      "text": "5-2000."
+    },
+    {
+      "start": 5197.475,
+      "end": 5199.45,
+      "paragraph": 117,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 683,
+          "end": 693
+        }
+      ],
+      "text": "CONCLUSION"
+    },
+    {
+      "start": 5199.45,
+      "end": 5203.075,
+      "paragraph": 118,
+      "ranges": [
+        {
+          "page": 52,
+          "start": 694,
+          "end": 751
+        }
+      ],
+      "text": "The judgment of the court of appeals should be affirmed."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 1,
+      "matchedWords": 2,
+      "expectedWords": 2,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 2,
+      "matchedWords": 41,
+      "expectedWords": 41,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 3,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 9,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 10,
+      "matchedWords": 74,
+      "expectedWords": 74,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 11,
+      "matchedWords": 5,
+      "expectedWords": 5,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 12,
+      "matchedWords": 16,
+      "expectedWords": 16,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 13,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 14,
+      "matchedWords": 74,
+      "expectedWords": 74,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 15,
+      "matchedWords": 115,
+      "expectedWords": 115,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 16,
+      "matchedWords": 45,
+      "expectedWords": 45,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 17,
+      "matchedWords": 134,
+      "expectedWords": 134,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 18,
+      "matchedWords": 88,
+      "expectedWords": 88,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 19,
+      "matchedWords": 68,
+      "expectedWords": 68,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 20,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 21,
+      "matchedWords": 2,
+      "expectedWords": 2,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 22,
+      "matchedWords": 77,
+      "expectedWords": 77,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 23,
+      "matchedWords": 83,
+      "expectedWords": 83,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 24,
+      "matchedWords": 170,
+      "expectedWords": 170,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 25,
+      "matchedWords": 135,
+      "expectedWords": 135,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 26,
+      "matchedWords": 154,
+      "expectedWords": 154,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 27,
+      "matchedWords": 104,
+      "expectedWords": 104,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 28,
+      "matchedWords": 5,
+      "expectedWords": 5,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 29,
+      "matchedWords": 49,
+      "expectedWords": 49,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 30,
+      "matchedWords": 29,
+      "expectedWords": 29,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 31,
+      "matchedWords": 53,
+      "expectedWords": 53,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 32,
+      "matchedWords": 84,
+      "expectedWords": 84,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 33,
+      "matchedWords": 151,
+      "expectedWords": 151,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 34,
+      "matchedWords": 203,
+      "expectedWords": 203,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 35,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 36,
+      "matchedWords": 138,
+      "expectedWords": 138,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 37,
+      "matchedWords": 88,
+      "expectedWords": 88,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 38,
+      "matchedWords": 123,
+      "expectedWords": 123,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 39,
+      "matchedWords": 130,
+      "expectedWords": 130,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 40,
+      "matchedWords": 139,
+      "expectedWords": 139,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 41,
+      "matchedWords": 96,
+      "expectedWords": 96,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 42,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 43,
+      "matchedWords": 26,
+      "expectedWords": 26,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 44,
+      "matchedWords": 83,
+      "expectedWords": 83,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 45,
+      "matchedWords": 146,
+      "expectedWords": 146,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 46,
+      "matchedWords": 106,
+      "expectedWords": 106,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 47,
+      "matchedWords": 58,
+      "expectedWords": 58,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 48,
+      "matchedWords": 192,
+      "expectedWords": 192,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 49,
+      "matchedWords": 84,
+      "expectedWords": 84,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 50,
+      "matchedWords": 98,
+      "expectedWords": 98,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 51,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 52,
+      "matchedWords": 22,
+      "expectedWords": 22,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 53,
+      "matchedWords": 64,
+      "expectedWords": 64,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 54,
+      "matchedWords": 8,
+      "expectedWords": 8,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 55,
+      "matchedWords": 91,
+      "expectedWords": 91,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 56,
+      "matchedWords": 137,
+      "expectedWords": 137,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 57,
+      "matchedWords": 99,
+      "expectedWords": 99,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 58,
+      "matchedWords": 96,
+      "expectedWords": 96,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 59,
+      "matchedWords": 9,
+      "expectedWords": 9,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 60,
+      "matchedWords": 91,
+      "expectedWords": 91,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 61,
+      "matchedWords": 18,
+      "expectedWords": 18,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 62,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 63,
+      "matchedWords": 237,
+      "expectedWords": 237,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 64,
+      "matchedWords": 118,
+      "expectedWords": 118,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 65,
+      "matchedWords": 53,
+      "expectedWords": 53,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 66,
+      "matchedWords": 104,
+      "expectedWords": 104,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 67,
+      "matchedWords": 183,
+      "expectedWords": 183,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 68,
+      "matchedWords": 340,
+      "expectedWords": 340,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 69,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 70,
+      "matchedWords": 497,
+      "expectedWords": 497,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 71,
+      "matchedWords": 422,
+      "expectedWords": 422,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 72,
+      "matchedWords": 65,
+      "expectedWords": 65,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 73,
+      "matchedWords": 5,
+      "expectedWords": 5,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 74,
+      "matchedWords": 49,
+      "expectedWords": 49,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 75,
+      "matchedWords": 74,
+      "expectedWords": 74,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 76,
+      "matchedWords": 151,
+      "expectedWords": 151,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 77,
+      "matchedWords": 11,
+      "expectedWords": 11,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 78,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 79,
+      "matchedWords": 163,
+      "expectedWords": 163,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 80,
+      "matchedWords": 56,
+      "expectedWords": 56,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 81,
+      "matchedWords": 249,
+      "expectedWords": 249,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 82,
+      "matchedWords": 284,
+      "expectedWords": 284,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 83,
+      "matchedWords": 179,
+      "expectedWords": 179,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 84,
+      "matchedWords": 162,
+      "expectedWords": 162,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 85,
+      "matchedWords": 313,
+      "expectedWords": 313,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 86,
+      "matchedWords": 116,
+      "expectedWords": 116,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 87,
+      "matchedWords": 122,
+      "expectedWords": 122,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 88,
+      "matchedWords": 7,
+      "expectedWords": 7,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 89,
+      "matchedWords": 162,
+      "expectedWords": 162,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 90,
+      "matchedWords": 267,
+      "expectedWords": 267,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 91,
+      "matchedWords": 347,
+      "expectedWords": 347,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 92,
+      "matchedWords": 59,
+      "expectedWords": 59,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 93,
+      "matchedWords": 121,
+      "expectedWords": 121,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 94,
+      "matchedWords": 187,
+      "expectedWords": 187,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 95,
+      "matchedWords": 178,
+      "expectedWords": 178,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 96,
+      "matchedWords": 93,
+      "expectedWords": 93,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 97,
+      "matchedWords": 4,
+      "expectedWords": 4,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 98,
+      "matchedWords": 102,
+      "expectedWords": 102,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 99,
+      "matchedWords": 94,
+      "expectedWords": 94,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 100,
+      "matchedWords": 135,
+      "expectedWords": 135,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 101,
+      "matchedWords": 14,
+      "expectedWords": 14,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 102,
+      "matchedWords": 118,
+      "expectedWords": 118,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 103,
+      "matchedWords": 3,
+      "expectedWords": 3,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 104,
+      "matchedWords": 188,
+      "expectedWords": 188,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 105,
+      "matchedWords": 106,
+      "expectedWords": 106,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 106,
+      "matchedWords": 5,
+      "expectedWords": 5,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 107,
+      "matchedWords": 79,
+      "expectedWords": 79,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 108,
+      "matchedWords": 94,
+      "expectedWords": 94,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 109,
+      "matchedWords": 138,
+      "expectedWords": 138,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 110,
+      "matchedWords": 41,
+      "expectedWords": 41,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 111,
+      "matchedWords": 2,
+      "expectedWords": 2,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 112,
+      "matchedWords": 105,
+      "expectedWords": 105,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 113,
+      "matchedWords": 13,
+      "expectedWords": 13,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 114,
+      "matchedWords": 122,
+      "expectedWords": 122,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 115,
+      "matchedWords": 73,
+      "expectedWords": 73,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 116,
+      "matchedWords": 157,
+      "expectedWords": 157,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 117,
+      "matchedWords": 1,
+      "expectedWords": 1,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 118,
+      "matchedWords": 10,
+      "expectedWords": 10,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "02d563126f5c7b6632f64ec0433f73821a57c26d1a698137808a2b55a3d692bb"
+}

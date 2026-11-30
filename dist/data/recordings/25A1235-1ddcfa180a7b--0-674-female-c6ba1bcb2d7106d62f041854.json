@@ -1,0 +1,178 @@
+{
+  "version": "1ebfbbe2c6eb421d",
+  "duration": 64.875,
+  "voice": "af_sky",
+  "audioSha256": "a666662855ebdbab100154f796213942b0e7a01964c02e2e3efd37c2c4ba4df2",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 779,
+          "end": 849
+        }
+      ],
+      "text": "Edward Busby’s expert concluded that Busby is intellectually disabled."
+    },
+    {
+      "start": 4.6,
+      "end": 6.4,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 850,
+          "end": 872
+        }
+      ],
+      "text": "Texas’s expert agreed."
+    },
+    {
+      "start": 6.4,
+      "end": 14.85,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 873,
+          "end": 1022
+        }
+      ],
+      "text": "Recognizing the constitutional implications of that assessment, Texas joined Busby in asking the Texas courts to find Busby ineligible for execution."
+    },
+    {
+      "start": 14.85,
+      "end": 22.15,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1023,
+          "end": 1141
+        }
+      ],
+      "text": "After the Texas courts refused, Texas changed its mind, opting to proceed with the execution it once tried to abandon."
+    },
+    {
+      "start": 22.15,
+      "end": 25.825,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1142,
+          "end": 1198
+        }
+      ],
+      "text": "The Fifth Circuit then temporarily stayed the execution."
+    },
+    {
+      "start": 25.825,
+      "end": 35.125,
+      "paragraph": 0,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1199,
+          "end": 1339
+        }
+      ],
+      "text": "This was a modest, responsible step taken to allow that court to determine whether Busby is entitled to habeas relief before it is too late."
+    },
+    {
+      "start": 35.125,
+      "end": 39.75,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1340,
+          "end": 1408
+        }
+      ],
+      "text": "Today, the Court finds itself unable to tolerate even a brief delay."
+    },
+    {
+      "start": 39.75,
+      "end": 53.125,
+      "paragraph": 1,
+      "ranges": [
+        {
+          "page": 0,
+          "start": 1409,
+          "end": 1507
+        },
+        {
+          "page": 1,
+          "start": 44,
+          "end": 163
+        }
+      ],
+      "text": "Lifting the Fifth Circuit’s stay, the Court grants emergency relief to ensure that Texas’s current inclination (that it must execute Busby tonight) wins out over its former one (that it could not execute Busby at all)."
+    },
+    {
+      "start": 53.125,
+      "end": 57.275,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 164,
+          "end": 219
+        }
+      ],
+      "text": "In capital cases, we rarely intervene to preserve life."
+    },
+    {
+      "start": 57.275,
+      "end": 62.65,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 220,
+          "end": 319
+        }
+      ],
+      "text": "I cannot understand the Court’s rush to extinguish it, much less in the circumstances of this case."
+    },
+    {
+      "start": 62.65,
+      "end": 64.525,
+      "paragraph": 2,
+      "ranges": [
+        {
+          "page": 1,
+          "start": 320,
+          "end": 344
+        }
+      ],
+      "text": "With respect, I dissent."
+    }
+  ],
+  "coverage": [
+    {
+      "paragraph": 0,
+      "matchedWords": 88,
+      "expectedWords": 88,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 1,
+      "matchedWords": 50,
+      "expectedWords": 50,
+      "coverage": 1.0
+    },
+    {
+      "paragraph": 2,
+      "matchedWords": 31,
+      "expectedWords": 31,
+      "coverage": 1.0
+    }
+  ],
+  "alignmentMethod": "synthesis-word-durations",
+  "timingEvidenceSha256": "eb4a84c2ce1adc6f30dee7e533d18445f32275845cf9d338bc67d7600a4e4cef"
+}
