@@ -1767,13 +1767,35 @@ function refreshSearchResults(input){
 }
 
 function officialTranscriptTurns(id,data){
- const d=ds(id),c=contextCase(id),turns=[],declaredNames=[...data.pages.slice(0,4).map(p=>p.text).join('\n').matchAll(/\b([A-Z][A-Za-z .’'-]+), ESQ\./g)].map(m=>titleCaseLabel(m[1].trim().toLowerCase()).replace(/\bMc([a-z])/g,(_,ch)=>'Mc'+ch.toUpperCase()));let current=null,finished=false;
+ const d=ds(id),c=contextCase(id),turns=[],declaredNames=[...data.pages.slice(0,4).map(p=>p.text).join('\n').matchAll(/\b([A-Z][A-Za-z .’'-]+), ESQ\./g)].map(m=>titleCaseLabel(m[1].trim().toLowerCase()).replace(/\bMc([a-z])/g,(_,ch)=>'Mc'+ch.toUpperCase()));
+ let current=null,finished=false;
+ const flush=(page,value,map)=>{
+  if(!current||!value.trim())return;
+  const normalized=normalizeReadingTypography(value,map),key=id+':'+page+':turn:'+turns.length+':'+current.parts.length;
+  displayMaps.set(key,normalized.map);current.parts.push({page,text:normalized.text,map:normalized.map,key});
+ };
  for(let page=0;page<data.pages.length&&!finished;page++){
-  const raw=data.pages[page].text.replace(/(?:^[ \t]*\d+[ \t]*\n){20,}[ \t]*\d+[ \t]*(?=\n|$)/gm,m=>m.replace(/[^\n]/g,' ')).replace(/^[ \t]*(?:Official - Subject to Final Review|Heritage Reporting Corporation|(?:ORAL ARGUMENT OF|REBUTTAL (?:ORAL )?ARGUMENT OF|ON BEHALF OF)[^\n]*)[ \t]*$/gm,m=>' '.repeat(m.length)),cleaned=readingText(raw,id,page,data);let text=cleaned.text;const close=text.search(/\(Whereupon,[\s\S]*?case was submitted\./i);if(close>=0){text=text.slice(0,close);finished=true;}
-  const pattern=/(?:^|\n\n)((?:(?:CHIEF )?JUSTICE|MR\.|MS\.|MRS\.|GENERAL)\s+[A-Z][A-Za-z .’'–-]*):\s*/g;
-  const matches=[...text.matchAll(pattern)];
-  const add=(start,end)=>{if(!current||end<=start)return;for(const part of text.slice(start,end).matchAll(/[^\n]+(?:\n(?!\n)[^\n]+)*/g)){const value=part[0].trim();if(!value||/^(?:ORAL ARGUMENT OF|REBUTTAL ARGUMENT OF|ON BEHALF OF|FOR THE UNITED STATES|AS AMICUS CURIAE|SUPPORTING THE)\b/.test(value))continue;const trim=part.index+part[0].indexOf(value),map=cleaned.map.slice(start+trim,start+trim+value.length),key=id+':'+page+':turn:'+turns.length+':'+current.parts.length;displayMaps.set(key,map);current.parts.push({page,text:value,map,key})}};
-  if(matches.length){add(0,matches[0].index);for(let i=0;i<matches.length;i++){const m=matches[i],label=m[1],surname=label.replace(/^(?:(?:CHIEF )?JUSTICE|MR\.|MS\.|MRS\.|GENERAL)\s+/,'').trim().toUpperCase(),person=Object.keys(profiles).find(n=>n.toUpperCase().replace(/, JR\.$/,'').endsWith(' '+surname))||(c.advocates||[]).find(a=>a.name.toUpperCase().endsWith(' '+surname))?.name||declaredNames.find(n=>n.toUpperCase().endsWith(' '+surname));current={speaker:person?(person===person.toUpperCase()?titleCaseLabel(person.toLowerCase()):person):titleCaseLabel(label.toLowerCase()),justice:/JUSTICE/.test(label),parts:[]};turns.push(current);add(m.index+m[0].length,matches[i+1]?.index??text.length)}}else add(0,text.length);
+  const raw=data.pages[page].text,lines=[...raw.matchAll(/[^\n]+/g)];let value='',map=[];
+  for(let i=0;i<lines.length;i++){
+   const source=lines[i],leading=source[0].match(/^\s*/)[0].length;let text=source[0].trim(),at=source.index+leading;
+   if(!text||/^\d+$/.test(text)||/^(?:Official - Subject to Final Review|Heritage Reporting Corporation)$/.test(text))continue;
+   const number=text.match(/^\d{1,2}\s+/);if(number){at+=number[0].length;text=text.slice(number[0].length);}
+   if(/^\(Whereupon,|^\(The case is submitted\./i.test(text)){finished=true;break;}
+   if(/^(?:ORAL ARGUMENT OF|REBUTTAL (?:ORAL )?ARGUMENT OF|ON BEHALF OF|FOR THE UNITED STATES|AS AMICUS CURIAE|SUPPORTING THE|P R O C E E D I N G S)\b/.test(text)||/^\(\d{1,2}:\d{2}\s*[ap]\.m\.\)$/.test(text))continue;
+   // Find turns in the source lines before paragraph/heading inference can join them.
+   const speaker=text.match(/^((?:(?:CHIEF )?JUSTICE|MR\.|MS\.|MRS\.|GENERAL)\s+[A-Z][A-Za-z .’'–-]*):\s*/);
+   if(speaker){
+    flush(page,value,map);value='';map=[];
+    const label=speaker[1],surname=label.replace(/^(?:(?:CHIEF )?JUSTICE|MR\.|MS\.|MRS\.|GENERAL)\s+/,'').trim().toUpperCase();
+    const person=Object.keys(profiles).find(n=>n.toUpperCase().replace(/, JR\.$/,'').endsWith(' '+surname))||(c.advocates||[]).find(a=>a.name.toUpperCase().endsWith(' '+surname))?.name||declaredNames.find(n=>n.toUpperCase().endsWith(' '+surname));
+    current={speaker:person?(person===person.toUpperCase()?titleCaseLabel(person.toLowerCase()):person):titleCaseLabel(label.toLowerCase()),justice:/JUSTICE/.test(label),parts:[]};turns.push(current);
+    at+=speaker[0].length;text=text.slice(speaker[0].length);
+   }
+   if(!current||!text)continue;
+   if(value){value+=' ';map.push(Math.max(0,at-1));}
+   value+=text;map.push(...Array.from({length:text.length},(_,n)=>at+n));
+  }
+  flush(page,value,map);
  }
  return turns;
 }
