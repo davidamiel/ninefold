@@ -38,6 +38,8 @@ jobs:
           node scripts/check_startup.mjs
           node scripts/check_account_sync.mjs
           node scripts/check_recorded_audio.mjs
+          node scripts/check_argument_timing.mjs
+          node scripts/check_case_records.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

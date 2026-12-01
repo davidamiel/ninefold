@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build_startup.mjs && node scripts/build_firebase.mjs && node scripts/build_content_version.mjs && python3 scripts/build_site.py"
+    "build": "node scripts/build_startup.mjs && node scripts/build_firebase.mjs && node scripts/build_content_version.mjs && python3 scripts/build_site.py",
+    "check": "python3 scripts/check_term_reader.py && python3 scripts/check_orders.py && node scripts/check_emergency_docket.mjs && node scripts/check_startup.mjs && node scripts/check_account_sync.mjs && node scripts/check_recorded_audio.mjs && node scripts/check_argument_timing.mjs && node scripts/check_case_records.mjs",
+    "check:release": "node scripts/check_pages_artifact.mjs"
   },
   "dependencies": {
     "esbuild": "0.28.2",

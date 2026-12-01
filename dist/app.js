@@ -1,3 +1,4 @@
+import {normalizeCaseReference,selectAppendixPages,appendixPage as caseAppendixPage} from './case-records.js';
 import {reconcileLibrary} from './account-sync.js';
 import {updatePlaybackView} from './playback-view.js';
 import {homeContent,renderHome,renderFeature} from './homepage.js';
@@ -572,6 +573,7 @@ function citationRanges(text,id,page,map,reviewed=[]) {
       if(resolved)hit={...hit,canonical:resolved.canonical};
     }
     const referencePage=hit.referencePage??page,referenceOffset=hit.referenceOffset??map?.[hit.start]??hit.start,label=hit.fullLabel||hit.label;
+    hit=normalizeCaseReference(hit);
     const key=[hit.type,id,referencePage,referenceOffset,label].join('|');
     const ref=hit.continuation&&refsIndex.has(key)?refsIndex.get(key):{key,label,type:hit.type,canonical:hit.canonical,related:hit.related,fromDoc:id,caseName:hit.caseName,page:referencePage,offset:hit.referenceOffset??map?.[hit.start]??displayMaps.get(id+':'+page)?.[hit.start]??hit.start,
       passage:passageAround(text,hit.start,hit.end)};
@@ -623,53 +625,18 @@ function loadExtendedAuthorities() {
   }).catch(()=>{authorityLoad=null;return false});
   return authorityLoad;
 }
-const appendixPageIndexes = new WeakMap();
-function appendixPage(data, citation, range) {
-  let index = appendixPageIndexes.get(data);
-  if (!index) {
-    index = new Map();
-    const numberOn = line => line.trim().match(/^[[(\s–—-]*(?:(?:Pet\.\s*)?App\.|J\.?\s*A\.?)?\s*(?:A(\d+)|(\d+[a-z]?))[\s\])–—-]*$/i);
-    data.pages.forEach((p, page) => {
-      const lines = p.text.trim().split('\n').filter(t => t.trim());
-      for (const line of [...lines.slice(0, 3), ...lines.slice(-2)]) {
-        const match = numberOn(line);
-        if (!match) continue;
-        const n = (match[1] ? match[1]+'a' : match[2]).toLowerCase();
-        if (!index.has(n)) index.set(n,[]);
-        if (index.get(n).at(-1)!==page) index.get(n).push(page);
-      }
-    });
-    data.pages.forEach((p,page)=>{
-      if (!p.label || String(p.label)===String(page+1)) return;
-      const match=numberOn(String(p.label));
-      if (match) {
-        const n=(match[1]?match[1]+'a':match[2]).toLowerCase();
-        if(!index.has(n)) index.set(n,[page]);
-      }
-    });
-    appendixPageIndexes.set(data,index);
-  }
-  const matches=index.get(citation.match(/\d+[a-z]?$/i)?.[0].toLowerCase()) || [];
-  return matches.find(i=>!range || i>=range.startPage && (i<range.endPage || i===range.endPage && range.endOffset>0)) ?? -1;
-}
+function appendixPage(data,citation,range){return caseAppendixPage(data,citation,range);}
 function appendixTargets(ref) {
-  const owner=contextCase(ref.fromDoc);
-  const petition=/^Pet/i.test(ref.label)||/\da$/i.test(ref.label);
-  const items=(owner?.documents||[]).filter(d=>!d.auxiliary && category(d)==='Appendices' &&
-    (petition ? !/joint/i.test(d.title) : /joint/i.test(d.title)));
-  if (petition) {
-    const filing=owner?.documents.find(d=>/^petition for (?:a |an )?writ of certiorari/i.test(d.title) && !d.auxiliary);
-    if (filing) items.push(filing);
-  }
-  return items;
+ const owner=contextCase(ref.fromDoc),label=ref.label+' '+(ref.canonical||'');
+ const joint=/^(?:J\.?\s*A\.?|Joint Appendix)\s*\d/i.test(label),petition=/Pet\.|Petition|App\.\s+to\s+Pet/i.test(label);
+ const items=caseDocuments(owner).filter(d=>!d.auxiliary&&category(d)==='Appendices'&&(!joint||/joint/i.test(d.title))&&(!petition||!/joint/i.test(d.title)));
+ if(petition){const filing=caseDocuments(owner).find(d=>/^petition for (?:a |an )?writ of certiorari/i.test(d.title)&&!d.auxiliary);if(filing)items.push(filing);}
+ return [...new Map(items.map(d=>[d.id,d])).values()];
 }
 async function locateAppendix(ref, stillNeeded) {
-  if (ref.type!=='appendix') return;
-  for (const d of appendixTargets(ref)) {
-    if (!stillNeeded()) return;
-    const data=await ensureDoc(d.id);
-    if (data && appendixPage(data,ref.label,d.sourceRange)>=0) return;
-  }
+ Object.assign(ref,normalizeCaseReference(ref));
+ if(ref.type!=='appendix'||!stillNeeded())return;
+ await Promise.all(appendixTargets(ref).map(d=>ensureDoc(d.id)));
 }
 function appendixIdentity(ref) {
   if(ref.type!=='appendix'||!/^J\.?\s*A\.?/i.test(ref.label)) return null;
@@ -689,7 +656,23 @@ function officialRegisterSource(citation){
  const match=/^(\d+) Fed\. Reg\. (\d+)$/.exec(citation);
  return match?'https://www.federalregister.gov/citation/'+match[1]+'-FR-'+match[2]:null;
 }
+function localAppendixMaterial(ref) {
+ if(ref.type!=='appendix')return null;
+ const candidates=appendixTargets(ref),loaded=candidates.filter(d=>docCache.has(d.id));
+ if(!loaded.length)return null;
+ const matches=[];
+ for(const doc of loaded){const selected=selectAppendixPages(docCache.get(doc.id),ref,doc.sourceRange);if(selected?.complete)matches.push({doc,selected});}
+ const explicit=matches.filter(m=>category(m.doc)==='Appendices'),preferred=explicit.length?explicit:matches;
+ const unique=new Map(preferred.map(m=>[(m.doc.sourceUrl||m.doc.textPath||m.doc.id)+'|'+m.selected.pages.map(p=>p.sourceIndex).join(','),m]));
+ if(unique.size!==1)return null;
+ const {doc,selected}=unique.values().next().value;
+ const excerpt=selected.pages.map(p=>p.printedLabel+'\n'+p.text.trim().replace(new RegExp('^'+p.printedLabel+'\\s*\\n'), '')).join('\n\n');
+ return {doc,targetPage:selected.targetPage,targetOffset:0,title:doc.title,meta:selected.locator.label,locator:selected.locator,excerpt,kind:'Cited Appendix Pages',caseRecord:contextCase(ref.fromDoc),source:doc.sourceUrl,hasSourceText:true};
+}
+
 function materialFor(ref) {
+  ref=normalizeCaseReference(ref);
+  const localAppendix=localAppendixMaterial(ref);if(localAppendix)return localAppendix;
   const old=ref.canonical||ref.summary?.citation||citationsIn(ref.label,true,true)[0]?.canonical||ref.label;
   const key=authorityIdentity(old),entry=authoritiesByCitation.get(key)||ref.summary;
   const c=caseByCitation.get(key),bibliography=ref.type==='case'?citedNames(docCache.get(ref.fromDoc)).get(old):null;
@@ -800,6 +783,7 @@ async function keepRef(key) {
   await hydrateReference(ref);
 }
 async function hydrateReference(ref) {
+  if(ref)Object.assign(ref,normalizeCaseReference(ref));
   if(!ref) return;
   await loadExtendedAuthorities();
   if(ref.type==='record')await locateRecord(ref);
@@ -1259,7 +1243,7 @@ function registerTimedTranscripts(){
    // Shared filings keep their original case alias; never borrow another session's PDF.
    if(source&&(!transcriptAliases.has(source.id)||!source.sharedFrom))transcriptAliases.set(source.id,id);
    const title=record.sessions.length>1?(day?'Transcript · '+date(day):session.title):'Transcript';
-   docs.set(id,{id,caseId,title,category:'Argument',type:'Transcript',timedSession:session,pdfSourceId:source?.id,pdfPath:source?.pdfPath||pdfPaths[source?.id],sourceUrl:source?.sourceUrl||session.sourceUrl,attributionUrl:record.attributionUrl,date:day});
+   docs.set(id,{id,caseId,title,category:'Argument',type:'Transcript',timedSession:session,pageCount:source?.pageCount,pdfSourceId:source?.id,pdfPath:source?.pdfPath||pdfPaths[source?.id],sourceUrl:source?.sourceUrl||session.sourceUrl,attributionUrl:record.attributionUrl,date:day});
    if(session.turns)docCache.set(id,{pages:session.turns.map((t,i)=>({number:i+1,text:t.text}))});
   }
  }
@@ -1758,7 +1742,9 @@ document.addEventListener('click',async e=>{
 // App previews replace native title tooltips on these controls.
 const tooltipObserver=new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes)if(node.nodeType===1){for(const el of [node,...node.querySelectorAll('[title]')])if(el.hasAttribute('title')&&(el.matches('button,summary,.audio-player')||el.closest('.reader-shell'))){if(!el.hasAttribute('aria-label')&&el.matches('button,summary'))el.setAttribute('aria-label',el.getAttribute('title'));el.removeAttribute('title')}}});tooltipObserver.observe(document.body,{subtree:true,childList:true});
 
-async function locateRecord(ref){if(ref.docId)return;const match=ref.label.match(/CA\s*(\d+)\s*[-–]?\s*ECF\s*(\d+(?:[-–]\d+)?).*?\bat\s+(\d+)/i);if(!match)return;const candidates=caseDocuments(contextCase(ref.fromDoc)).filter(d=>materialGroup(d)==='Lower courts');for(const d of candidates){const data=await ensureDoc(d.id);if(!data)continue;const header=data.pages.slice(0,2).map(p=>p.text).join(' ');if(new RegExp('USCA'+match[1]+'\\s+Case:').test(header)&&new RegExp('Document:\\s*'+match[2]+'(?:\\s|$)').test(header)){ref.docId=d.id;ref.recordPage=Number(match[3])-1;return}}}
+async function locateRecord(ref){
+ Object.assign(ref,normalizeCaseReference(ref));
+ if(ref.type==='appendix'){await locateAppendix(ref,()=>true);return;}if(ref.docId)return;const match=ref.label.match(/CA\s*(\d+)\s*[-–]?\s*ECF\s*(\d+(?:[-–]\d+)?).*?\bat\s+(\d+)/i);if(!match)return;const candidates=caseDocuments(contextCase(ref.fromDoc)).filter(d=>materialGroup(d)==='Lower courts');for(const d of candidates){const data=await ensureDoc(d.id);if(!data)continue;const header=data.pages.slice(0,2).map(p=>p.text).join(' ');if(new RegExp('USCA'+match[1]+'\\s+Case:').test(header)&&new RegExp('Document:\\s*'+match[2]+'(?:\\s|$)').test(header)){ref.docId=d.id;ref.recordPage=Number(match[3])-1;return}}}
 
 function refreshSearchResults(input){
  const selector=input.id==='entity-search'?'.people-directory':['case-search','orders-search'].includes(input.id)?'.register-scroll':null;

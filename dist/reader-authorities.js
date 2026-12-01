@@ -73,7 +73,7 @@ export function citationsIn(text, civilRules, delawareAffidavit, shortCase, sect
     return 'Fed. R. Civ. P. '+m[1];
   });
   if (delawareAffidavit) add(/(?:\b18\s+Del\.?\s+C\.?\s*§?\s*|\bSection\s+|§\s*)6853(?:\([a-z0-9]+\))*/g,'statute',()=>'18 Del. C. § 6853');
-  add(/\b((?:Pet\.?\s+)?App\.|J\.?\s*A\.?)\s*(?:at\s+)?(\d+[a-z]?)\b/g,'appendix',m=>{
+  add(/\b((?:Pet\.?\s+)?App\.|J\.?\s*A\.?)\s*(?:at\s+)?(\d+[a-z]?)\b(?:\s*[–—-]\s*\d+[a-z]?\b)?(?:\s*,\s*(?:(?:and|or)\s+)?\d+[a-z]?(?:\s*[–—-]\s*\d+[a-z]?)?(?![\da-z]|\s+(?:U\.?\s*S\.?|S\.\s*Ct\.|F\.|L\.\s*Ed\.)))*/gi,'appendix',m=>{
     // "App." in a court-and-year parenthetical is not an appendix page.
     const prefix=text.slice(Math.max(0,m.index-100),m.index);
     if(m[1]==='App.'&&/^(?:19|20)\d{2}$/.test(m[2])&&/\([^)]*(?:Ct\.|Spec\.|Ga\.|Ill\.)\s*$/.test(prefix))return null;
