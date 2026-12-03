@@ -32,7 +32,7 @@
 #app .audio-restart{font-size:12px;white-space:nowrap}
 #app .audio-options .audio-source-choices{flex-direction:column;border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
 #app .audio-options .audio-source{border:0;flex:1;justify-content:flex-start}
-#app .audio-speaker-portrait{width:25px;height:34px;display:grid;place-items:center;overflow:hidden;flex:none}
+#app .audio-speaker-portrait{width:36px;height:40px;display:grid;place-items:center;overflow:hidden;flex:none;border-radius:0;background:transparent}
 #app .audio-speaker-portrait img{width:100%;height:100%;object-fit:contain}
 #app .audio-availability{color:var(--green);opacity:.65;display:inline-flex;align-items:center;flex:none}
 #app .audio-availability.unavailable{opacity:.35}
@@ -49,7 +49,19 @@
 #app .document-audio-status{display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.4}
 #app .document-info-links{display:flex;flex-direction:column;gap:12px;align-items:flex-start;margin-top:18px}
 #app .prepared-document .prepared-paragraph{margin:0 0 1em;white-space:normal}
-#app #global-playback{color:var(--ink);background:var(--paper);border-radius:5px;padding:4px;margin-inline:8px;max-width:100%}
+#app #global-playback{--audio-accent:#f5d398;color:#f3f7f8;background:transparent;padding:0;margin-inline:8px;max-width:100%}
+#app #global-playback :is(.audio-player,.audio-expanded)>button{background:transparent;color:#f3f7f8;border-color:#718791}
+#app #global-playback :is(.audio-player,.audio-expanded)>button:hover{background:#ffffff18}
+#app #global-playback .audio-expand[aria-expanded=true],#app #global-playback .audio-more[aria-expanded=true]{background:#3b535f;border-color:#f5d398;color:#f5d398}
+#app #global-playback .audio-caption,#app #global-playback select.recording-speed{color:#e2eaed}
+#app #global-playback .audio-speaker-portrait{color:#f3f7f8}
+#app #global-playback .audio-speaker-portrait>span{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#3b535f;font-size:11px}
+#app #global-playback .audio-buffers{background:#637983}
+#app #global-playback .audio-buffers>span{background:#b1c4cc}
+#app #global-playback .audio-played{background:var(--audio-accent)}
+#app #global-playback input.recording-seek::-webkit-slider-thumb{background:var(--audio-accent);border-color:#202e38;box-shadow:0 0 0 1px var(--audio-accent)}
+#app #global-playback input.recording-seek::-moz-range-thumb{background:var(--audio-accent);border-color:#202e38}
+#app #global-playback :is(.audio-player,.audio-expanded)>button:focus-visible,#app #global-playback .recording-speed:focus-visible,#app #global-playback .recording-seek:focus-visible{outline:2px solid #f5d398;outline-offset:3px}
 ::highlight(document-audio){background:#ffe79a;color:#1d2d36}
 /* Expansion uses the same toolbar row at every width. */
 #app .reader-top{position:relative;display:flex;flex-wrap:nowrap;align-items:center;min-height:54px;padding:6px 10px;gap:8px}
@@ -62,6 +74,7 @@
 #app select.recording-speed{background-image:none!important}
 #app #global-playback{flex:0 1 auto;min-width:0;margin-right:auto}
 @media(max-width:1100px){
+ #app .app-header:has(#global-playback .expanded)>.app-nav{display:none}
  #app .reader-top:has(.audio-player.expanded) .reader-heading,#app .reader-top:has(.audio-player.expanded) .reader-controls>button{display:none}
  #app .reader-top:has(.audio-player.expanded) .reader-controls,#app .reader-top:has(.audio-player.expanded) #reader-playback,#app .reader-top:has(.audio-player.expanded) .audio-player{flex:1;width:100%;min-width:0}
  #app .reader-top .audio-expanded{flex:1;min-width:0}
@@ -77,9 +90,10 @@
  #app .audio-caption{font-size:11px;gap:3px}
  #app .audio-options{font-size:14px;max-height:calc(100dvh - 150px)}
  #app .audio-follow,#app .audio-menu-field select{min-height:44px}
- #app .app-header:has(#global-playback)>.brand{display:none}
+ #app .app-header:has(#global-playback)>.brand{display:inline-flex;font-size:0;letter-spacing:0;flex:none}
+ #app .app-header:has(#global-playback .audio-player.expanded)>.brand{display:none}
  #app .app-header #global-playback{order:0;flex:0 1 auto;margin:0 auto 0 0;padding:0}
- #app .app-header:has(.audio-player.expanded)>:not(#global-playback){display:none}
+ #app .app-header:has(.audio-player.expanded)>:is(.brand,.app-nav,.nav-account){display:none}
  #app .app-header:has(.audio-player.expanded) #global-playback{flex:1;width:100%}
  #app #global-playback .audio-player,#app #global-playback .audio-expanded{width:100%;min-width:0}
  #app .rail [data-value=document-info] span{white-space:normal;line-height:1.15}
@@ -100,4 +114,5 @@
 #app .audio-source{gap:9px;min-height:44px}
 #app .audio-source>span{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
 #app .audio-source small{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
-@media(max-width:760px){#app .audio-icon{width:44px;height:44px}#app .audio-speaker-portrait{width:29px;height:38px}}
+@media(max-width:760px){#app .audio-icon{width:44px;height:44px}#app .audio-speaker-portrait{width:34px;height:40px}}
+@media(max-width:360px){#app .audio-player.expanded .audio-speaker-portrait{display:none}#app .audio-player.expanded .audio-position{min-width:96px}}

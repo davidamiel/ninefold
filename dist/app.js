@@ -823,6 +823,7 @@ async function listen(id,sessionId=null,start=null,{expand=true}={}){
  const url=session?.audioUrl||c?.audio?.url;if(!url)return;
  stopDocumentAudio();playbackOptionsOpen=false;argumentError=null;if(expand)playbackExpanded=true;followTranscript=state.followAudioText!==false;
  if(audioCase!==id||audioSession!==(session?.id||null)||audio.error){audioCase=id;audioSession=session?.id||null;audio.src=url}
+ if(session?.turnsPath&&!session.turns)fetchReaderAsset(session.turnsPath).then(turns=>{session.turns=turns;if(audioCase===id&&audioSession===session.id)updateTranscript()}).catch(error=>console.warn('Speaker timing could not load',error.message));
  audio.playbackRate=state.audioSpeed||1;if(start!==null)audio.currentTime=start;openPlayingTranscript();refreshPlayback();
  try{await audio.play();if(audioCase!==id||audioSession!==(session?.id||null))return;bindMediaControls(audio,c.name,'Supreme Court of the United States')}
  catch(error){if(error.name!=='AbortError'&&audioCase===id&&audioSession===(session?.id||null))argumentError=recordingErrorMessage}
@@ -1251,8 +1252,19 @@ function registerTimedTranscripts(){
 }
 
 function currentTimedDoc(){return [...docs.values()].find(d=>d.caseId===audioCase&&d.timedSession?.id===audioSession)}
+function updateSpeakerPortrait(){
+ const face=document.querySelector('#audio-speaker-portrait');if(!face)return;
+ const session=argumentAlignment[audioCase]?.sessions?.find(s=>s.id===audioSession),turns=session?.turns||[];
+ const name=(turns.find(t=>audio.currentTime>=t.start&&audio.currentTime<t.end)||turns.findLast(t=>t.start<=audio.currentTime)||turns[0])?.speaker||'';
+ if(face.dataset.speaker===name)return;
+ face.dataset.speaker=name;face.setAttribute('role','img');face.setAttribute('aria-label',name||'Oral argument');face.title=name||'Oral argument';
+ const path=inlinePortraitPath(name?speakerProfile(name):null);
+ face.classList.toggle('illustrated-speaker',!!path);
+ face.innerHTML=path?`<img src="${esc(path)}" alt="">`:name?`<span>${esc(name.split(' ').filter(x=>x.length>1).map(x=>x[0]).slice(0,2).join(''))}</span>`:'';
+}
 function clearSpoken(){CSS.highlights?.delete('spoken');document.querySelectorAll('.speaker-turn.speaking').forEach(el=>el.classList.remove('speaking'));lastSpokenKey=null}
 function updateTranscript(){
+ updateSpeakerPortrait();
  const d=currentTimedDoc();if(!d||audio.ended){clearSpoken();return}
  const turns=d.timedSession.turns||[],i=turns.findIndex(t=>audio.currentTime>=t.start&&audio.currentTime<t.end),turn=turns[i];
  const selector=`.doc-scroll[data-doc="${CSS.escape(d.id)}"] .speaker-turn[data-turn="${i}"]`;
@@ -1262,8 +1274,6 @@ function updateTranscript(){
  CSS.highlights?.delete('spoken');
  if(sentence){const el=app.querySelector(`.doc-scroll[data-doc="${CSS.escape(d.id)}"] .page-text[data-page="${i}"]`),map=displayMaps.get(d.id+':'+i);if(el&&map){const range=textRange(el,lowerBound(map,sentence.start),lowerBound(map,sentence.end));if(range){if(CSS.highlights)CSS.highlights.set('spoken',new Highlight(range));if(followTranscript&&key!==lastSpokenKey)followAudioRange(el,range)}}}
  lastSpokenKey=key;
- const face=document.querySelector('#audio-speaker-portrait'),name=(turn||turns.findLast(t=>t.start<=audio.currentTime)||turns[0])?.speaker;
- if(face&&face.dataset.speaker!==(name||'')){face.dataset.speaker=name||'';face.setAttribute('role','img');face.setAttribute('aria-label',name||'Oral argument');const person=name?speakerProfile(name):null;face.classList.toggle('illustrated-speaker',!!person?.illustrationPath);face.innerHTML=name?(inlinePortraitPath(person)?`<img src="${esc(inlinePortraitPath(person))}" alt="">`:`<span>${esc(name.split(' ').filter(x=>x.length>1).map(x=>x[0]).slice(0,2).join(''))}</span>`):''}
 }
 function stopArgument(){saveListeningProgress(true);audio.pause();audio.removeAttribute('src');audio.load?.();audioCase=null;audioSession=null;argumentError=null;clearSpoken();closeReaderMenu();refreshPlayback()}
 const documentAudio=new Audio();documentAudio.preload='metadata';

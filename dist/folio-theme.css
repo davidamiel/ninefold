@@ -4,6 +4,7 @@ body{font-family:"Source Sans 3",system-ui,sans-serif;background:var(--bg);color
 body:not(.reader-mode){background-color:var(--bg);background-image:repeating-linear-gradient(13deg,#506c7705 0 1px,transparent 1px 4px),repeating-linear-gradient(97deg,#506c7704 0 1px,transparent 1px 6px)}
 .app-header{background-color:#202e38}.app-header .brand{font:600 27px/1 "Spectral",Georgia,serif;letter-spacing:-1.1px}
 .app-header .app-nav>button,.app-header .explore-menu>summary{color:#e8eef0}.app-header .app-nav>button.active,.app-header .explore-menu.active>summary{color:#ffffff}
+button.primary{color:#fff}
 .front-hero,.archive-banner,.outcome-card{background-color:#293c46}.front-intro,.archive-banner>div,.front-feature,.case-timeline,.directory-page>.collection-title,.terms-archive .archive-banner,.library-title{position:relative;isolation:isolate;overflow:hidden}
 .app-header .brand:is(:hover, :focus-visible, :active) {
   text-decoration: none;
