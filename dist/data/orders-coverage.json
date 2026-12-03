@@ -1,351 +1,338 @@
 {
-  "checkedAt": "2026-11-24T21:57:20.451051+00:00",
+  "checkedAt": "2026-12-03T05:23:15.499629+00:00",
   "term": 2026,
   "termStart": "2026-10-05",
   "scanRanges": [
-    "26A1–26A750",
-    "25A1–25A1650"
+    "26A743–26A850",
+    "All existing current and archived substantive application records"
   ],
-  "checkedIds": 2400,
-  "foundDockets": 2205,
-  "unresolvedDockets": [
-    {
-      "id": "25A1576",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1582",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1585",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1589",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1595",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1596",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1598",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1611",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1614",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1616",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1619",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1621",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1623",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1625",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1627",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1635",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1636",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1637",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1638",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    },
-    {
-      "id": "25A1639",
-      "status": "unrecognized",
-      "error": "Docket has no recognized proceedings",
-      "directHttp": "403"
-    }
+  "checkedDocketIds": [
+    "26A380",
+    "26A715",
+    "25A408",
+    "26A517",
+    "26A476",
+    "25A872",
+    "26A337",
+    "25A918",
+    "26A759",
+    "26A816",
+    "26A757",
+    "25A354",
+    "26A848",
+    "26A806",
+    "25A1353",
+    "26A785",
+    "26A145",
+    "25A489",
+    "26A836",
+    "25A1255",
+    "26A783",
+    "26A349",
+    "26A686",
+    "26A305",
+    "25A1000",
+    "26A845",
+    "25A182",
+    "26A75",
+    "26A245",
+    "26A808",
+    "26A658",
+    "26A750",
+    "25A418",
+    "25A1448",
+    "26A688",
+    "26A828",
+    "25A312",
+    "26A780",
+    "26A832",
+    "26A770",
+    "25A378",
+    "25A926",
+    "26A754",
+    "26A772",
+    "26A782",
+    "26A530",
+    "25A983",
+    "26A524",
+    "26A747",
+    "26A779",
+    "25A1317",
+    "25A272",
+    "25A494",
+    "25A1207",
+    "26A749",
+    "26A844",
+    "26A809",
+    "26A801",
+    "26A237",
+    "26A414",
+    "26A722",
+    "26A761",
+    "26A835",
+    "26A789",
+    "25A74",
+    "25A1275",
+    "26A831",
+    "25A847",
+    "26A797",
+    "26A767",
+    "25A532",
+    "26A777",
+    "26A118",
+    "26A581",
+    "26A437",
+    "25A669",
+    "26A819",
+    "26A456",
+    "26A846",
+    "26A811",
+    "26A613",
+    "26A457",
+    "26A849",
+    "26A771",
+    "26A817",
+    "26A619",
+    "25A915",
+    "26A353",
+    "26A821",
+    "26A239",
+    "26A555",
+    "26A763",
+    "25A1305",
+    "25A1450",
+    "26A748",
+    "26A788",
+    "26A54",
+    "25A1368",
+    "25A1390",
+    "26A326",
+    "26A827",
+    "26A829",
+    "25A608",
+    "25A698",
+    "25A159",
+    "25A572",
+    "26A795",
+    "25A577",
+    "26A768",
+    "26A838",
+    "26A500",
+    "25A1264",
+    "25A1295",
+    "26A406",
+    "25A1273",
+    "25A451",
+    "26A36",
+    "26A850",
+    "26A753",
+    "25A1332",
+    "26A556",
+    "25A571",
+    "24A475",
+    "26A509",
+    "25A1355",
+    "26A774",
+    "26A793",
+    "25A1162",
+    "25A839",
+    "26A818",
+    "26A129",
+    "26A644",
+    "26A455",
+    "26A815",
+    "26A203",
+    "26A657",
+    "26A428",
+    "25A515",
+    "26A164",
+    "25A900",
+    "26A701",
+    "26A50",
+    "26A824",
+    "26A499",
+    "25A376",
+    "24A1152",
+    "25A1158",
+    "26A825",
+    "25A693",
+    "26A512",
+    "25A810",
+    "25A347",
+    "26A263",
+    "26A826",
+    "25A622",
+    "26A274",
+    "26A840",
+    "26A163",
+    "25A1388",
+    "25A1197",
+    "26A477",
+    "26A839",
+    "26A823",
+    "26A308",
+    "26A606",
+    "25A478",
+    "26A338",
+    "26A799",
+    "26A508",
+    "25A1096",
+    "26A471",
+    "26A636",
+    "26A813",
+    "26A790",
+    "26A764",
+    "26A778",
+    "26A751",
+    "26A769",
+    "26A766",
+    "26A306",
+    "25A892",
+    "25A1208",
+    "26A729",
+    "24A1167",
+    "25A360",
+    "25A212",
+    "26A843",
+    "26A781",
+    "26A773",
+    "26A721",
+    "25A1385",
+    "25A249",
+    "26A119",
+    "26A624",
+    "26A784",
+    "26A786",
+    "25A440",
+    "25A568",
+    "26A758",
+    "26A755",
+    "26A775",
+    "25A1381",
+    "26A265",
+    "26A680",
+    "26A415",
+    "26A752",
+    "26A756",
+    "26A794",
+    "25A443",
+    "25A539",
+    "25A1389",
+    "25A662",
+    "26A684",
+    "25A633",
+    "25A319",
+    "25A897",
+    "26A535",
+    "24A1165",
+    "25A914",
+    "26A536",
+    "25A406",
+    "25A1150",
+    "25A1157",
+    "26A841",
+    "26A602",
+    "26A745",
+    "26A422",
+    "25A1315",
+    "26A612",
+    "25A1294",
+    "26A459",
+    "25A1456",
+    "26A842",
+    "25A1290",
+    "25A999",
+    "26A458",
+    "26A804",
+    "25A1314",
+    "25A899",
+    "25A457",
+    "26A449",
+    "26A744",
+    "26A545",
+    "26A617",
+    "25A1319",
+    "26A175",
+    "26A618",
+    "25A1281",
+    "26A714",
+    "25A171",
+    "26A743",
+    "26A798",
+    "26A634",
+    "26A405",
+    "26A167",
+    "25A725",
+    "26A510",
+    "26A765",
+    "26A822",
+    "26A792",
+    "26A623",
+    "26A796",
+    "25A549",
+    "26A121",
+    "26A698",
+    "26A489",
+    "26A382",
+    "26A397",
+    "26A746",
+    "26A810",
+    "26A787",
+    "26A124",
+    "26A833",
+    "26A802",
+    "25A960",
+    "26A446",
+    "26A814",
+    "26A97",
+    "25A1240",
+    "26A800",
+    "25A1316",
+    "26A661",
+    "26A803",
+    "25A1250",
+    "26A760",
+    "26A637",
+    "26A194",
+    "25A1427",
+    "26A837",
+    "26A834",
+    "26A812",
+    "26A762",
+    "26A805",
+    "26A560",
+    "25A1235",
+    "26A470",
+    "26A820",
+    "26A791",
+    "26A847",
+    "25A952",
+    "26A532",
+    "25A1386",
+    "25A1176",
+    "25A773",
+    "26A209",
+    "26A605",
+    "26A139",
+    "26A830",
+    "25A1204",
+    "26A776",
+    "26A807",
+    "25A322",
+    "26A521",
+    "26A388",
+    "26A716",
+    "26A416"
   ],
+  "checkedIds": 316,
+  "foundDockets": 251,
+  "unresolvedDockets": [],
   "included": [
     {
-      "id": "25A622",
-      "status": "Pending",
-      "lastActivity": "2025-11-18",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a622.html"
-    },
-    {
-      "id": "25A1353",
+      "id": "26A715",
       "status": "Decided",
-      "lastActivity": "2026-11-09",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a1353.html"
-    },
-    {
-      "id": "25A1448",
-      "status": "Decided",
-      "lastActivity": "2026-10-05",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a1448.html"
-    },
-    {
-      "id": "26A36",
-      "status": "Decided",
-      "lastActivity": "2026-10-13",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a36.html"
-    },
-    {
-      "id": "26A97",
-      "status": "Decided",
-      "lastActivity": "2026-10-05",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a97.html"
-    },
-    {
-      "id": "26A163",
-      "status": "Pending",
-      "lastActivity": "2026-07-22",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a163.html"
-    },
-    {
-      "id": "26A164",
-      "status": "Decided",
-      "lastActivity": "2026-10-05",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a164.html"
-    },
-    {
-      "id": "26A167",
-      "status": "Decided",
-      "lastActivity": "2026-10-13",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a167.html"
-    },
-    {
-      "id": "26A203",
-      "status": "Pending",
-      "lastActivity": "2026-11-18",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a203.html"
-    },
-    {
-      "id": "26A237",
-      "status": "Decided",
-      "lastActivity": "2026-10-19",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a237.html"
-    },
-    {
-      "id": "26A245",
-      "status": "Decided",
-      "lastActivity": "2026-11-09",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a245.html"
-    },
-    {
-      "id": "26A263",
-      "status": "Decided",
-      "lastActivity": "2026-10-05",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a263.html"
-    },
-    {
-      "id": "26A265",
-      "status": "Decided",
-      "lastActivity": "2026-10-19",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a265.html"
-    },
-    {
-      "id": "26A338",
-      "status": "Decided",
-      "lastActivity": "2026-11-09",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a338.html"
-    },
-    {
-      "id": "26A397",
-      "status": "Decided",
-      "lastActivity": "2026-11-09",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a397.html"
-    },
-    {
-      "id": "26A416",
-      "status": "Decided",
-      "lastActivity": "2026-10-21",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a416.html"
-    },
-    {
-      "id": "26A422",
-      "status": "Decided",
-      "lastActivity": "2026-11-16",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a422.html"
-    },
-    {
-      "id": "26A437",
-      "status": "Pending",
-      "lastActivity": "2026-11-11",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a437.html"
-    },
-    {
-      "id": "26A446",
-      "status": "Decided",
-      "lastActivity": "2026-10-13",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a446.html"
-    },
-    {
-      "id": "26A449",
-      "status": "Decided",
-      "lastActivity": "2026-11-16",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a449.html"
-    },
-    {
-      "id": "26A455",
-      "status": "Decided",
-      "lastActivity": "2026-10-05",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a455.html"
-    },
-    {
-      "id": "26A456",
-      "status": "Decided",
-      "lastActivity": "2026-10-07",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a456.html"
-    },
-    {
-      "id": "26A457",
-      "status": "Decided",
-      "lastActivity": "2026-10-08",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a457.html"
-    },
-    {
-      "id": "26A458",
-      "status": "Pending",
-      "lastActivity": "2026-11-11",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a458.html"
-    },
-    {
-      "id": "26A459",
-      "status": "Decided",
-      "lastActivity": "2026-10-07",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a459.html"
-    },
-    {
-      "id": "26A470",
-      "status": "Decided",
-      "lastActivity": "2026-10-07",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a470.html"
-    },
-    {
-      "id": "26A471",
-      "status": "Decided",
-      "lastActivity": "2026-10-13",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a471.html"
-    },
-    {
-      "id": "26A476",
-      "status": "Decided",
-      "lastActivity": "2026-10-14",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a476.html"
-    },
-    {
-      "id": "26A477",
-      "status": "Decided",
-      "lastActivity": "2026-10-14",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a477.html"
-    },
-    {
-      "id": "26A489",
-      "status": "Decided",
-      "lastActivity": "2026-10-14",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a489.html"
-    },
-    {
-      "id": "26A499",
-      "status": "Decided",
-      "lastActivity": "2026-10-26",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a499.html"
-    },
-    {
-      "id": "26A500",
-      "status": "Decided",
-      "lastActivity": "2026-10-27",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a500.html"
-    },
-    {
-      "id": "26A508",
-      "status": "Pending",
-      "lastActivity": "2026-11-24",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a508.html"
-    },
-    {
-      "id": "26A509",
-      "status": "Decided",
-      "lastActivity": "2026-10-20",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a509.html"
-    },
-    {
-      "id": "26A510",
-      "status": "Decided",
-      "lastActivity": "2026-10-16",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a510.html"
-    },
-    {
-      "id": "26A512",
-      "status": "Decided",
-      "lastActivity": "2026-10-22",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a512.html"
+      "lastActivity": "2026-11-19",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a715.html"
     },
     {
       "id": "26A517",
@@ -354,16 +341,52 @@
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a517.html"
     },
     {
-      "id": "26A521",
+      "id": "26A476",
       "status": "Decided",
-      "lastActivity": "2026-10-19",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a521.html"
+      "lastActivity": "2026-10-14",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a476.html"
     },
     {
-      "id": "26A524",
+      "id": "25A1353",
       "status": "Decided",
-      "lastActivity": "2026-10-20",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a524.html"
+      "lastActivity": "2026-11-09",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a1353.html"
+    },
+    {
+      "id": "26A785",
+      "status": "Pending",
+      "lastActivity": "2026-12-02",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a785.html"
+    },
+    {
+      "id": "26A686",
+      "status": "Decided",
+      "lastActivity": "2026-11-19",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a686.html"
+    },
+    {
+      "id": "26A245",
+      "status": "Decided",
+      "lastActivity": "2026-11-09",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a245.html"
+    },
+    {
+      "id": "26A658",
+      "status": "Decided",
+      "lastActivity": "2026-11-11",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a658.html"
+    },
+    {
+      "id": "25A1448",
+      "status": "Decided",
+      "lastActivity": "2026-10-05",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a1448.html"
+    },
+    {
+      "id": "26A688",
+      "status": "Pending",
+      "lastActivity": "2026-12-01",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a688.html"
     },
     {
       "id": "26A530",
@@ -372,10 +395,250 @@
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a530.html"
     },
     {
-      "id": "26A532",
+      "id": "26A524",
+      "status": "Decided",
+      "lastActivity": "2026-10-20",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a524.html"
+    },
+    {
+      "id": "26A237",
+      "status": "Decided",
+      "lastActivity": "2026-10-19",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a237.html"
+    },
+    {
+      "id": "26A722",
+      "status": "Decided",
+      "lastActivity": "2026-11-20",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a722.html"
+    },
+    {
+      "id": "26A581",
+      "status": "Decided",
+      "lastActivity": "2026-10-26",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a581.html"
+    },
+    {
+      "id": "26A437",
+      "status": "Pending",
+      "lastActivity": "2026-12-02",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a437.html"
+    },
+    {
+      "id": "26A456",
+      "status": "Decided",
+      "lastActivity": "2026-10-07",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a456.html"
+    },
+    {
+      "id": "26A613",
+      "status": "Decided",
+      "lastActivity": "2026-11-01",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a613.html"
+    },
+    {
+      "id": "26A457",
+      "status": "Decided",
+      "lastActivity": "2026-10-08",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a457.html"
+    },
+    {
+      "id": "26A771",
+      "status": "Pending",
+      "lastActivity": "2026-11-25",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a771.html"
+    },
+    {
+      "id": "26A619",
+      "status": "Decided",
+      "lastActivity": "2026-11-03",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a619.html"
+    },
+    {
+      "id": "26A555",
+      "status": "Decided",
+      "lastActivity": "2026-10-22",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a555.html"
+    },
+    {
+      "id": "26A500",
+      "status": "Decided",
+      "lastActivity": "2026-10-27",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a500.html"
+    },
+    {
+      "id": "26A36",
+      "status": "Decided",
+      "lastActivity": "2026-10-13",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a36.html"
+    },
+    {
+      "id": "26A753",
+      "status": "Decided",
+      "lastActivity": "2026-12-01",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a753.html"
+    },
+    {
+      "id": "26A556",
+      "status": "Decided",
+      "lastActivity": "2026-10-22",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a556.html"
+    },
+    {
+      "id": "26A509",
+      "status": "Decided",
+      "lastActivity": "2026-10-20",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a509.html"
+    },
+    {
+      "id": "26A644",
+      "status": "Decided",
+      "lastActivity": "2026-11-05",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a644.html"
+    },
+    {
+      "id": "26A455",
+      "status": "Decided",
+      "lastActivity": "2026-10-05",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a455.html"
+    },
+    {
+      "id": "26A203",
+      "status": "Pending",
+      "lastActivity": "2026-11-18",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a203.html"
+    },
+    {
+      "id": "26A657",
+      "status": "Decided",
+      "lastActivity": "2026-11-10",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a657.html"
+    },
+    {
+      "id": "26A164",
+      "status": "Decided",
+      "lastActivity": "2026-10-05",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a164.html"
+    },
+    {
+      "id": "26A701",
+      "status": "Pending",
+      "lastActivity": "2026-11-30",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a701.html"
+    },
+    {
+      "id": "26A499",
+      "status": "Decided",
+      "lastActivity": "2026-10-26",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a499.html"
+    },
+    {
+      "id": "26A512",
+      "status": "Decided",
+      "lastActivity": "2026-10-22",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a512.html"
+    },
+    {
+      "id": "26A263",
+      "status": "Decided",
+      "lastActivity": "2026-10-05",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a263.html"
+    },
+    {
+      "id": "25A622",
+      "status": "Decided",
+      "lastActivity": "2026-11-26",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a622.html"
+    },
+    {
+      "id": "26A163",
+      "status": "Pending",
+      "lastActivity": "2026-07-22",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a163.html"
+    },
+    {
+      "id": "26A477",
+      "status": "Decided",
+      "lastActivity": "2026-10-14",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a477.html"
+    },
+    {
+      "id": "26A606",
+      "status": "Decided",
+      "lastActivity": "2026-11-02",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a606.html"
+    },
+    {
+      "id": "26A338",
+      "status": "Decided",
+      "lastActivity": "2026-11-09",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a338.html"
+    },
+    {
+      "id": "26A508",
       "status": "Pending",
       "lastActivity": "2026-11-24",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a532.html"
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a508.html"
+    },
+    {
+      "id": "26A471",
+      "status": "Decided",
+      "lastActivity": "2026-10-13",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a471.html"
+    },
+    {
+      "id": "26A636",
+      "status": "Decided",
+      "lastActivity": "2026-11-04",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a636.html"
+    },
+    {
+      "id": "26A729",
+      "status": "Decided",
+      "lastActivity": "2026-11-23",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a729.html"
+    },
+    {
+      "id": "26A721",
+      "status": "Decided",
+      "lastActivity": "2026-11-19",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a721.html"
+    },
+    {
+      "id": "26A624",
+      "status": "Decided",
+      "lastActivity": "2026-11-02",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a624.html"
+    },
+    {
+      "id": "26A755",
+      "status": "Pending",
+      "lastActivity": "2026-11-24",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a755.html"
+    },
+    {
+      "id": "26A265",
+      "status": "Decided",
+      "lastActivity": "2026-10-19",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a265.html"
+    },
+    {
+      "id": "26A680",
+      "status": "Decided",
+      "lastActivity": "2026-11-13",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a680.html"
+    },
+    {
+      "id": "26A752",
+      "status": "Decided",
+      "lastActivity": "2026-11-30",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a752.html"
+    },
+    {
+      "id": "26A684",
+      "status": "Decided",
+      "lastActivity": "2026-11-16",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a684.html"
     },
     {
       "id": "26A535",
@@ -390,52 +653,16 @@
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a536.html"
     },
     {
-      "id": "26A545",
-      "status": "Pending",
-      "lastActivity": "2026-11-04",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a545.html"
-    },
-    {
-      "id": "26A555",
-      "status": "Decided",
-      "lastActivity": "2026-10-22",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a555.html"
-    },
-    {
-      "id": "26A556",
-      "status": "Decided",
-      "lastActivity": "2026-10-22",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a556.html"
-    },
-    {
-      "id": "26A560",
-      "status": "Decided",
-      "lastActivity": "2026-11-09",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a560.html"
-    },
-    {
-      "id": "26A581",
-      "status": "Decided",
-      "lastActivity": "2026-10-26",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a581.html"
-    },
-    {
       "id": "26A602",
       "status": "Decided",
       "lastActivity": "2026-11-03",
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a602.html"
     },
     {
-      "id": "26A605",
+      "id": "26A422",
       "status": "Decided",
-      "lastActivity": "2026-11-03",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a605.html"
-    },
-    {
-      "id": "26A606",
-      "status": "Decided",
-      "lastActivity": "2026-11-02",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a606.html"
+      "lastActivity": "2026-11-16",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a422.html"
     },
     {
       "id": "26A612",
@@ -444,10 +671,28 @@
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a612.html"
     },
     {
-      "id": "26A613",
+      "id": "26A459",
       "status": "Decided",
-      "lastActivity": "2026-11-01",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a613.html"
+      "lastActivity": "2026-10-07",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a459.html"
+    },
+    {
+      "id": "26A458",
+      "status": "Pending",
+      "lastActivity": "2026-11-11",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a458.html"
+    },
+    {
+      "id": "26A449",
+      "status": "Decided",
+      "lastActivity": "2026-11-16",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a449.html"
+    },
+    {
+      "id": "26A545",
+      "status": "Pending",
+      "lastActivity": "2026-11-04",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a545.html"
     },
     {
       "id": "26A617",
@@ -462,22 +707,10 @@
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a618.html"
     },
     {
-      "id": "26A619",
+      "id": "26A714",
       "status": "Decided",
-      "lastActivity": "2026-11-03",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a619.html"
-    },
-    {
-      "id": "26A623",
-      "status": "Decided",
-      "lastActivity": "2026-11-05",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a623.html"
-    },
-    {
-      "id": "26A624",
-      "status": "Decided",
-      "lastActivity": "2026-11-02",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a624.html"
+      "lastActivity": "2026-11-19",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a714.html"
     },
     {
       "id": "26A634",
@@ -486,64 +719,22 @@
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a634.html"
     },
     {
-      "id": "26A636",
+      "id": "26A167",
       "status": "Decided",
-      "lastActivity": "2026-11-04",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a636.html"
+      "lastActivity": "2026-10-13",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a167.html"
     },
     {
-      "id": "26A637",
-      "status": "Pending",
-      "lastActivity": "2026-11-11",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a637.html"
+      "id": "26A510",
+      "status": "Decided",
+      "lastActivity": "2026-10-16",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a510.html"
     },
     {
-      "id": "26A644",
+      "id": "26A623",
       "status": "Decided",
       "lastActivity": "2026-11-05",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a644.html"
-    },
-    {
-      "id": "26A657",
-      "status": "Decided",
-      "lastActivity": "2026-11-10",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a657.html"
-    },
-    {
-      "id": "26A658",
-      "status": "Decided",
-      "lastActivity": "2026-11-11",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a658.html"
-    },
-    {
-      "id": "26A661",
-      "status": "Decided",
-      "lastActivity": "2026-11-12",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a661.html"
-    },
-    {
-      "id": "26A680",
-      "status": "Decided",
-      "lastActivity": "2026-11-13",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a680.html"
-    },
-    {
-      "id": "26A684",
-      "status": "Decided",
-      "lastActivity": "2026-11-16",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a684.html"
-    },
-    {
-      "id": "26A686",
-      "status": "Decided",
-      "lastActivity": "2026-11-19",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a686.html"
-    },
-    {
-      "id": "26A688",
-      "status": "Pending",
-      "lastActivity": "2026-11-20",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a688.html"
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a623.html"
     },
     {
       "id": "26A698",
@@ -552,22 +743,82 @@
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a698.html"
     },
     {
-      "id": "26A701",
+      "id": "26A489",
+      "status": "Decided",
+      "lastActivity": "2026-10-14",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a489.html"
+    },
+    {
+      "id": "26A397",
+      "status": "Decided",
+      "lastActivity": "2026-11-09",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a397.html"
+    },
+    {
+      "id": "26A446",
+      "status": "Decided",
+      "lastActivity": "2026-10-13",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a446.html"
+    },
+    {
+      "id": "26A97",
+      "status": "Decided",
+      "lastActivity": "2026-10-05",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a97.html"
+    },
+    {
+      "id": "26A661",
+      "status": "Decided",
+      "lastActivity": "2026-11-12",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a661.html"
+    },
+    {
+      "id": "26A637",
       "status": "Pending",
-      "lastActivity": "2026-11-18",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a701.html"
+      "lastActivity": "2026-12-02",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a637.html"
     },
     {
-      "id": "26A714",
+      "id": "26A762",
       "status": "Decided",
-      "lastActivity": "2026-11-19",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a714.html"
+      "lastActivity": "2026-12-01",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a762.html"
     },
     {
-      "id": "26A715",
+      "id": "26A560",
       "status": "Decided",
-      "lastActivity": "2026-11-19",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a715.html"
+      "lastActivity": "2026-11-09",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a560.html"
+    },
+    {
+      "id": "26A470",
+      "status": "Decided",
+      "lastActivity": "2026-10-07",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a470.html"
+    },
+    {
+      "id": "26A532",
+      "status": "Pending",
+      "lastActivity": "2026-11-24",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a532.html"
+    },
+    {
+      "id": "26A605",
+      "status": "Decided",
+      "lastActivity": "2026-11-03",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a605.html"
+    },
+    {
+      "id": "26A776",
+      "status": "Decided",
+      "lastActivity": "2026-12-01",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a776.html"
+    },
+    {
+      "id": "26A521",
+      "status": "Decided",
+      "lastActivity": "2026-10-19",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a521.html"
     },
     {
       "id": "26A716",
@@ -576,146 +827,117 @@
       "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a716.html"
     },
     {
-      "id": "26A721",
+      "id": "26A416",
       "status": "Decided",
-      "lastActivity": "2026-11-19",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a721.html"
-    },
-    {
-      "id": "26A722",
-      "status": "Decided",
-      "lastActivity": "2026-11-20",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a722.html"
-    },
-    {
-      "id": "26A729",
-      "status": "Decided",
-      "lastActivity": "2026-11-23",
-      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a729.html"
+      "lastActivity": "2026-10-21",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a416.html"
     }
   ],
   "newDockets": [
-    "26A437",
-    "26A680",
-    "26A684",
-    "26A686",
-    "26A688",
-    "26A698",
-    "26A701",
-    "26A714",
-    "26A715",
-    "26A716",
-    "26A721",
-    "26A722",
-    "26A729"
+    "26A785",
+    "26A771",
+    "26A753",
+    "26A755",
+    "26A752",
+    "26A762",
+    "26A776"
   ],
   "updatedDockets": [
-    "25A622",
-    "25A1353",
-    "25A1448",
-    "26A36",
-    "26A97",
-    "26A163",
-    "26A164",
-    "26A167",
-    "26A203",
-    "26A237",
-    "26A245",
-    "26A263",
-    "26A265",
-    "26A338",
-    "26A397",
-    "26A416",
-    "26A422",
-    "26A446",
-    "26A449",
-    "26A455",
-    "26A456",
-    "26A457",
-    "26A458",
-    "26A459",
-    "26A470",
-    "26A471",
-    "26A476",
-    "26A477",
-    "26A489",
-    "26A499",
-    "26A500",
-    "26A508",
-    "26A509",
-    "26A510",
-    "26A512",
+    "26A715",
     "26A517",
-    "26A521",
-    "26A524",
+    "26A476",
+    "25A1353",
+    "26A686",
+    "26A245",
+    "26A658",
+    "25A1448",
+    "26A688",
     "26A530",
-    "26A532",
+    "26A524",
+    "26A237",
+    "26A722",
+    "26A581",
+    "26A437",
+    "26A456",
+    "26A613",
+    "26A457",
+    "26A619",
+    "26A555",
+    "26A500",
+    "26A36",
+    "26A556",
+    "26A509",
+    "26A644",
+    "26A455",
+    "26A203",
+    "26A657",
+    "26A164",
+    "26A701",
+    "26A499",
+    "26A512",
+    "26A263",
+    "25A622",
+    "26A163",
+    "26A477",
+    "26A606",
+    "26A338",
+    "26A508",
+    "26A471",
+    "26A636",
+    "26A729",
+    "26A721",
+    "26A624",
+    "26A265",
+    "26A680",
+    "26A684",
     "26A535",
     "26A536",
-    "26A545",
-    "26A555",
-    "26A556",
-    "26A560",
-    "26A581",
     "26A602",
-    "26A605",
-    "26A606",
+    "26A422",
     "26A612",
-    "26A613",
+    "26A459",
+    "26A458",
+    "26A449",
+    "26A545",
     "26A617",
     "26A618",
-    "26A619",
-    "26A623",
-    "26A624",
+    "26A714",
     "26A634",
-    "26A636",
+    "26A167",
+    "26A510",
+    "26A623",
+    "26A698",
+    "26A489",
+    "26A397",
+    "26A446",
+    "26A97",
+    "26A661",
     "26A637",
-    "26A644",
-    "26A657",
-    "26A658",
-    "26A661"
+    "26A560",
+    "26A470",
+    "26A532",
+    "26A605",
+    "26A521",
+    "26A716",
+    "26A416"
   ],
   "pendingDockets": [
-    "25A622",
-    "26A163",
-    "26A203",
-    "26A437",
-    "26A458",
-    "26A508",
-    "26A532",
-    "26A545",
-    "26A612",
-    "26A637",
+    "26A785",
     "26A688",
-    "26A701"
+    "26A437",
+    "26A771",
+    "26A203",
+    "26A701",
+    "26A163",
+    "26A508",
+    "26A755",
+    "26A612",
+    "26A458",
+    "26A545",
+    "26A637",
+    "26A532"
   ],
-  "addedFilingCandidates": 73,
-  "unavailablePublicFiles": [
-    {
-      "caseId": "26A458",
-      "sourceUrl": "https://www.supremecourt.gov/DocketPDF/26/26A458/428956/20261008152341048_Amicui%20Brief%20in%20Support%20of%20Applicants%20Emergency%20Application.pdf",
-      "title": "Brief amici curiae of Independent Council on Women's Sports, et al.",
-      "error": "HTTP 403: https://www.supremecourt.gov/DocketPDF/26/26A458/428956/20261008152341048_Amicui%20Brief%20in%20Support%20of%20Applicants%20Emergency%20Application.pdf"
-    },
-    {
-      "caseId": "26A458",
-      "sourceUrl": "https://www.supremecourt.gov/DocketPDF/26/26A458/429148/20261009160714401_26A458%20Amici%20Brief%20in%20Support%20of%20Application.pdf",
-      "title": "Brief amici curiae of Jessica Hoefer and Soleil Hoefer",
-      "error": "HTTP 403: https://www.supremecourt.gov/DocketPDF/26/26A458/429148/20261009160714401_26A458%20Amici%20Brief%20in%20Support%20of%20Application.pdf"
-    },
-    {
-      "caseId": "26A458",
-      "sourceUrl": "https://www.supremecourt.gov/DocketPDF/26/26A458/429373/20261013163121043_KMK%20-%20WIAA%20Appendix.pdf",
-      "title": "Appendix",
-      "error": "HTTP 403: https://www.supremecourt.gov/DocketPDF/26/26A458/429373/20261013163121043_KMK%20-%20WIAA%20Appendix.pdf"
-    },
-    {
-      "caseId": "26A458",
-      "sourceUrl": "https://www.supremecourt.gov/DocketPDF/26/26A458/429723/20261015194936573_2026%2010%2015%20Brown%20v%20WIAA%20SCOTUS%20Emergency%20Application%20Reply.pdf",
-      "title": "Reply in Support of the Application",
-      "error": "HTTP 403: https://www.supremecourt.gov/DocketPDF/26/26A458/429723/20261015194936573_2026%2010%2015%20Brown%20v%20WIAA%20SCOTUS%20Emergency%20Application%20Reply.pdf"
-    }
-  ],
-  "scope": "Substantive applications with activity on or after October 5, 2026, plus unresolved applications carried forward and existing OT26 records. Routine time-extension applications are excluded. Filing imports exclude service and word-count certificates. Discovery is bounded to the recorded docket ranges and published order sources.",
-  "recoveredOnRetry": 49
+  "addedFilingCandidates": 25,
+  "unavailablePublicFiles": [],
+  "scope": "Substantive applications with activity on or after October 5, 2026, plus unresolved applications carried forward and existing OT26 records. Routine time-extension applications are excluded. Filing imports exclude service and word-count certificates. Discovery is bounded to the recorded docket ranges and published order sources."
 }

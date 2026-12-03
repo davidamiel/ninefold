@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-24T21:52:11.694482+00:00",
+  "checkedAt": "2026-12-03T05:14:53.508091+00:00",
   "terms": [
     2026
   ],
@@ -8,7 +8,7 @@
     {
       "url": "https://www.supremecourt.gov/orders/ordersofthecourt/26",
       "kind": "Court orders",
-      "documents": 22
+      "documents": 25
     },
     {
       "url": "https://www.supremecourt.gov/opinions/relatingtoorders/26",
@@ -27,6 +27,73 @@
     }
   ],
   "documents": [
+    {
+      "sourceUrl": "https://www.supremecourt.gov/orders/courtorders/120126zr1_qn12.pdf",
+      "date": "2026-12-01",
+      "kind": "Miscellaneous Order",
+      "sourceIndex": "https://www.supremecourt.gov/orders/ordersofthecourt/26",
+      "id": "court-order-98ed93f73bd1b636",
+      "term": 2026,
+      "title": "Miscellaneous Order",
+      "caseId": "orders-2026",
+      "category": "Other",
+      "type": "Order",
+      "dockets": [
+        "26A762"
+      ],
+      "pdfPath": "data/pdfs/court-order-98ed93f73bd1b636.pdf",
+      "textPath": "data/current-docs/court-order-98ed93f73bd1b636.json",
+      "pageCount": 1,
+      "characterCount": 260,
+      "sourceSha256": "60ac8133cffba12bf51c364554f22b4b564286d1fe2a0c2e08b79854309f6aae",
+      "searchText": "(ORDER LIST: 610 U.S.) TUESDAY, DECEMBER 1, 2026 ORDER IN PENDING CASE 26A762 GONZALEZ, RICARDO V. COMERFORD, SEC., FL DOC The application for stay of execution of sentence of death presented to Justice Thomas and by him referred to the Court is denied.",
+      "extractionStatus": "Extracted"
+    },
+    {
+      "sourceUrl": "https://www.supremecourt.gov/orders/courtorders/120126zr2_0h6q.pdf",
+      "date": "2026-12-01",
+      "kind": "Miscellaneous Order",
+      "sourceIndex": "https://www.supremecourt.gov/orders/ordersofthecourt/26",
+      "id": "court-order-5db7c1a3c63d8242",
+      "term": 2026,
+      "title": "Miscellaneous Order",
+      "caseId": "orders-2026",
+      "category": "Other",
+      "type": "Order",
+      "dockets": [
+        "26A776"
+      ],
+      "pdfPath": "data/pdfs/court-order-5db7c1a3c63d8242.pdf",
+      "textPath": "data/current-docs/court-order-5db7c1a3c63d8242.json",
+      "pageCount": 1,
+      "characterCount": 260,
+      "sourceSha256": "79963689784304a404c3fb3dd993fb010d98156f90722cd3052d786fd6d795e4",
+      "searchText": "(ORDER LIST: 610 U.S.) TUESDAY, DECEMBER 1, 2026 ORDER IN PENDING CASE 26A776 GONZALEZ, RICARDO V. COMERFORD, SEC., FL DOC The application for stay of execution of sentence of death presented to Justice Thomas and by him referred to the Court is denied.",
+      "extractionStatus": "Extracted"
+    },
+    {
+      "sourceUrl": "https://www.supremecourt.gov/orders/courtorders/120126zr_g2hk.pdf",
+      "date": "2026-12-01",
+      "kind": "Miscellaneous Order",
+      "sourceIndex": "https://www.supremecourt.gov/orders/ordersofthecourt/26",
+      "id": "court-order-060681ced60db94d",
+      "term": 2026,
+      "title": "Miscellaneous Order",
+      "caseId": "orders-2026",
+      "category": "Other",
+      "type": "Order",
+      "dockets": [
+        "26-6246",
+        "26A753"
+      ],
+      "pdfPath": "data/pdfs/court-order-060681ced60db94d.pdf",
+      "textPath": "data/current-docs/court-order-060681ced60db94d.json",
+      "pageCount": 1,
+      "characterCount": 309,
+      "sourceSha256": "2aa0a197e38470d63413ba3cb24fd1d58545a0734a0f33f0476e9e2174e3b4ee",
+      "searchText": "(ORDER LIST: 610 U.S.) TUESDAY, DECEMBER 1, 2026 CERTIORARI DENIED 26-6246 GONZALEZ, RICARDO V. FLORIDA, ET AL. (26A753) The application for stay of execution of sentence of death presented to Justice Thomas and by him referred to the Court is denied. The petition for a writ of certiorari is denied.",
+      "extractionStatus": "Extracted"
+    },
     {
       "sourceUrl": "https://www.supremecourt.gov/orders/courtorders/112426zr_q86b.pdf",
       "date": "2026-11-24",
@@ -374,7 +441,8 @@
       "characterCount": 8022,
       "sourceSha256": "c8dcdbba8c419cded45bd9e042b8b53ab8c7b3002a3345633700994c10e7327b",
       "searchText": "_________________ _________________ 1 Cite as: 610 U. S. ____ (2026) Per Curiam SUPREME COURT OF THE UNITED STATES No. 26A560 MARKWAYNE MULLIN, SECRETARY OF HOMELAND SECURITY, ET AL. v. FRIENDS OF THE RUIDOSA CHURCH, ET AL. ON APPLICATION FOR STAY [November 9, 2026] PER CURIAM. Section 102 of the Illegal Immigration Reform and Immi- grant Responsibility Act of 1996 (IIRIRA) grants the Secre- tary of Homeland Security broad authority to construct bor- der barriers and roads “to deter illegal crossings in areas of high illegal entry into the United States.” §102(a), 110 Stat. 3009–554, as amended, note following 8 U. S. C. §1103. The same section expressly authorizes the Secretary “ ‘to waive all legal requirements’ ” as “ ‘necessary to ensure expedi- tious construction’ ” of those barriers and roads, §102(c)(1), 119 Stat. 306, and sharply limits judicial review of all claims arising from such waiver determinations. Specifi - cally, the statute provides that “‘[a] cause of action or claim may only be brought alleging a violation of the Constitution of the United States’ ” and courts “ ‘shall not have jurisdic- tion’” over nonconstitutional claims. §102(c)(2)(A). Earlier this year, the Secretary invoked Section 102’s waiver authority to initiate a border-construction project at the U. S.–Mexico border, in a region that U. S. Customs and Border Protection has designated the “Big Bend Sector.” The Secretary found that the Big Bend Sector “is an area of high illegal entry” requiring additional border barriers, and waived the application of a variety of environmental and conservation laws to facilitate expeditious construction. 2 MULLIN v. FRIENDS OF THE RUIDOSA CHURCH Per Curiam See 91 Fed. Reg. 7298 (2026), as amended by id., at 40550; id., at 27969, as amended by id., at 34831; id., at 46939. Shortly thereafter, respondents—an individual river guide, an environmental nonprofit, and a nonprofit organi- zation dedicated to preserving a historic church in Ruidosa, Texas—challenged those waiver determinations by filing suit in the U. S. District Court for the Western District of Texas. Respondents claimed, among other things, that the Secretary’s waiver determinations “violat[ed] the major questions doctrine under the U. S. Constitution, Article I, Section 1.” First Amended Complaint in No. 3:26–cv–01099 (WD Tex.), ECF Doc. 26, ¶¶75–85 (some capitalization omitted). Although styled as constitutional, that claim simply alleged that the Secre tary exceeded his statutory authority in issuing the waivers. Ibid. On October 2, 2026, the District Court entered a prelimi- nary injunction blocking the Secretary’s waivers and halt- ing all associated construction. The District Court acknowl- edged that its jurisdiction wa s limited to constitutional claims. But it nonetheless concluded that respondents’ “major questions doctrine claim” qualified because, in its view, the “major questions doctrine is a constitutional clear statement rule grounded in separation of powers.” Memo- randum Opinion in No. 3:26–cv–01099 (WD Tex.), ECF Doc. 75, at 7–8. The court further held that respondents’ “major questions doctrine claim” was likely to succeed on the mer- its because the Secretary lacked “ ‘clear congressional au- thorization’ to issue” the waivers. Id., at 8. Because the Fifth Circuit lacks jurisdiction to hear this case, IIRIRA §102(c)(2)(C), the Solicitor General filed an application re- questing either summary reversal or a stay of the District Court’s preliminary injunction. We grant the requested stay. The Government is exceed- ingly likely to prevail on its argument that the District Court lacked jurisdiction to adjudicate respondents’ so- called major-questions-doctrine claim. However it is 3 Cite as: 610 U. S. ____ (2026) Per Curiam labeled, respondents’ claim does not “ ‘alleg[e] a violation of the Constitution of the United States,’ ” the only type of claim the statute permits district courts to adjudicate. IIRIRA §102(c)(2)(A). It alleges instead that the Secretary exceeded his statutory authority. And we have long recog- nized that “claims simply a lleging” that the Executive Branch has exceeded its “statutory authority are not ‘con - stitutional’ claims.” Dalton v. Specter, 511 U. S. 462, 472– 474 (1994). That conclusion does not change where, as here, a plain- tiff invokes the major-questions doctrine. Many canons and rules of statutory interpretation reflect constitutional prin- ciples, including “constitutional avoidance, the clear-state- ment federalism rules, and the presumption against retro- activity.” Biden v. Nebraska , 600 U. S. 477, 508 (2023) (BARRETT, J., concurring). When courts invoke those can- ons, however, they do so in service of adjudicating statutory claims, not constitutional ones. See Clark v. Martinez, 543 U. S. 371, 382 (2005) (explaining that litigants invoke the constitutional-avoidance canon to vindicate their “statutory rights”). The same is true when a court invokes “the major questions canon of statutory interpretation.” FCC v. Con- sumers’ Research, 606 U. S. 656, 705 (2025) (K AVANAUGH, J., concurring). There is no such thing as a “constitutional” major-questions claim. The remaining factors also warrant a stay. To start, the District Court’s order, which bars the Secretary from exer- cising his statutory authority to waive applicable laws as he “determines necessary to ensu re expeditious construction” of border barriers under IIRIRA §102(c)(1), delays the Gov- ernment’s construction of border barriers and roads in the Big Bend Sector. The injunction thus impedes the Govern- ment from advancing its “compe lling interests” in border security and integrity. Treasury Employees v. Von Raab , 489 U. S. 656, 672 (1989); see App. to Application 226a, ¶5. 4 MULLIN v. FRIENDS OF THE RUIDOSA CHURCH Per Curiam In addition, the Government has presented a declaration from a U. S. Customs and Border Protection official, who attests that—because of the injunction—the Government is incurring nearly half a million dollars in costs per day, which “cannot be recouped” if it prevails at the end of this litigation. Id., 222a, ¶20–22. “[W]hile the loss of money is not typically considered irreparable harm, that changes if the funds cannot be recouped and are thus irrevocably ex- pended.” National Institutes of Health v. American Public Health Assn. , 606 U. S. 998 (2025) (internal quotation marks omitted). The balance of the equities also favors the Government. Respondents claim that construction in the Big Bend Sector will diminish their ability to use and enjoy the area. But Congress’s enactment of IIRIRA §102(c)—which permits the Secretary to waive the requirements of environmental- protection and other conservation laws—reflects a clear preference for expeditious border construction over the very harms respondents assert. §102(c)(1). And courts “of equity cannot, in their discretion, reject the balance that Congress has struck in a statute.” United States v. Oakland Canna- bis Buyers’ Coop ., 532 U. S. 483, 497 (2001). The Govern- ment’s interest therefore outweighs any aesthetic, recrea- tional, and environmental harm alleged by respondents. See Winter v. Natural Resources Defense Council, Inc., 555 U. S. 7, 25–26 (2008). * * * The application for stay presented to JUSTICE ALITO and by him referred to the Court is granted. The injunction en- tered by the United States District Court for the Western District of Texas in case No. 3:26–cv–01099 is stayed pend- ing the filing and disposition of the Government’s petition for a writ of certiorari, if such writ is timely sought. Should certiorari be denied, this stay shall terminate automati- cally. In the event certiorari is granted, the stay shall 5 Cite as: 610 U. S. ____ (2026) Per Curiam terminate upon the sending down of the judgment of this Court. It is so ordered. JUSTICE JACKSON would deny the application for stay.",
-      "extractionStatus": "Extracted"
+      "extractionStatus": "Extracted",
+      "latestPublicationUrl": "https://www.supremecourt.gov/opinions/26pdf/610us1r02_g3bi.pdf"
     },
     {
       "sourceUrl": "https://www.supremecourt.gov/orders/courtorders/110926zor_ap6c.pdf",
@@ -1010,7 +1078,8 @@
       "characterCount": 8113,
       "sourceSha256": "7883149526371c5543f77a310dfcfead3834a7247654b02190abd5eec6ecaa94",
       "searchText": "_________________ _________________ _________________ _________________ 1 Cite as: 610 U. S. ____ (2026) Per Curiam SUPREME COURT OF THE UNITED STATES No. 26A476 FEDERAL COMMUNICATIONS COMMISSION v. SHERROD BROWN, ET AL. ON APPLICATION FOR STAY No. 26A477 NATIONAL REPUBLICAN CONGRESSIONAL COMMITTEE, ET AL. v. SHERROD BROWN, ET AL. ON APPLICATION FOR STAY [October 14, 2026] PER CURIAM. On March 30, 2026, the Media Bureau of the Federal Communications Commission (FCC) issued a “public no- tice” about the FCC’s lowest unit charge (LUC) require- ments. Those requirements, which are outlined in 47 U. S. C. §315(b)(1)(A), concern favorable rates that broad- casters must charge for campaign advertisements in the weeks leading up to elections. The notice stated that polit- ical candidates, joint fundraising committees with noncan- didate members, and political parties engaged in coordi- nated political activity are entitled to the LUC. Four candidates for Congress filed an application for re- view with the FCC, arguing that only political candidates are entitled to the LUC and asking the full Commission to set aside the public notice as unlawful. Two months later, while their application was still pending before the Com- mission, the candidates filed a petition for review against 2 FCC v. BROWN Per Curiam the FCC and the United States in the Court of Appeals for the Fourth Circuit seeking the same relief. A divided panel of the Fourth Circuit determined that it had jurisdiction to consider the candidates’ challenge, granted their petition, and set aside the public notice. In doing so, the majority reasoned that the plain text and legislative history of §315(b)(1)(A) limits the availability of the LUC to political candidates. On September 4, 2026, we granted an application to stay the Fourth Circuit’s decision. In our per curiam opinion, we explained that the Communications Act “makes clear” that the Commission must resolve an application for review by order “before an aggrieved party may petition for further review in federal court.” National Republican Congres- sional Committee v. Brown, 609 U. S. ___, ___–___ (2026) (slip op., at 2–3). “Because the candidates’ application for review was pending when they filed their petition for re- view,” we continued, “the Fourth Circuit likely lacked stat- utory jurisdiction to address their challenge.” Id., at ___ (slip op., at 3). Indeed, the Fourth Circuit’s holding to the contrary “split[] with every other Circuit to have considered the issue.” Ibid. (citing Council Tree Communications, Inc. v. FCC, 503 F. 3d 284, 287 (CA3 2007); Alabama Power Co. v. FCC, 311 F. 3d 1357, 1366 (CA11 2002); International Telecard Assn. v. FCC, 166 F. 3d 387, 388 (CADC 1999) (per curiam)). Just one month later, on October 7, 2026, the same Fourth Circuit panel ordered the Commission to resolve the candidates’ application by October 9, 2026. The Commis - sion thus had 48 hours from the entry of the Fourth Cir- cuit’s mandamus order to issue its final decision. That, the Fourth Circuit believed, was “the only means to finally move forward with . . . judicial review.” App. to Emergency Application for Stay in No. 26A476 (CA4), ECF Doc. 30, p. 18a, n. 2. The mandamus order came just one week after the Commission’s comment period on the candidates’ 3 Cite as: 610 U. S. ____ (2026) Per Curiam application had closed, and in the midst of another com- ment period for a parallel ap plication the Commission was considering in tandem. The FCC moved before this Court to stay the Fourth Cir- cuit’s mandamus order. On October 8, 2026, the order was administratively stayed so that the Court could resolve the FCC’s application before the 48-hour deadline expired. To obtain a stay, the FCC must demonstrate “(1) a rea- sonable probability that four Jus tices will consider the is - sue sufficiently meritorious to grant certiorari; (2) a fair prospect that a majority of the Court will vote to reverse the judgment below; and (3) a likelihood that irreparable harm will result from the denial of a stay.” Hollingsworth v. Perry, 558 U. S. 183, 190 (2010) ( per curiam ). In “close cases” we “balance the equities and weigh the relative harms to the applicant and to the respondent.” Ibid. Each of these factors favors the FCC, so we grant the stay. A writ of mandamus is a “ ‘drastic and extraordinary’ remedy ‘reserved for really extraordinary causes.’” Cheney v. United States Dist. Court for D. C. , 542 U. S. 367, 380 (2004) (quoting Ex parte Fahey, 332 U. S. 258, 259–260 (1947)). To obtain a writ of mandamus, a litigant must demonstrate that he has “no other adequate means to at- tain the relief he desires” and that his right to the writ is “clear and indisputable.” 542 U. S., at 380–381 (internal quotation marks omitted). Together, these prerequisites ensure that mandamus, one of “the most potent weapons in the judicial arsenal,” Will v. United States, 389 U. S. 90, 107 (1967), is used only to correct a clear “‘usurpation of power’” by a lower court, id., at 95 (quoting De Beers Consol. Mines, Ltd. v. United States, 325 U. S. 212, 217 (1945)), or to com- pel an agency to “perform a ministerial or non-discretionary act” over which the agency has “no discretion whatever.” Norton v. Southern Utah Wilderness Alliance, 542 U. S. 55, 63–64 (2004) (internal quotation marks omitted). 4 FCC v. BROWN Per Curiam The Fourth Circuit’s decision to issue an “extraordinary” writ was inappropriate under the circumstances. The Com- munications Act requires the Commission to act on every application it receives, but it does not obligate the Commis- sion to act within a particular timeframe. 47 U. S. C. §155(c)(4). The Commission may exercise its discretion to set its own procedures and schedule for resolving such ap - plications. See Vermont Yankee Nuclear Power Corp. v. Na- tional Resources Defense Council, Inc. , 435 U. S. 519, 524 (1978). Undeterred, the Fourth Circuit issued a mandamus order requiring the Commission to issue a final decision on the candidates’ application just five months after it was filed and within just 48 hours—all while the Commission’s deliberation process was still ongoing. Our system of sepa- ration of powers does not allo w the Judiciary to meddle in “the workings of a coordinate branch of the Government” in this manner. INS v. Legalization Assistance Project of Los Angeles County Federation of Labor , 510 U. S. 1301, 1306 (1993). Finally, the FCC will suffer irreparable harm absent a stay. As discussed above, the Fourth Circuit’s mandamus order requires the FCC to issue a final order within just 48 hours of its entry. To comply with the mandamus order, the FCC must triage its ongoing deliberation process and pre- pare a final order on an extremely expedited timeline. That the mandamus order requires the FCC to abandon its de- liberation process is itself an injury that cannot be reme - died after the fact. The FCC thus satisfies the stay factors. For the foregoing reasons, th e Fourth Circuit’s order di- recting the Commission to abort its deliberative process and issue a final decision on the candidates’ application for re - view in two days is stayed. * * * The application for stay presented to THE CHIEF JUSTICE and by him referred to the Court is granted. The October 5 Cite as: 610 U. S. ____ (2026) Per Curiam 7, 2026 judgment of the United States Court of Appeals for the Fourth Circuit, case No. 26–2230, is stayed pending the filing and disposition of a petition for a writ of certiorari, if such a writ is timely sought. Should certiorari be denied, this stay shall terminate autom atically. In the event that certiorari is granted, the stay shall terminate upon the sending down of the judgment of this Court. The related application for stay in NRCC v. Brown, case No. 26A477, presented to THE CHIEF JUSTICE and by him referred to the Court is denied as moot. It is so ordered. JUSTICE SOTOMAYOR and J USTICE JACKSON would deny the applications.",
-      "extractionStatus": "Extracted"
+      "extractionStatus": "Extracted",
+      "latestPublicationUrl": "https://www.supremecourt.gov/opinions/26pdf/610us1r01_gebh.pdf"
     },
     {
       "sourceUrl": "https://www.supremecourt.gov/opinions/26pdf/25-6989_5h26.pdf",
