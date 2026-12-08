@@ -38,3 +38,6 @@
 .document-margin .margin-item svg{width:13px;height:13px;flex:none}
 .document-margin .margin-item small{font:9px/1 'Source Sans 3',system-ui;font-variant-numeric:tabular-nums;white-space:nowrap}
 .document-margin .margin-label{display:none}
+
+.transcript-follow{display:inline-flex;align-items:center;gap:7px;font:13px "Source Sans 3",system-ui}.transcript-follow input{width:18px;height:18px}.argument-chapters{flex-basis:100%}.argument-chapters summary{cursor:pointer;padding:9px 0;font:14px "Source Sans 3",system-ui}.argument-chapters nav{display:flex;flex-direction:column;gap:3px}.argument-chapters .listbutton{justify-content:flex-start;text-align:left;white-space:normal}.conversation-contents .listbutton>span:last-child{font:inherit;color:var(--ink)}
+@media(max-width:760px){#app .reader-shell .document-body.conversation{width:100%;max-width:none;padding:14px 10px 60px;margin:0;box-sizing:border-box}#app .conversation .speaker-turn{grid-template-columns:minmax(0,1fr);gap:0}#app .conversation .speaker-avatar{position:absolute;left:9px;top:8px;z-index:1}#app .conversation .speaker-message{min-width:0;padding:10px 11px}#app .conversation .speaker-message>header{min-height:30px;padding-left:35px}#app .conversation .speaker-message .page-text{width:100%;text-align:start;white-space:normal}}
